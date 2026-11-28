@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sat, 28 Nov 2026 17:19:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:16:16 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,53 +13,53 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 17:34): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3624362.html</link>
-      <pubDate>Sat, 28 Nov 2026 17:19:16 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 22:49): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3624624.html</link>
+      <pubDate>Sat, 28 Nov 2026 23:16:16 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">6669002b-3f5c-4a9c-b8c6-f19463d93104</guid>
-      <description>Originally published Sat 28 Nov 2026 17:34 IST.
+      <guid isPermaLink="false">add0280a-4c28-4552-b05e-796fa9f6c9a5</guid>
+      <description>Originally published Sat 28 Nov 2026 22:49 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1128/AU-20261128-1633-5500.mp3" length="1875979" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1128/AU-20261128-2149-1100.mp3" length="1824139" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sat 19:09): 12pm ET, November 28 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sun 01:09): 6pm ET, November 28 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sat, 28 Nov 2026 17:18:16 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 23:15:16 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">586ec5bc-b7f5-4ead-8c97-727ee1ebd103</guid>
-      <description>Originally published Sat 28 Nov 2026 19:09 IST.
+      <guid isPermaLink="false">28c1b453-b251-4b9f-bde6-8289f279c7e3</guid>
+      <description>Originally published Sun 29 Nov 2026 01:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/c01aeb13-30f2-40a0-82fd-c5ee40e21ce9/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=c01aeb13-30f2-40a0-82fd-c5ee40e21ce9&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261128-1200-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/4f1e8643-ad7b-4b63-875e-43850f2b9201/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=4f1e8643-ad7b-4b63-875e-43850f2b9201&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261128-1800-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Fri 21:00): tagesschau 20:00 Uhr, 27.11.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3623348.html</link>
-      <pubDate>Sat, 28 Nov 2026 17:17:16 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Sat 21:00): tagesschau 20:00 Uhr, 28.11.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3624610.html</link>
+      <pubDate>Sat, 28 Nov 2026 23:14:16 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">31b9f9eb-39c7-4061-b09f-48533d385c52-SENDUNGSAUDIO</guid>
-      <description>Originally published Fri 27 Nov 2026 21:00 IST.
+      <guid isPermaLink="false">46190bdf-be1c-400d-ae32-7f4a920a83a7-SENDUNGSAUDIO</guid>
+      <description>Originally published Sat 28 Nov 2026 21:00 IST.
 
-Kompromissvorschlag zur Rentenreform aus dem Arbeits- und Sozialministerium, Reaktionen auf den Entwurf über Rentenreform von Arbeitsminister Schweitzer, Bundestag verabschiedet Haushalt für 2027, Keine Einigung auf EU-Haushalt, Black Friday lockt mit Angeboten, Wahlkampf-Endspurt vor Parlamentswahl in Spanien, Zugspitze startet in die Wintersaison, Das Wetter</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1127/AU-20261127-2027-0300.mp3" length="15383203" type="audio/mpeg"/>
+BSW will keine stärkere Abgrenzung zur AfD, Gemischte Reaktionen auf Gesetzesentwurf zur Rentenreform, Bundeskongress der Jusos tagt in Bochum, Deutsche Krebsgesellschaft und AOK machen mit Aktionstag auf Krebsvorsorge aufmerksam, Ehemaliges Werksgelände in Brüssel wird zum Kunstmuseum, Razzia gegen Gruppierung &quot;Ultra Dynamo&quot; bei Zweitligistenspiel, Hamburger SV spielt 0:0 gegen FC Bayern München, Das Wetter Hinweis: Der Beitrag zum Thema „Fußball-Bundesliga“ darf auf tagesschau.de aus rechtlichen Gründen nicht gezeigt werden und der Beitrag zum Thema &quot;Razzia&quot; darf nicht vollständig gezeigt werden.</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1128/AU-20261128-2028-4500.mp3" length="14120611" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 18:00): Die Nachrichten vom 28.11.2026, 17:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-46894.html</link>
-      <pubDate>Sat, 28 Nov 2026 17:16:16 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 00:59): Die Nachrichten vom 28.11.2026, 23:59 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-46906.html</link>
+      <pubDate>Sat, 28 Nov 2026 23:13:16 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">d04cf797-a2a7-58c8-b422-ebd674d43830</guid>
-      <description>Originally published Sat 28 Nov 2026 18:00 IST.
+      <guid isPermaLink="false">734eba30-c757-5def-9a2e-3ebb86827633</guid>
+      <description>Originally published Sun 29 Nov 2026 00:59 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/11/28/nachrichten_dlf_20261128_1700_43e287b1.mp3?refId=nachrichten-108" length="4981007" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/11/28/nachrichten_dlf_20261128_2359_63630863.mp3?refId=nachrichten-108" length="5010264" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Ö1 Journal um acht (Sat 14:11): Mittagsjournal (28.11.2026)</title>
       <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-28112026</link>
-      <pubDate>Sat, 28 Nov 2026 17:15:16 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 23:12:16 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">di_oe1_journale_da1_d318225fe9ae4d0487dbb96534bce265</guid>
       <description>Originally published Sat 28 Nov 2026 14:11 IST.</description>
@@ -68,7 +68,7 @@ Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktual
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Sat 14:00): The Happy Pod: Why birdwatching is good for the brain</title>
       <link>http://www.bbc.co.uk/programmes/p0pq8mwm</link>
-      <pubDate>Sat, 28 Nov 2026 17:14:16 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 23:11:16 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pq8mwm</guid>
       <description>Originally published Sat 28 Nov 2026 14:00 IST.
