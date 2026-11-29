@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:16:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:18:28 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 22:49): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3624624.html</link>
-      <pubDate>Sat, 28 Nov 2026 23:16:16 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 06:24): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3624814.html</link>
+      <pubDate>Sun, 29 Nov 2026 05:18:28 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">add0280a-4c28-4552-b05e-796fa9f6c9a5</guid>
-      <description>Originally published Sat 28 Nov 2026 22:49 IST.
+      <guid isPermaLink="false">d3e3ea8e-0009-4533-bd7a-3b4b509b01aa</guid>
+      <description>Originally published Sun 29 Nov 2026 06:24 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1128/AU-20261128-2149-1100.mp3" length="1824139" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1129/AU-20261129-0524-2200.mp3" length="2270731" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sun 01:09): 6pm ET, November 28 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sun 07:09): 12am ET, November 29 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sat, 28 Nov 2026 23:15:16 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 05:17:28 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">28c1b453-b251-4b9f-bde6-8289f279c7e3</guid>
-      <description>Originally published Sun 29 Nov 2026 01:09 IST.
+      <guid isPermaLink="false">8dd4e763-9270-43a8-9159-d8ad05c2977a</guid>
+      <description>Originally published Sun 29 Nov 2026 07:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/4f1e8643-ad7b-4b63-875e-43850f2b9201/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=4f1e8643-ad7b-4b63-875e-43850f2b9201&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261128-1800-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/f3040c53-7753-4a63-a60d-d365d8cbf0f5/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=f3040c53-7753-4a63-a60d-d365d8cbf0f5&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261129-0000-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Sat 21:00): tagesschau 20:00 Uhr, 28.11.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3624610.html</link>
-      <pubDate>Sat, 28 Nov 2026 23:14:16 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 05:16:28 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">46190bdf-be1c-400d-ae32-7f4a920a83a7-SENDUNGSAUDIO</guid>
       <description>Originally published Sat 28 Nov 2026 21:00 IST.
@@ -46,35 +46,38 @@ BSW will keine stärkere Abgrenzung zur AfD, Gemischte Reaktionen auf Gesetzesen
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1128/AU-20261128-2028-4500.mp3" length="14120611" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 00:59): Die Nachrichten vom 28.11.2026, 23:59 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-46906.html</link>
-      <pubDate>Sat, 28 Nov 2026 23:13:16 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 07:00): Die Nachrichten vom 29.11.2026, 06:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-46918.html</link>
+      <pubDate>Sun, 29 Nov 2026 05:15:28 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">734eba30-c757-5def-9a2e-3ebb86827633</guid>
-      <description>Originally published Sun 29 Nov 2026 00:59 IST.
+      <guid isPermaLink="false">dfba5437-dacd-5099-9903-8765803e406c</guid>
+      <description>Originally published Sun 29 Nov 2026 07:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/11/28/nachrichten_dlf_20261128_2359_63630863.mp3?refId=nachrichten-108" length="5010264" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/11/29/nachrichten_dlf_20261129_0600_34aca34a.mp3?refId=nachrichten-108" length="5094692" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Ö1 Journal um acht (Sat 14:11): Mittagsjournal (28.11.2026)</title>
       <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-28112026</link>
-      <pubDate>Sat, 28 Nov 2026 23:12:16 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 05:14:28 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">di_oe1_journale_da1_d318225fe9ae4d0487dbb96534bce265</guid>
       <description>Originally published Sat 28 Nov 2026 14:11 IST.</description>
       <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_d318225fe9ae4d0487dbb96534bce265.mp3?etag=24ab95f50da7be60c8bafe5a738f8c69" length="81193569" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Sat 14:00): The Happy Pod: Why birdwatching is good for the brain</title>
-      <link>http://www.bbc.co.uk/programmes/p0pq8mwm</link>
-      <pubDate>Sat, 28 Nov 2026 23:11:16 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Sun 06:30): Dozens killed in government airstrikes in Myanmar</title>
+      <link>http://www.bbc.co.uk/programmes/p0pqgb4r</link>
+      <pubDate>Sun, 29 Nov 2026 05:13:28 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pq8mwm</guid>
-      <description>Originally published Sat 28 Nov 2026 14:00 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0pqgb4r</guid>
+      <description>Originally published Sun 29 Nov 2026 06:30 IST.
 
-&lt;p&gt;A new study reveals the simple act of birdwatching is good news for our brains and slows down signs of ageing. We hear from a professor who recently discovered that the activity of spotting and identifying birds can help slow down cognitive decline, and from a young birdwatcher who is passionate about it. &lt;/p&gt;&lt;p&gt;Also in this edition, the six rubbish collectors who saved a man's life. Jack was taking out his trash when he accidentally cut his wrist on the lid of a tin. &lt;/p&gt;&lt;p&gt;We meet the 15-year-old who has been described as 'the wonder kid of cricket'. Batter Vaibhav Sooryavanshi hit the most sixes ever recorded in a senior men's innings - scoring 204 runs from 53 balls while playing for India's A team against the United Arab Emirates. Plus, hear about the woman who has made history for Puerto Rico by becoming the first married woman and mother to win Miss Universe. &lt;/p&gt;&lt;p&gt;Image: Two Variegated Fairywren birds sat on a tree branch. Credit: Rosie Morley. &lt;/p&gt;&lt;p&gt;Our weekly collection of inspiring, uplifting and happy news from around the world.&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq8lhl.mp3" length="12712000" type="audio/mpeg"/>
+&lt;p&gt;A series of air attacks carried out by government forces in Myanmar kill dozens of people in the latest deaths in the country's civil war. Strikes hit a wedding venue, a school and a market.&lt;/p&gt;&lt;p&gt;Also: in Israel, the opposition leader, Gadi Eisenkot, and the caretaker prime minister, Benjamin Netanyahu, are set to discuss power sharing. Argentina's bid to block an oil exploration project near the Falkland Islands has been rejected by a UN-backed international tribunal. Local elections in Taiwan provide a boost for the governing party. Spanish voters go to the polls on Sunday, and we hear from the people in Sweden looking to have their ADHD diagnoses re-evaluated.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: The aftermath of an airstrike on a wedding venue in Myanmar.
+Credit: Handout&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqgb3b.mp3" length="12144000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
