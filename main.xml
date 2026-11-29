@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:18:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:56:42 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,32 +13,21 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 06:24): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3624814.html</link>
-      <pubDate>Sun, 29 Nov 2026 05:18:28 +0000</pubDate>
-      <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">d3e3ea8e-0009-4533-bd7a-3b4b509b01aa</guid>
-      <description>Originally published Sun 29 Nov 2026 06:24 IST.
-
-tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1129/AU-20261129-0524-2200.mp3" length="2270731" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[EN|Overview] NPR News Now (Sun 07:09): 12am ET, November 29 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sun 16:09): 9am ET, November 29 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sun, 29 Nov 2026 05:17:28 +0000</pubDate>
-      <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">8dd4e763-9270-43a8-9159-d8ad05c2977a</guid>
-      <description>Originally published Sun 29 Nov 2026 07:09 IST.
+      <pubDate>Sun, 29 Nov 2026 14:56:42 +0000</pubDate>
+      <itunes:episode>1</itunes:episode>
+      <guid isPermaLink="false">6696af80-6c94-4306-b24f-6c3dfd5fea69</guid>
+      <description>Originally published Sun 29 Nov 2026 16:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/f3040c53-7753-4a63-a60d-d365d8cbf0f5/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=f3040c53-7753-4a63-a60d-d365d8cbf0f5&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261129-0000-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/c29abc1e-2c6c-4d70-ba70-03e1db94d131/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=c29abc1e-2c6c-4d70-ba70-03e1db94d131&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261129-0900-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Sat 21:00): tagesschau 20:00 Uhr, 28.11.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3624610.html</link>
-      <pubDate>Sun, 29 Nov 2026 05:16:28 +0000</pubDate>
-      <itunes:episode>3</itunes:episode>
+      <pubDate>Sun, 29 Nov 2026 14:55:42 +0000</pubDate>
+      <itunes:episode>2</itunes:episode>
       <guid isPermaLink="false">46190bdf-be1c-400d-ae32-7f4a920a83a7-SENDUNGSAUDIO</guid>
       <description>Originally published Sat 28 Nov 2026 21:00 IST.
 
@@ -46,29 +35,42 @@ BSW will keine stärkere Abgrenzung zur AfD, Gemischte Reaktionen auf Gesetzesen
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1128/AU-20261128-2028-4500.mp3" length="14120611" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 07:00): Die Nachrichten vom 29.11.2026, 06:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-46918.html</link>
-      <pubDate>Sun, 29 Nov 2026 05:15:28 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">dfba5437-dacd-5099-9903-8765803e406c</guid>
-      <description>Originally published Sun 29 Nov 2026 07:00 IST.
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 16:00): Die Nachrichten vom 29.11.2026, 15:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-46940.html</link>
+      <pubDate>Sun, 29 Nov 2026 14:54:42 +0000</pubDate>
+      <itunes:episode>3</itunes:episode>
+      <guid isPermaLink="false">560049e9-cb9e-53a1-97db-9a3e1a88d322</guid>
+      <description>Originally published Sun 29 Nov 2026 16:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/11/29/nachrichten_dlf_20261129_0600_34aca34a.mp3?refId=nachrichten-108" length="5094692" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/11/29/nachrichten_dlf_20261129_1500_179b03dd.mp3?refId=nachrichten-108" length="4988530" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Sat 14:11): Mittagsjournal (28.11.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-28112026</link>
-      <pubDate>Sun, 29 Nov 2026 05:14:28 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Sun 14:17): Mittagsjournal (29.11.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-29112026</link>
+      <pubDate>Sun, 29 Nov 2026 14:53:42 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
+      <guid isPermaLink="false">di_oe1_journale_da1_1707013b0a9541428c69335bde8f4899</guid>
+      <description>Originally published Sun 29 Nov 2026 14:17 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_1707013b0a9541428c69335bde8f4899.mp3?etag=17d4ce8fe99ad51138f67375e6d2648e" length="14942103" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Sun 10:45): Das Wichtigste am Sonntagmorgen</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/das-wichtigste-am-sonntagmorgen-4/2124647</link>
+      <pubDate>Sun, 29 Nov 2026 14:52:42 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_d318225fe9ae4d0487dbb96534bce265</guid>
-      <description>Originally published Sat 28 Nov 2026 14:11 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_d318225fe9ae4d0487dbb96534bce265.mp3?etag=24ab95f50da7be60c8bafe5a738f8c69" length="81193569" type="audio/mpeg"/>
+      <guid isPermaLink="false">ca61fbad-636d-433a-8de8-bc4cfad34304</guid>
+      <description>Originally published Sun 29 Nov 2026 10:45 IST.
+
+Spanien wählt neues Parlament / Schweiz stimmt über Waffenlieferungen ab / DAK warnt vor Trendwende beim Rauschtrinken unter Jugendlichen / Beach Boy Mike Love im Alter von 85 Jahren gestorben / Bundesweite Eröffnung der Weihnachtsaktion von Adveniat / Augsburg spielt in der Fußball-Bundesliga gegen Hoffenheim / Beim Formel 1 GP in Katar dominiert Mercedes die Qualifikation / Ski Alpin Weltcup: Jana Fritz überrascht mit Platz 6 in Killington //
+
+Moderation: Tanja Sluka</description>
+      <enclosure url="https://media.neuland.br.de/file/2124647/c/feed/das-wichtigste-am-sonntagmorgen-4.mp3" length="15651117" type="audio/mpeg"/>
     </item>
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Sun 06:30): Dozens killed in government airstrikes in Myanmar</title>
       <link>http://www.bbc.co.uk/programmes/p0pqgb4r</link>
-      <pubDate>Sun, 29 Nov 2026 05:13:28 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 14:51:42 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pqgb4r</guid>
       <description>Originally published Sun 29 Nov 2026 06:30 IST.
