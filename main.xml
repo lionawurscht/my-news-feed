@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:56:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 22:01:28 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,73 +13,79 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[EN|Overview] NPR News Now (Sun 16:09): 9am ET, November 29 | The latest headlines from NPR</title>
-      <link/>
-      <pubDate>Sun, 29 Nov 2026 14:56:42 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 22:34): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3625782.html</link>
+      <pubDate>Sun, 29 Nov 2026 22:01:28 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">6696af80-6c94-4306-b24f-6c3dfd5fea69</guid>
-      <description>Originally published Sun 29 Nov 2026 16:09 IST.
+      <guid isPermaLink="false">c4923857-4324-43d2-a872-506b76a9d305</guid>
+      <description>Originally published Sun 29 Nov 2026 22:34 IST.
+
+tagesschau in 100 Sekunden</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1129/AU-20261129-2134-3400.mp3" length="2015371" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[EN|Overview] NPR News Now (Sun 23:09): 4pm ET, November 29 | The latest headlines from NPR</title>
+      <link/>
+      <pubDate>Sun, 29 Nov 2026 22:00:28 +0000</pubDate>
+      <itunes:episode>2</itunes:episode>
+      <guid isPermaLink="false">3757e7ad-957e-4b1f-b712-dafa979a5a0a</guid>
+      <description>Originally published Sun 29 Nov 2026 23:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/c29abc1e-2c6c-4d70-ba70-03e1db94d131/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=c29abc1e-2c6c-4d70-ba70-03e1db94d131&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261129-0900-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/efb0ebdd-78f5-4203-b80f-8a29c95ea20c/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=efb0ebdd-78f5-4203-b80f-8a29c95ea20c&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261129-1600-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Sat 21:00): tagesschau 20:00 Uhr, 28.11.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3624610.html</link>
-      <pubDate>Sun, 29 Nov 2026 14:55:42 +0000</pubDate>
-      <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">46190bdf-be1c-400d-ae32-7f4a920a83a7-SENDUNGSAUDIO</guid>
-      <description>Originally published Sat 28 Nov 2026 21:00 IST.
-
-BSW will keine stärkere Abgrenzung zur AfD, Gemischte Reaktionen auf Gesetzesentwurf zur Rentenreform, Bundeskongress der Jusos tagt in Bochum, Deutsche Krebsgesellschaft und AOK machen mit Aktionstag auf Krebsvorsorge aufmerksam, Ehemaliges Werksgelände in Brüssel wird zum Kunstmuseum, Razzia gegen Gruppierung &quot;Ultra Dynamo&quot; bei Zweitligistenspiel, Hamburger SV spielt 0:0 gegen FC Bayern München, Das Wetter Hinweis: Der Beitrag zum Thema „Fußball-Bundesliga“ darf auf tagesschau.de aus rechtlichen Gründen nicht gezeigt werden und der Beitrag zum Thema &quot;Razzia&quot; darf nicht vollständig gezeigt werden.</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1128/AU-20261128-2028-4500.mp3" length="14120611" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 16:00): Die Nachrichten vom 29.11.2026, 15:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-46940.html</link>
-      <pubDate>Sun, 29 Nov 2026 14:54:42 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Sun 21:00): tagesschau 20:00 Uhr, 29.11.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3625756.html</link>
+      <pubDate>Sun, 29 Nov 2026 21:59:28 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">560049e9-cb9e-53a1-97db-9a3e1a88d322</guid>
-      <description>Originally published Sun 29 Nov 2026 16:00 IST.
+      <guid isPermaLink="false">2fa0fb26-75c8-4959-b7d0-1bde05fa44f6-SENDUNGSAUDIO</guid>
+      <description>Originally published Sun 29 Nov 2026 21:00 IST.
+
+Weiterhin keine Annäherung in der Regierungskoalition bei Diskussion um Rentenreform, Hohe Wahlbeteilung bei Parlamentswahl in Spanien, Gegenseitige Angriffe in russischen Krieg gegen die Ukraine, Referenden in der Schweiz: Abstimmung für eine Lockerung der Regeln für den Export von Rüstungsgütern und für ein Verbot von lautem Feuerwerk, Gespräch in Israel zur Bildung einer Einheitsregierung ohne Ergebnis, Josef Schuster erneut zum Präsidenten des Zentralrats der Juden in Deutschland gewählt, Kirchen in Deutschland beginnen traditionelle Spendenaktionen mit dem ersten Advent, Ergebnisse des 11. Spieltags der Fußball-Bundesliga, Fußball-Bundesligist Union Berlin entlässt Trainer Lustrinelli nach nur 13 Pflichtspielen, Sänger und Mitgründer der &quot;Beach Boys&quot; Mike Love im Alter von 85 Jahren gestorben, Das Wetter Hinweis: Der Beitrag zum Thema &quot;Bundesliga&quot; darf aus rechtlichen Gründen nicht auf tagesschau.de gezeigt werden.</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1129/AU-20261129-2025-2200.mp3" length="15337890" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 23:00): Die Nachrichten vom 29.11.2026, 22:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-46954.html</link>
+      <pubDate>Sun, 29 Nov 2026 21:58:28 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
+      <guid isPermaLink="false">f310cd0a-1a6a-5c07-bca7-e3b5ed9e77a3</guid>
+      <description>Originally published Sun 29 Nov 2026 23:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/11/29/nachrichten_dlf_20261129_1500_179b03dd.mp3?refId=nachrichten-108" length="4988530" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/11/29/nachrichten_dlf_20261129_2200_741b899b.mp3?refId=nachrichten-108" length="4985605" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Sun 14:17): Mittagsjournal (29.11.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-29112026</link>
-      <pubDate>Sun, 29 Nov 2026 14:53:42 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_1707013b0a9541428c69335bde8f4899</guid>
-      <description>Originally published Sun 29 Nov 2026 14:17 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_1707013b0a9541428c69335bde8f4899.mp3?etag=17d4ce8fe99ad51138f67375e6d2648e" length="14942103" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Sun 10:45): Das Wichtigste am Sonntagmorgen</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/das-wichtigste-am-sonntagmorgen-4/2124647</link>
-      <pubDate>Sun, 29 Nov 2026 14:52:42 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Sun 19:22): Abendjournal um 18 (29.11.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-29112026</link>
+      <pubDate>Sun, 29 Nov 2026 21:57:28 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">ca61fbad-636d-433a-8de8-bc4cfad34304</guid>
-      <description>Originally published Sun 29 Nov 2026 10:45 IST.
-
-Spanien wählt neues Parlament / Schweiz stimmt über Waffenlieferungen ab / DAK warnt vor Trendwende beim Rauschtrinken unter Jugendlichen / Beach Boy Mike Love im Alter von 85 Jahren gestorben / Bundesweite Eröffnung der Weihnachtsaktion von Adveniat / Augsburg spielt in der Fußball-Bundesliga gegen Hoffenheim / Beim Formel 1 GP in Katar dominiert Mercedes die Qualifikation / Ski Alpin Weltcup: Jana Fritz überrascht mit Platz 6 in Killington //
-
-Moderation: Tanja Sluka</description>
-      <enclosure url="https://media.neuland.br.de/file/2124647/c/feed/das-wichtigste-am-sonntagmorgen-4.mp3" length="15651117" type="audio/mpeg"/>
+      <guid isPermaLink="false">di_oe1_journale_da1_88d427c47dd24862a5fec727737dbb58</guid>
+      <description>Originally published Sun 29 Nov 2026 19:22 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_88d427c47dd24862a5fec727737dbb58.mp3?etag=9ec1fe8e3b8e71ba00283cf688bdbb80" length="22103758" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Sun 06:30): Dozens killed in government airstrikes in Myanmar</title>
-      <link>http://www.bbc.co.uk/programmes/p0pqgb4r</link>
-      <pubDate>Sun, 29 Nov 2026 14:51:42 +0000</pubDate>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Sun 20:09): Das Wichtigste am Sonntagabend</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/das-wichtigste-am-sonntagabend-6/2124652</link>
+      <pubDate>Sun, 29 Nov 2026 21:56:28 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pqgb4r</guid>
-      <description>Originally published Sun 29 Nov 2026 06:30 IST.
+      <guid isPermaLink="false">5446e13d-61d0-4f37-9333-a7d74632e46e</guid>
+      <description>Originally published Sun 29 Nov 2026 20:09 IST.
 
-&lt;p&gt;A series of air attacks carried out by government forces in Myanmar kill dozens of people in the latest deaths in the country's civil war. Strikes hit a wedding venue, a school and a market.&lt;/p&gt;&lt;p&gt;Also: in Israel, the opposition leader, Gadi Eisenkot, and the caretaker prime minister, Benjamin Netanyahu, are set to discuss power sharing. Argentina's bid to block an oil exploration project near the Falkland Islands has been rejected by a UN-backed international tribunal. Local elections in Taiwan provide a boost for the governing party. Spanish voters go to the polls on Sunday, and we hear from the people in Sweden looking to have their ADHD diagnoses re-evaluated.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
-Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: The aftermath of an airstrike on a wedding venue in Myanmar.
-Credit: Handout&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqgb3b.mp3" length="12144000" type="audio/mpeg"/>
+In Israel scheitern die Gespräche zwischen Eisenkot und Netanjahu über eine mögliche Regierungsbildung.</description>
+      <enclosure url="https://media.neuland.br.de/file/2124652/c/feed/das-wichtigste-am-sonntagabend-6.mp3" length="14376621" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[EN|In-Depth] BBC Global News Podcast (Sun 22:00): The Global Story: How to prove a genocide</title>
+      <link>http://www.bbc.co.uk/programmes/p0pq7pk0</link>
+      <pubDate>Sun, 29 Nov 2026 21:55:28 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
+      <guid isPermaLink="false">urn:bbc:podcast:p0pq7pk0</guid>
+      <description>Originally published Sun 29 Nov 2026 22:00 IST.
+
+&lt;p&gt;On Thursday, the International Court of Justice found Myanmar guilty of committing genocide against the Rohingya minority.&lt;/p&gt;&lt;p&gt;The case concerns the 2017 attacks on Rohingya people by Myanmar’s military, in which thousands of Rohingya were killed and more 700,000 were forced to flee to neighbouring Bangladesh. &lt;/p&gt;&lt;p&gt;The ICJ ruling marks the first time a state has ever been found guilty of genocide by an international court. &lt;/p&gt;&lt;p&gt;Asma speaks to Philippe Sands, one of the key lawyers involved in the landmark case, to understand what it takes to prove a genocide – and what this ruling could mean for the future of international law.&lt;/p&gt;&lt;p&gt;For more episodes, just search 'The Global Story' wherever you get your BBC Podcasts.&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq7nsz.mp3" length="13776000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
