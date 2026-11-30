@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 22:01:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:54:15 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 22:34): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3625782.html</link>
-      <pubDate>Sun, 29 Nov 2026 22:01:28 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Mon 05:47): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3625992.html</link>
+      <pubDate>Mon, 30 Nov 2026 03:54:15 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">c4923857-4324-43d2-a872-506b76a9d305</guid>
-      <description>Originally published Sun 29 Nov 2026 22:34 IST.
+      <guid isPermaLink="false">8aa6b1e4-7911-4e90-af99-904af03a8030</guid>
+      <description>Originally published Mon 30 Nov 2026 05:47 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1129/AU-20261129-2134-3400.mp3" length="2015371" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1130/AU-20261130-0447-0300.mp3" length="1965067" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sun 23:09): 4pm ET, November 29 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Mon 05:09): 10pm ET, November 29 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sun, 29 Nov 2026 22:00:28 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 03:53:15 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">3757e7ad-957e-4b1f-b712-dafa979a5a0a</guid>
-      <description>Originally published Sun 29 Nov 2026 23:09 IST.
+      <guid isPermaLink="false">0228a1e4-743a-4269-82c8-3b04f2753bf4</guid>
+      <description>Originally published Mon 30 Nov 2026 05:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/efb0ebdd-78f5-4203-b80f-8a29c95ea20c/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=efb0ebdd-78f5-4203-b80f-8a29c95ea20c&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261129-1600-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/e846525a-c135-48c2-bbe8-3d4bff7f3221/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=e846525a-c135-48c2-bbe8-3d4bff7f3221&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261129-2200-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Sun 21:00): tagesschau 20:00 Uhr, 29.11.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3625756.html</link>
-      <pubDate>Sun, 29 Nov 2026 21:59:28 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 03:52:15 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">2fa0fb26-75c8-4959-b7d0-1bde05fa44f6-SENDUNGSAUDIO</guid>
       <description>Originally published Sun 29 Nov 2026 21:00 IST.
@@ -46,20 +46,20 @@ Weiterhin keine Annäherung in der Regierungskoalition bei Diskussion um Rentenr
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1129/AU-20261129-2025-2200.mp3" length="15337890" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 23:00): Die Nachrichten vom 29.11.2026, 22:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-46954.html</link>
-      <pubDate>Sun, 29 Nov 2026 21:58:28 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Mon 05:00): Die Nachrichten vom 30.11.2026, 04:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-46966.html</link>
+      <pubDate>Mon, 30 Nov 2026 03:51:15 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">f310cd0a-1a6a-5c07-bca7-e3b5ed9e77a3</guid>
-      <description>Originally published Sun 29 Nov 2026 23:00 IST.
+      <guid isPermaLink="false">82963a35-244d-5e90-b7ca-1b112d7e4aac</guid>
+      <description>Originally published Mon 30 Nov 2026 05:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/11/29/nachrichten_dlf_20261129_2200_741b899b.mp3?refId=nachrichten-108" length="4985605" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/11/30/nachrichten_dlf_20261130_0400_fd6521b9.mp3?refId=nachrichten-108" length="5008593" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Ö1 Journal um acht (Sun 19:22): Abendjournal um 18 (29.11.2026)</title>
       <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-29112026</link>
-      <pubDate>Sun, 29 Nov 2026 21:57:28 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 03:50:15 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">di_oe1_journale_da1_88d427c47dd24862a5fec727737dbb58</guid>
       <description>Originally published Sun 29 Nov 2026 19:22 IST.</description>
@@ -68,7 +68,7 @@ Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktual
     <item>
       <title>[DE|Local] BR24 Thema des Tages (Bayern) (Sun 20:09): Das Wichtigste am Sonntagabend</title>
       <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/das-wichtigste-am-sonntagabend-6/2124652</link>
-      <pubDate>Sun, 29 Nov 2026 21:56:28 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 03:49:15 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">5446e13d-61d0-4f37-9333-a7d74632e46e</guid>
       <description>Originally published Sun 29 Nov 2026 20:09 IST.
@@ -79,7 +79,7 @@ In Israel scheitern die Gespräche zwischen Eisenkot und Netanjahu über eine m�
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Sun 22:00): The Global Story: How to prove a genocide</title>
       <link>http://www.bbc.co.uk/programmes/p0pq7pk0</link>
-      <pubDate>Sun, 29 Nov 2026 21:55:28 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 03:48:15 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pq7pk0</guid>
       <description>Originally published Sun 29 Nov 2026 22:00 IST.
