@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:51:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:26:06 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,82 +13,96 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Mon 16:32): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3627462.html</link>
-      <pubDate>Mon, 30 Nov 2026 14:51:02 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Tue 07:05): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3628398.html</link>
+      <pubDate>Tue, 01 Dec 2026 05:26:06 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">109a77c4-8e79-48c6-9f8a-52f29227854e</guid>
-      <description>Originally published Mon 30 Nov 2026 16:32 IST.
+      <guid isPermaLink="false">512990f9-dbe9-46e8-b609-816c9018d8b2</guid>
+      <description>Originally published Tue 01 Dec 2026 07:05 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1130/AU-20261130-1532-4000.mp3" length="2086027" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1201/AU-20261201-0604-5700.mp3" length="2101387" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Mon 16:09): 9am ET, November 30 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Tue 07:09): 12am ET, December 01 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Mon, 30 Nov 2026 14:50:02 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 05:25:06 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">ed6018c6-09a7-4e42-b0c9-fe7d3b7cf0f8</guid>
-      <description>Originally published Mon 30 Nov 2026 16:09 IST.
+      <guid isPermaLink="false">c8e5136b-dc7e-4a6f-a6b9-9fcfe3cb872d</guid>
+      <description>Originally published Tue 01 Dec 2026 07:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/10928192-29a6-4e41-88ea-61bb97d2ff0c/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=10928192-29a6-4e41-88ea-61bb97d2ff0c&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261130-0900-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/6a252b45-1564-4ad9-b731-fe29ef5d0106/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=6a252b45-1564-4ad9-b731-fe29ef5d0106&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261201-0000-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Sun 21:00): tagesschau 20:00 Uhr, 29.11.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3625756.html</link>
-      <pubDate>Mon, 30 Nov 2026 14:49:02 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Mon 21:00): tagesschau 20:00 Uhr, 30.11.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3628106.html</link>
+      <pubDate>Tue, 01 Dec 2026 05:24:06 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">2fa0fb26-75c8-4959-b7d0-1bde05fa44f6-SENDUNGSAUDIO</guid>
-      <description>Originally published Sun 29 Nov 2026 21:00 IST.
+      <guid isPermaLink="false">d10cf35e-816a-456e-9449-102ceddc5b91-SENDUNGSAUDIO</guid>
+      <description>Originally published Mon 30 Nov 2026 21:00 IST.
 
-Weiterhin keine Annäherung in der Regierungskoalition bei Diskussion um Rentenreform, Hohe Wahlbeteilung bei Parlamentswahl in Spanien, Gegenseitige Angriffe in russischen Krieg gegen die Ukraine, Referenden in der Schweiz: Abstimmung für eine Lockerung der Regeln für den Export von Rüstungsgütern und für ein Verbot von lautem Feuerwerk, Gespräch in Israel zur Bildung einer Einheitsregierung ohne Ergebnis, Josef Schuster erneut zum Präsidenten des Zentralrats der Juden in Deutschland gewählt, Kirchen in Deutschland beginnen traditionelle Spendenaktionen mit dem ersten Advent, Ergebnisse des 11. Spieltags der Fußball-Bundesliga, Fußball-Bundesligist Union Berlin entlässt Trainer Lustrinelli nach nur 13 Pflichtspielen, Sänger und Mitgründer der &quot;Beach Boys&quot; Mike Love im Alter von 85 Jahren gestorben, Das Wetter Hinweis: Der Beitrag zum Thema &quot;Bundesliga&quot; darf aus rechtlichen Gründen nicht auf tagesschau.de gezeigt werden.</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1129/AU-20261129-2025-2200.mp3" length="15337890" type="audio/mpeg"/>
+Konservative Volkspartei PP und die rechtsnationale Vox erringen bei Parlamentswahlen Mehrheit, Offenbar doch keine Einigung beim Ringen in der Koalition um künftige Ökostrom-Förderung, Prozess gegen den früheren philippinischen Präsidenten Duterte am Internationalen Strafgerichtshof, Israel stimmt erstmals der Stationierung einer internationalen Friedenstruppe im Gazastreifen zu, Erneute Verurteilung von Frankreichs ehemaligem Präsidenten Sarkozy wegen Mitgliedschaft in einer kriminellen Vereinigung, Festnahme eines Verdächtigen nach zeitweiliger Schließung des Trierer Weihnachtsmarktes, Laut Bundesgerichtshof müssen sich Klagen wegen Schäden durch Corona-Impfungen gegen den Bund richten, Deutsches Raumfahrtunternehmen IsarAerospace will europäische Lücke zur USA schließen, Verleihung des deutschen Lehrkräftepreises in Berlin, Annemarie Wolff und Tochter Ursula von Holocaust-Gedenkstätte Yad Vashem als &quot;Gerechte unter den Völkern&quot; ausgezeichnet, Das Wetter</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1130/AU-20261130-2033-5500.mp3" length="15683874" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Mon 16:00): Die Nachrichten vom 30.11.2026, 15:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47000.html</link>
-      <pubDate>Mon, 30 Nov 2026 14:48:02 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Tue 07:00): Die Nachrichten vom 01.12.2026, 06:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47032.html</link>
+      <pubDate>Tue, 01 Dec 2026 05:23:06 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">afdda3e4-73b2-5bac-8e67-d4b5c51b7d38</guid>
-      <description>Originally published Mon 30 Nov 2026 16:00 IST.
+      <guid isPermaLink="false">26772d3b-52e1-5c66-8bba-b55ba030cb33</guid>
+      <description>Originally published Tue 01 Dec 2026 07:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/11/30/nachrichten_dlf_20261130_1500_6cc16202.mp3?refId=nachrichten-108" length="9782522" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/01/nachrichten_dlf_20261201_0600_c6f95b62.mp3?refId=nachrichten-108" length="9873219" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Mon 14:50): Mittagsjournal (30.11.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-30112026</link>
-      <pubDate>Mon, 30 Nov 2026 14:47:02 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Mon 19:33): Abendjournal um 18 (30.11.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-30112026</link>
+      <pubDate>Tue, 01 Dec 2026 05:22:06 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_bf952a57c8654ae7a3ff37741592d4de</guid>
-      <description>Originally published Mon 30 Nov 2026 14:50 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_bf952a57c8654ae7a3ff37741592d4de.mp3?etag=59746fadb3c2e1275af845295b6ac3b4" length="86886104" type="audio/mpeg"/>
+      <guid isPermaLink="false">di_oe1_journale_da1_2ed94e12c5cf4ebfa8112cf59073fcea</guid>
+      <description>Originally published Mon 30 Nov 2026 19:33 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_2ed94e12c5cf4ebfa8112cf59073fcea.mp3?etag=c1dba82795892627e401c1aa4c3847b5" length="36341726" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Mon 09:41): Spanien hat gewählt: wie kam es zu dem Rechtsruck?</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/spanien-hat-gewaehlt-wie-kam-es-zu-dem-rechtsruck/2124669</link>
-      <pubDate>Mon, 30 Nov 2026 14:46:02 +0000</pubDate>
+      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Mon 19:17): Proteste an der HU | Koalitionsverhandlungen | Lehrkräftepreis</title>
+      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/11/proteste-hu-koalitionsverhandlungen-deutscher-lehrkraeftepreis.html</link>
+      <pubDate>Tue, 01 Dec 2026 05:21:06 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">7999d981-d71b-4f69-9037-63f21e862930</guid>
-      <description>Originally published Mon 30 Nov 2026 09:41 IST.
+      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/e6/14/e61400c6-44a8-49ac-b849-348adee4e325/e61400c6-44a8-49ac-b849-348adee4e325_mp3-256kd.mp3</guid>
+      <description>Originally published Mon 30 Nov 2026 19:17 IST.
 
-Erstmals seit dem Ende der Franco-Diktatur kommt wohl eine Partei vom rechten Rand in Madrid mit an die Macht: die rechtsnationale Vox. Mit der konservativen PP hat sie eine bequeme Mehrheit. Sánchez' Sozialisten sind abgewählt - trotz Wirtschaftsboom.</description>
-      <enclosure url="https://media.neuland.br.de/file/2124669/c/feed/spanien-hat-gewaehlt-wie-kam-es-zu-dem-rechtsruck.mp3" length="9725229" type="audio/mpeg"/>
+Einige hundert Studierende der Berliner Humboldt Universit&amp;#228;t haben heute mehrere Institute besetzt. Au&amp;#223;erdem: Koalitionsverhandlungen Dachgruppe; Preisverleihung &quot;Deutscher Lehrkr&amp;#228;ftepreis&quot;; Reaktionen auf BSW-Parteitag.
+&amp;#160;
+&quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
+      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/e6/14/e61400c6-44a8-49ac-b849-348adee4e325/e61400c6-44a8-49ac-b849-348adee4e325_mp3-256kd.mp3" length="28885016" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Mon 07:26): Spain's right-wing parties claim election victory</title>
-      <link>http://www.bbc.co.uk/programmes/p0pqks2q</link>
-      <pubDate>Mon, 30 Nov 2026 14:45:02 +0000</pubDate>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Mon 18:00): Lehrkräftepreis: Was ist das Geheimnis guter Lehrer?</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/lehrkraeftepreis-was-ist-das-geheimnis-guter-lehrer/2124680</link>
+      <pubDate>Tue, 01 Dec 2026 05:20:06 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pqks2q</guid>
-      <description>Originally published Mon 30 Nov 2026 07:26 IST.
+      <guid isPermaLink="false">d9d436b4-106b-4ae6-be42-2c0997662867</guid>
+      <description>Originally published Mon 30 Nov 2026 18:00 IST.
 
-&lt;p&gt;Spain's conservative People's Party and far-right Vox parties have won big in the snap election, paving the way for the most right-wing administration since the end of the Franco dictatorship. Socialist PM Pedro Sánchez concedes defeat.&lt;/p&gt;&lt;p&gt;Also: Israel's leadership rivals fail to agree on a new government, while the country's military prosecutors use a controversial new law to seek the death penalty for a Palestinian in the occupied West Bank. The former president of the Philippines, Rodrigo Duterte, is set to go on trial at the ICC for alleged crimes against humanity. Japanese fishermen see a sharp fall in wild salmon catches due to climate change. And a Scrabble champion shares relationship-saving advice for family game night. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+Drei Preisträger stammen aus Bayern: Beim Deutschen Lehrkräftepreis sind herausragende Pädagogen geehrt worden.</description>
+      <enclosure url="https://media.neuland.br.de/file/2124680/c/feed/lehrkraeftepreis-was-ist-das-geheimnis-guter-lehrer.mp3" length="10396077" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[EN|In-Depth] BBC Global News Podcast (Mon 18:37): Ex-Philippine President Duterte pleads not guilty at ICC</title>
+      <link>http://www.bbc.co.uk/programmes/p0pqnv8k</link>
+      <pubDate>Tue, 01 Dec 2026 05:19:06 +0000</pubDate>
+      <itunes:episode>8</itunes:episode>
+      <guid isPermaLink="false">urn:bbc:podcast:p0pqnv8k</guid>
+      <description>Originally published Mon 30 Nov 2026 18:37 IST.
+
+&lt;p&gt;The former president of the Philippines, Rodrigo Duterte, has pleaded not guilty to all charges at the opening of his trial at the International Criminal Court in the Hague. The 81-year-old faces three counts of crimes against humanity over alleged killings during his so-called 'war on drugs'. Prosecutors allege that he helped create, direct and protect a system of extrajudicial killings targeting suspected drug dealers and users. The charges involve 76 murders and two attempted murders.&lt;/p&gt;&lt;p&gt;Also: Spain's Prime Minister Pedro Sánchez has resigned as leader of his party following his election defeat. An appeals court has upheld the guilty verdict against former French president Nicolas Sarkozy for conspiring to secure illegal campaign funding from Libya. Lawmakers in India are considering a significant increase in the number of seats in parliament. And North Korean leader Kim Jong Un heads to China for a state visit.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Spain's conservative People's Party leader, Alberto Núñez Feijóo, celebrates outside the party's headquarters in Madrid after election win. 
-Credit: EPA/Shutterstock.&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqks0q.mp3" length="13024000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
+Photo: Rodrigo Duterte at the International Criminal Court in The Hague, Netherlands.
+Credit: REUTERS/Piroschka van de Wouw&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqnsmg.mp3" length="12768000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
