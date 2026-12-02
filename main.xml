@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Wed, 02 Dec 2026 01:01:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:45:34 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,96 +13,95 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Tue 22:53): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3630468.html</link>
-      <pubDate>Wed, 02 Dec 2026 01:01:08 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Wed 22:52): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3632826.html</link>
+      <pubDate>Wed, 02 Dec 2026 23:45:34 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">3385ae91-5ccc-42e8-ae68-44c4ce8973f0</guid>
-      <description>Originally published Tue 01 Dec 2026 22:53 IST.
+      <guid isPermaLink="false">28db21f1-e821-4be8-90e2-906e6bac075e</guid>
+      <description>Originally published Wed 02 Dec 2026 22:52 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1201/AU-20261201-2153-1800.mp3" length="2163211" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1202/AU-20261202-2152-3800.mp3" length="1884811" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Wed 02:09): 7pm ET, December 01 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Thu 01:09): 6pm ET, December 02 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Wed, 02 Dec 2026 01:00:08 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 23:44:34 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">7b44e433-46db-4a90-bf9d-421f0968ed4b</guid>
-      <description>Originally published Wed 02 Dec 2026 02:09 IST.
+      <guid isPermaLink="false">5759623f-49b8-47a9-bf7d-087119afa5b7</guid>
+      <description>Originally published Thu 03 Dec 2026 01:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/fdc30bcc-fe3a-4b89-bf0d-0bdf93a8ce31/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=fdc30bcc-fe3a-4b89-bf0d-0bdf93a8ce31&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261201-1900-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/602f0a2b-6eeb-460b-b717-9c98b8211850/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=602f0a2b-6eeb-460b-b717-9c98b8211850&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261202-1800-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Tue 21:00): tagesschau 20:00 Uhr, 01.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3630412.html</link>
-      <pubDate>Wed, 02 Dec 2026 00:59:08 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Wed 21:00): tagesschau 20:00 Uhr, 02.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3632772.html</link>
+      <pubDate>Wed, 02 Dec 2026 23:43:34 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">24cc76fb-6af2-4f78-8be6-6bd3d204157d-SENDUNGSAUDIO</guid>
-      <description>Originally published Tue 01 Dec 2026 21:00 IST.
+      <guid isPermaLink="false">0c60f1ca-ad97-4f0e-83de-be669587c09b-SENDUNGSAUDIO</guid>
+      <description>Originally published Wed 02 Dec 2026 21:00 IST.
 
-US-Autohersteller Ford kündigt Schließung der Produktion in Köln an bis Mitte 2028, Autoindustrie in der Krise, Koalition einigt sich offenbar auf Kompromiss über die abschlagsfreie Rente nach 45 Beitragsjahren, Terrorverdacht in Trier: Tatverdächtigter kündigte Selbstmordattentat an, Diskussion über ein Böllerverbot in Deutschland, Welt-Aids-Tag: Die Zahlen steigen wieder, Britischer Schauspieler Michael Caine gestorben, Das Wetter</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1201/AU-20261201-2027-0800.mp3" length="15458083" type="audio/mpeg"/>
+Bundeskabinett einigt sich auf Spritpreisdeckel an Tankstellen, Bundesregierung beschließt weniger Bürokratie bei Bauvorhaben, Deutsche Bahn will mehr Geld in Sicherheit investieren, Russland greift weiter mehrere Regionen in der Ukraine an, NATO-Außenminister beraten über wachsende Bedrohung durch Russland, Unwetter mit Starkregen verschärft Not im Gazastreifen, US-Investor Warren Buffett stirbt im Alter von 96 Jahren, Das Wetter</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1202/AU-20261202-2044-3800.mp3" length="15303331" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Wed 02:00): Die Nachrichten vom 02.12.2026, 01:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47080.html</link>
-      <pubDate>Wed, 02 Dec 2026 00:58:08 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Thu 01:00): Die Nachrichten vom 03.12.2026, 00:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47136.html</link>
+      <pubDate>Wed, 02 Dec 2026 23:42:34 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">b6e972bb-8ca2-53b2-93cb-b332e4f2a3b6</guid>
-      <description>Originally published Wed 02 Dec 2026 02:00 IST.
+      <guid isPermaLink="false">b96ec2e4-9f75-5bc1-9803-eb0a289729ad</guid>
+      <description>Originally published Thu 03 Dec 2026 01:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/02/nachrichten_dlf_20261202_0100_b80d0c88.mp3?refId=nachrichten-108" length="5013190" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/03/nachrichten_dlf_20261203_0000_aafc79d6.mp3?refId=nachrichten-108" length="5006921" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Tue 19:34): Abendjournal um 18 (01.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-01122026</link>
-      <pubDate>Wed, 02 Dec 2026 00:57:08 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Wed 19:34): Abendjournal um 18 (02.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-02122026</link>
+      <pubDate>Wed, 02 Dec 2026 23:41:34 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_a5d9e6c56e3c4547a9513bfe2d5f3356</guid>
-      <description>Originally published Tue 01 Dec 2026 19:34 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_a5d9e6c56e3c4547a9513bfe2d5f3356.mp3?etag=e562d78c33d565418bc6c216b3f6779f" length="36582158" type="audio/mpeg"/>
+      <guid isPermaLink="false">di_oe1_journale_da1_35eed84e2b5f44b8bc47581a2e6ea28c</guid>
+      <description>Originally published Wed 02 Dec 2026 19:34 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_35eed84e2b5f44b8bc47581a2e6ea28c.mp3?etag=9e9c21683437892ed60ccad07fa67783" length="36390735" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Tue 19:17): Böllerdebatte | SPD wirbt für RGR | Mieterin verklagt</title>
-      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/boellerdebatte-spd-wirbt-fuer-rgr-mieterin-verklagt.html</link>
-      <pubDate>Wed, 02 Dec 2026 00:56:08 +0000</pubDate>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Wed 21:22): Love-Scamming und Hawala: Organisierte Kriminalität verursacht hohe Schäden</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/love-scamming-und-hawala-organisierte-kriminalitaet-verursacht-hohe-schaeden/2124755</link>
+      <pubDate>Wed, 02 Dec 2026 23:40:34 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/b6/20/b6201cb6-aca0-4937-b300-3a3295b8fa8f/b6201cb6-aca0-4937-b300-3a3295b8fa8f_mp3-256kd.mp3</guid>
-      <description>Originally published Tue 01 Dec 2026 19:17 IST.
+      <guid isPermaLink="false">bcf5e9fd-abb2-4676-86c2-de4df284f3db</guid>
+      <description>Originally published Wed 02 Dec 2026 21:22 IST.
 
-Die Mehrheit der Deutschen ist f&amp;#252;r ein B&amp;#246;llerverbot an Silvester. Innenminister Dobrindt sperrt sich noch. Wie wird das in Berlin gesehen? Au&amp;#223;erdem: Linker SPD-Fl&amp;#252;gel sieht &quot;echte Chance&quot; f&amp;#252;r RGR; Prozess Sch&amp;#246;nhauser Allee 69 - Mieterin auf 46 000 verklagt; Pergamonmuseum - wie l&amp;#228;uft Ticket-VVK?
+Organisierte Kriminalität hat viele Gesichter, so das bayerische Landeskriminalamt. Vor allem aber: Das kriminelle Gegenüber wird dank der Digitalisierung immer professioneller.</description>
+      <enclosure url="https://media.neuland.br.de/file/2124755/c/feed/love-scamming-und-hawala-organisierte-kriminalitaet-verursacht-hohe-schaeden.mp3" length="9062445" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Wed 19:17): Berlin-Trend | Dauerbaustelle Ringbahn | Antisemitismus-Beauftragte</title>
+      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/berlin-trend-dauerbaustelle-ringbahn-antisemitismus-beauftragte.html</link>
+      <pubDate>Wed, 02 Dec 2026 23:39:34 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
+      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/fd/04/fd041f37-441c-4543-91ca-5b7f48c5f8e0/fd041f37-441c-4543-91ca-5b7f48c5f8e0_mp3-256kd.mp3</guid>
+      <description>Originally published Wed 02 Dec 2026 19:17 IST.
+
+Laut Berlin-Trend lehnt die Mehrheit der Berliner SPD-W&amp;#228;hler eine Koalition mit der Linkspartei ab. Au&amp;#223;erdem: Ringbahn ab heute abschnittsweise unterbrochen; Antrittsbesuch der Antisemitismus-Beauftragten; Serienvergewaltiger Marvin S. erneut verurteilt.
 &amp;#160;
 &quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
-      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/b6/20/b6201cb6-aca0-4937-b300-3a3295b8fa8f/b6201cb6-aca0-4937-b300-3a3295b8fa8f_mp3-256kd.mp3" length="27842070" type="audio/x-mpeg"/>
+      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/fd/04/fd041f37-441c-4543-91ca-5b7f48c5f8e0/fd041f37-441c-4543-91ca-5b7f48c5f8e0_mp3-256kd.mp3" length="31137550" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Tue 19:05): Welt-Aids-Tag: Wo und warum die HIV-Infektionen in Deutschland wieder ansteigen</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/welt-aids-tag-wo-und-warum-die-hiv-infektionen-in-deutschland-wieder-ansteigen/2124713</link>
-      <pubDate>Wed, 02 Dec 2026 00:55:08 +0000</pubDate>
-      <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">156b5331-71b5-4c92-9192-bffb5e3426e7</guid>
-      <description>Originally published Tue 01 Dec 2026 19:05 IST.
-
-Eine kleine rote Schleife: Sie ist ein Zeichen der Solidarität und soll am heutigen Welt-AIDS-Tag auf die Gefahren einer Infektion aufmerksam machen und für mehr Aufklärungs-Bewusstsein sorgen.</description>
-      <enclosure url="https://media.neuland.br.de/file/2124713/c/feed/welt-aids-tag-wo-und-warum-die-hiv-infektionen-in-deutschland-wieder-ansteigen.mp3" length="7786029" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Tue 18:53): North Korea leader on historic visit to China</title>
-      <link>http://www.bbc.co.uk/programmes/p0pqvp84</link>
-      <pubDate>Wed, 02 Dec 2026 00:54:08 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Wed 16:35): US concerned Ukraine war threat is growing</title>
+      <link>http://www.bbc.co.uk/programmes/p0pr215s</link>
+      <pubDate>Wed, 02 Dec 2026 23:38:34 +0000</pubDate>
       <itunes:episode>8</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pqvp84</guid>
-      <description>Originally published Tue 01 Dec 2026 18:53 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0pr215s</guid>
+      <description>Originally published Wed 02 Dec 2026 16:35 IST.
 
-&lt;p&gt;The North Korean leader Kim Jong Un is in Beijing for talks with President Xi Jinping - his first state visit to China since coming to power 15 years ago. Beijing is trying to strengthen its influence on North Korea at a time when the country has been drawing closer to Russia. For his part, Mr Kim is hoping to boost his own international standing, and make his country less isolated on the world stage. &lt;/p&gt;&lt;p&gt;Also: The lower house of India's parliament votes to increase its number of seats by about 50%, in a significant win for the governing BJP-led coalition. The United Nations says it believes Israel may have committed war crimes and crimes against humanity in Lebanon this year, including intentional killings, forcibly displacing hundreds of thousands of people and razing entire villages. Israel has rejected the UN report. Meanwhile, our correspondent has visited Palestinian communities attacked by Israeli settlers in the West Bank. The tech giant Anthropic says its AI models have identified a new theoretical method for solving the complex mathematical problems behind privacy and security on the internet - raising concerns that artificial intelligence could gain access to the world's most sensitive information. The Democratic Republic of the Congo trials a new Ebola vaccine, as the death toll for the latest outbreak passes 6,000.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;The American Secretary of State Marco Rubio says the US is concerned that the Ukraine war could spread into NATO territory. He was speaking ahead of a meeting of NATO foreign ministers in Brussels. The talks come on the same day that six people were killed in a Russian strike on Kharkiv central bus station. Also: &quot;panic buttons&quot; are being installed in public spaces in the Pakistani city of Lahore in an effort to improve safety of women and girls. The Indonesian orangutan Beni completes his rehabilitation and prepares to return to his home in the forests of Borneo. More than 220 migrants die after a boat capsizes off Mauritania. The mass trial of hundreds of alleged gang members starts in El Salvador. And the author of a book covering the largest peasant revolt in Europe, &quot;Summer of Fire and Blood&quot;, is awarded Britain's top history writing prize. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
-Photo: Chinese President Xi Jinping and North Korean leader Kim Jong Un at the Great Hall of the People in Beijing, China, December 1, 2026. 
-Credit: REUTERS&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqvndy.mp3" length="15520000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: US Secretary of State Marco Rubio attends a NATO meeting in Brussels, Belgium. 
+Credit: Olivier Matthys -  EPA/Shutterstock&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr1zyd.mp3" length="13528000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
