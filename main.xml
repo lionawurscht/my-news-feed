@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:41:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:19:24 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,93 +13,95 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Fri 12:09): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3636206.html</link>
-      <pubDate>Fri, 04 Dec 2026 12:41:40 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Fri 22:43): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3637634.html</link>
+      <pubDate>Fri, 04 Dec 2026 21:19:24 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">a27beba0-8df5-4b08-a011-4dce471af2aa</guid>
-      <description>Originally published Fri 04 Dec 2026 12:09 IST.
+      <guid isPermaLink="false">07c9b3a9-390e-46c1-b757-690349c7038c</guid>
+      <description>Originally published Fri 04 Dec 2026 22:43 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1204/AU-20261204-1109-0700.mp3" length="2422027" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1204/AU-20261204-2143-1600.mp3" length="1901707" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Fri 14:09): 7am ET, December 04 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Fri 23:10): 4pm ET, December 04 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Fri, 04 Dec 2026 12:40:40 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 21:18:24 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">ecced058-6818-4740-960a-03afbb547854</guid>
-      <description>Originally published Fri 04 Dec 2026 14:09 IST.
+      <guid isPermaLink="false">b91641f7-3ff9-4a27-b097-5a102badba65</guid>
+      <description>Originally published Fri 04 Dec 2026 23:10 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/0a6beb4f-d0be-4e18-aca5-ff1482d82150/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=0a6beb4f-d0be-4e18-aca5-ff1482d82150&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261204-0700-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/abde9865-44a5-4f42-a7dc-b05211016cbb/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=abde9865-44a5-4f42-a7dc-b05211016cbb&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261204-1600-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Thu 21:00): tagesschau 20:00 Uhr, 03.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3635162.html</link>
-      <pubDate>Fri, 04 Dec 2026 12:39:40 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Fri 21:00): tagesschau 20:00 Uhr, 04.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3637598.html</link>
+      <pubDate>Fri, 04 Dec 2026 21:17:24 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">d6b205a7-e295-4dc3-a925-5245b6058f89-SENDUNGSAUDIO</guid>
-      <description>Originally published Thu 03 Dec 2026 21:00 IST.
+      <guid isPermaLink="false">a28f39d5-098d-479d-a86b-16a249b08405-SENDUNGSAUDIO</guid>
+      <description>Originally published Fri 04 Dec 2026 21:00 IST.
 
-Russischer Drohnenangriff nahe der Deutschen Botschaft in Kiew sorgt für Spannungen, Bundesgesundheitsminister Linnemann plant in dringenden Fällen eine Sieben-Tage-Garantie bei Facharztterminen, Bundesverwaltungsgericht in Leipzig bestätigt Nachweispflicht bei Masernimpfung, SPD und Grüne wollen mit Gegenkandidatin Wahl eines ersten AfD-Ministerpräsidenten in Sachsen-Anhalt verhindern, Kinder- und Jugendgipfel in Bonn, Wachsender Einfluss von türkeistämmigen Mafiabanden laut vertraulichem Lagebericht des Bundeskriminalamtes, Nvidia-Chef Huang muss wegen Affäre mit einer mutmaßlichen Spionin für China vor dem US-Senat aussagen, EU-Kommission geht wegen betrügerischer Werbeanzeigen gegen Technologiekonzern Meta vor, Das Wetter</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1203/AU-20261203-2051-3200.mp3" length="15182370" type="audio/mpeg"/>
+Schwerer Unfall in Russlands wichtigstem Forschungszentrum für Atomwaffen, Grüne stecken auf Bundesparteitag zukünftigen Kurs ab, Schwarz-rote Koalition einigt sich auf Nachbesserungen bei der Pflegereform, Gleichstromleitung &quot;Ultranet&quot; zwischen Nordrhein-Westfalen und Baden-Württemberg in Betrieb genommen, Offene Fragen nach Aussagen von Nvidia-Chef Huang vor US-Senat wegen mutmaßlicher Spionage-Affäre, 100 Jahre Bauhausgebäude in Dessau, Deutsche Handballerinnen starten mit erstem Pflichtspielsieg seit zehn Jahren in Handball-EM, Trauer um Komponist und Schlagerproduzenten Ralf Siegel, Das Wetter Hinweis: Der Beitrag zum Thema &quot;Handball&quot; darf aus rechtlichen Gründen nicht auf tagesschau.de gezeigt werden.</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1204/AU-20261204-2048-1100.mp3" length="15156642" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Fri 14:23): Mittagsjournal (04.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-04122026</link>
-      <pubDate>Fri, 04 Dec 2026 12:38:40 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Fri 22:59): Die Nachrichten vom 04.12.2026, 21:59 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47250.html</link>
+      <pubDate>Fri, 04 Dec 2026 21:16:24 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_80e0348f2cf7472d98cf82e4b002275e</guid>
-      <description>Originally published Fri 04 Dec 2026 14:23 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_80e0348f2cf7472d98cf82e4b002275e.mp3?etag=1ad1e859697df8b41e0dbf2f446e31d8" length="86841131" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Fri 14:00): Die Nachrichten vom 04.12.2026, 13:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47234.html</link>
-      <pubDate>Fri, 04 Dec 2026 12:37:40 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">e436e326-d472-524d-9b32-5cefa4c78544</guid>
-      <description>Originally published Fri 04 Dec 2026 14:00 IST.
+      <guid isPermaLink="false">75964621-2dd0-5c6c-aa1b-9371ba411f11</guid>
+      <description>Originally published Fri 04 Dec 2026 22:59 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/04/nachrichten_dlf_20261204_1300_cdecf2d6.mp3?refId=nachrichten-108" length="9868622" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/04/nachrichten_dlf_20261204_2159_03db52ae.mp3?refId=nachrichten-108" length="5020713" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Fri 09:00): Kräftemessen im Jemen: Rücken die Huthis entscheidend vor?</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/kraeftemessen-im-jemen-ruecken-die-huthis-entscheidend-vor/2124816</link>
-      <pubDate>Fri, 04 Dec 2026 12:36:40 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Fri 19:36): Abendjournal um 18 (04.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-04122026</link>
+      <pubDate>Fri, 04 Dec 2026 21:15:24 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">di_oe1_journale_da1_b425d46969b640cbabd250399a45c215</guid>
+      <description>Originally published Fri 04 Dec 2026 19:36 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_b425d46969b640cbabd250399a45c215.mp3?etag=ff2faedf5918f4abc186f5c4629120b1" length="36510086" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Fri 19:17): Berliner Koalitionsverhandlungen | Tarifstreit bei Charité | Böllerverbot</title>
+      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/berliner-koalitionsverhandlungen-charite-boellerverbot.html</link>
+      <pubDate>Fri, 04 Dec 2026 21:14:24 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">77e51046-70fb-4e81-af49-cf38db38537b</guid>
-      <description>Originally published Fri 04 Dec 2026 09:00 IST.
+      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/58/26/5826c489-bc2a-43f0-8fca-6295cb49208d/5826c489-bc2a-43f0-8fca-6295cb49208d_mp3-256kd.mp3</guid>
+      <description>Originally published Fri 04 Dec 2026 19:17 IST.
 
-Die Huthis könnten im Jemen entscheidend an Macht gewinnen - wie kann das sein und was wären die Folgen?</description>
-      <enclosure url="https://media.neuland.br.de/file/2124816/c/feed/kraeftemessen-im-jemen-ruecken-die-huthis-entscheidend-vor.mp3" length="9456813" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Thu 19:17): Landesrechnungshof kritisiert Haushaltslage | Sanierung A115 | Schüsse in Tegel</title>
-      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/landesrechnungshof-sanierung-a115-schuesse-in-tegel.html</link>
-      <pubDate>Fri, 04 Dec 2026 12:35:40 +0000</pubDate>
-      <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/f6/9a/f69a6c38-3186-47fa-a1a3-ce9184506ac3/f69a6c38-3186-47fa-a1a3-ce9184506ac3_mp3-256kd.mp3</guid>
-      <description>Originally published Thu 03 Dec 2026 19:17 IST.
-
-Der Berliner Rechnungshof hat sein Jahresbericht vorgestellt - und nennt diverse Beispiele, wo Berlin aus Sicht der Pr&amp;#252;fer mehr Geld ausgibt als er d&amp;#252;rfte. Au&amp;#223;erdem: Teure A115-Sanierung. Ermittlungen nach Sch&amp;#252;ssen in Tegel. Haushalt in Brandenburg.
+Linke, SPD und Gr&amp;#252;ne basteln weiter an einem Koalitionsvertrag. Fest steht: Auch eine neue Landesregierung wird sich nicht alles leisten k&amp;#246;nnen. Berlin hat Schulden und muss sparen. Au&amp;#223;erdem: Tarifstreit bei Charit&amp;#233;. Stimmen zum B&amp;#246;llerverbot. Brandenburg will leichter abschieben k&amp;#246;nnen.
 &amp;#160;
 &quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
-      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/f6/9a/f69a6c38-3186-47fa-a1a3-ce9184506ac3/f69a6c38-3186-47fa-a1a3-ce9184506ac3_mp3-256kd.mp3" length="28693772" type="audio/x-mpeg"/>
+      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/58/26/5826c489-bc2a-43f0-8fca-6295cb49208d/5826c489-bc2a-43f0-8fca-6295cb49208d_mp3-256kd.mp3" length="28801292" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Fri 07:15): Jensen Huang gets fierce public grilling in Congress</title>
-      <link>http://www.bbc.co.uk/programmes/p0prdwhz</link>
-      <pubDate>Fri, 04 Dec 2026 12:34:40 +0000</pubDate>
-      <itunes:episode>8</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0prdwhz</guid>
-      <description>Originally published Fri 04 Dec 2026 07:15 IST.
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Fri 17:59): Cybercrime, Drohnen, AfD: Innenminister beschließen Sicherheitsstrategie</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/cybercrime-drohnen-afd-innenminister-beschliessen-sicherheitsstrategie/2124845</link>
+      <pubDate>Fri, 04 Dec 2026 21:13:24 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
+      <guid isPermaLink="false">bd82741b-8de8-4f22-8160-cd084b67d950</guid>
+      <description>Originally published Fri 04 Dec 2026 17:59 IST.
 
-&lt;p&gt;The Nvidia CEO Jensen Huang has been accused of endangering national security during a fierce grilling on Capitol Hill. He denied his company had knowingly sold restricted AI chips to companies planning to divert them to China, but acknowledged for the first time that his chips had been smuggled there. Also: a Vatican report has found child sexual abuse involving priests is still being hushed up; Mexico arrests four mayors in an investigation into links between politicians and organised crime; the head of the Nobel Peace Prize committee has been ousted from his post; why we should be concerned about people becoming emotionally dependent on robots; the Ukrainian singer who's lifting morale on the battlefield; and the archeologists who think they've found the burial site of Alexander the Great.&lt;/p&gt;&lt;p&gt;(Photo: Nvidia CEO Jensen Huang being sworn in before the Senate Banking Committee hearing in Washington.Credit: Reuters)&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
-Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.&lt;/p&gt;&lt;p&gt;Get i n touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prdw9n.mp3" length="13048000" type="audio/mpeg"/>
+Am Ende ihrer dreitägigen Konferenz fassten sie mehrere einstimmige Beschlüsse, die helfen sollen, die Bevölkerung angesichts der hohen Bedrohungslage zu schützen.</description>
+      <enclosure url="https://media.neuland.br.de/file/2124845/c/feed/cybercrime-drohnen-afd-innenminister-beschliessen-sicherheitsstrategie.mp3" length="9138093" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[EN|In-Depth] BBC Global News Podcast (Fri 18:08): Five killed in explosion at Russian nuclear facility</title>
+      <link>http://www.bbc.co.uk/programmes/p0prjdxx</link>
+      <pubDate>Fri, 04 Dec 2026 21:12:24 +0000</pubDate>
+      <itunes:episode>8</itunes:episode>
+      <guid isPermaLink="false">urn:bbc:podcast:p0prjdxx</guid>
+      <description>Originally published Fri 04 Dec 2026 18:08 IST.
+
+&lt;p&gt;Russia says a fire that killed five people at the nuclear centre in Sarov - 400 kilometres east of Moscow - was caused by an explosion. A statement by the Federal Nuclear Centre said the blast was caused by a powder charge that had &quot;spontaneously detonated at a site manufacturing conventional ammunition&quot;. Also: Police in Indonesia say more than 60 people have died in protests in the western province of Papua. The vice president of the Philippines, Sara Duterte, takes to the stand at her impeachment trial which could see her removed from office over corruption allegations. Could a ruling on same sex marriage in Japan have wider implications? One of the largest diamonds ever found, the Botswana Star, goes on display at Christie's auctioneers in New York. And scientists discover how octopuses grow large brains, giving them impressive intelligence.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.&lt;/p&gt;&lt;p&gt;Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
+Photo: Satellite image showing Sarov, a closed Soviet-era city in Nizhny Novgorod region, Russia.  
+Credit: Google/BBC News&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prj8wk.mp3" length="14248000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
