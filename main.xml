@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:17:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:52:39 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 03:16): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3637784.html</link>
-      <pubDate>Sat, 05 Dec 2026 03:17:03 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 10:23): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3638112.html</link>
+      <pubDate>Sat, 05 Dec 2026 12:52:39 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">90df39d9-d8d9-408e-b3fc-98d6fbb42fb2</guid>
-      <description>Originally published Sat 05 Dec 2026 03:16 IST.
+      <guid isPermaLink="false">0b626a13-b77f-4b06-b585-4a7231acdd16</guid>
+      <description>Originally published Sat 05 Dec 2026 10:23 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1205/AU-20261205-0216-2000.mp3" length="1875239" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1205/AU-20261205-0923-1600.mp3" length="1888651" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sat 05:09): 10pm ET, December 04 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sat 14:10): 7am ET, December 05 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sat, 05 Dec 2026 03:16:03 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 12:51:39 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">b0a872d4-4c83-403e-8b24-161d704069ca</guid>
-      <description>Originally published Sat 05 Dec 2026 05:09 IST.
+      <guid isPermaLink="false">12f8cdb2-9a2f-4096-b9e2-d01f1a82f18a</guid>
+      <description>Originally published Sat 05 Dec 2026 14:10 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/200b3918-2814-4fd3-925f-a9ba81ab9c88/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=200b3918-2814-4fd3-925f-a9ba81ab9c88&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261204-2200-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/79c1bd1b-0eb5-4a38-8c4b-1371b01f5ddf/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=79c1bd1b-0eb5-4a38-8c4b-1371b01f5ddf&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261205-0700-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Fri 21:00): tagesschau 20:00 Uhr, 04.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3637598.html</link>
-      <pubDate>Sat, 05 Dec 2026 03:15:03 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 12:50:39 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">a28f39d5-098d-479d-a86b-16a249b08405-SENDUNGSAUDIO</guid>
       <description>Originally published Fri 04 Dec 2026 21:00 IST.
@@ -46,29 +46,29 @@ Schwerer Unfall in Russlands wichtigstem Forschungszentrum für Atomwaffen, Grü
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1204/AU-20261204-2048-1100.mp3" length="15156642" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 05:00): Die Nachrichten vom 05.12.2026, 04:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47262.html</link>
-      <pubDate>Sat, 05 Dec 2026 03:14:03 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 14:30): Die Nachrichten vom 05.12.2026, 13:30 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47286.html</link>
+      <pubDate>Sat, 05 Dec 2026 12:49:39 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">b7952caf-2f4b-5054-b412-1cba7de2860e</guid>
-      <description>Originally published Sat 05 Dec 2026 05:00 IST.
+      <guid isPermaLink="false">8cbcb101-d9bc-5684-bc44-08f9752e4095</guid>
+      <description>Originally published Sat 05 Dec 2026 14:30 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/05/nachrichten_dlf_20261205_0400_cf24f129.mp3?refId=nachrichten-108" length="4993128" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/05/nachrichten_dlf_20261205_1330_732ec7d8.mp3?refId=nachrichten-108" length="5013190" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Fri 19:36): Abendjournal um 18 (04.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-04122026</link>
-      <pubDate>Sat, 05 Dec 2026 03:13:03 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Sat 14:28): Mittagsjournal (05.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-05122026</link>
+      <pubDate>Sat, 05 Dec 2026 12:48:39 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_b425d46969b640cbabd250399a45c215</guid>
-      <description>Originally published Fri 04 Dec 2026 19:36 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_b425d46969b640cbabd250399a45c215.mp3?etag=ff2faedf5918f4abc186f5c4629120b1" length="36510086" type="audio/mpeg"/>
+      <guid isPermaLink="false">di_oe1_journale_da1_51d10c9fd4bb4ae7b5d965091cd43dc0</guid>
+      <description>Originally published Sat 05 Dec 2026 14:28 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_51d10c9fd4bb4ae7b5d965091cd43dc0.mp3?etag=68c9f51d9a065b2002cb19a3f6ab180a" length="81217785" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Fri 19:17): Berliner Koalitionsverhandlungen | Tarifstreit bei Charité | Böllerverbot</title>
       <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/berliner-koalitionsverhandlungen-charite-boellerverbot.html</link>
-      <pubDate>Sat, 05 Dec 2026 03:12:03 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 12:47:39 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/58/26/5826c489-bc2a-43f0-8fca-6295cb49208d/5826c489-bc2a-43f0-8fca-6295cb49208d_mp3-256kd.mp3</guid>
       <description>Originally published Fri 04 Dec 2026 19:17 IST.
@@ -81,7 +81,7 @@ Linke, SPD und Gr&amp;#252;ne basteln weiter an einem Koalitionsvertrag. Fest st
     <item>
       <title>[DE|Local] BR24 Thema des Tages (Bayern) (Fri 17:59): Cybercrime, Drohnen, AfD: Innenminister beschließen Sicherheitsstrategie</title>
       <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/cybercrime-drohnen-afd-innenminister-beschliessen-sicherheitsstrategie/2124845</link>
-      <pubDate>Sat, 05 Dec 2026 03:11:03 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 12:46:39 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
       <guid isPermaLink="false">bd82741b-8de8-4f22-8160-cd084b67d950</guid>
       <description>Originally published Fri 04 Dec 2026 17:59 IST.
@@ -90,18 +90,17 @@ Am Ende ihrer dreitägigen Konferenz fassten sie mehrere einstimmige Beschlüsse
       <enclosure url="https://media.neuland.br.de/file/2124845/c/feed/cybercrime-drohnen-afd-innenminister-beschliessen-sicherheitsstrategie.mp3" length="9138093" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Fri 18:08): Five killed in explosion at Russian nuclear facility</title>
-      <link>http://www.bbc.co.uk/programmes/p0prjdxx</link>
-      <pubDate>Sat, 05 Dec 2026 03:10:03 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Sat 14:00): The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'</title>
+      <link>http://www.bbc.co.uk/programmes/p0prhpss</link>
+      <pubDate>Sat, 05 Dec 2026 12:45:39 +0000</pubDate>
       <itunes:episode>8</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0prjdxx</guid>
-      <description>Originally published Fri 04 Dec 2026 18:08 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0prhpss</guid>
+      <description>Originally published Sat 05 Dec 2026 14:00 IST.
 
-&lt;p&gt;Russia says a fire that killed five people at the nuclear centre in Sarov - 400 kilometres east of Moscow - was caused by an explosion. A statement by the Federal Nuclear Centre said the blast was caused by a powder charge that had &quot;spontaneously detonated at a site manufacturing conventional ammunition&quot;. Also: Police in Indonesia say more than 60 people have died in protests in the western province of Papua. The vice president of the Philippines, Sara Duterte, takes to the stand at her impeachment trial which could see her removed from office over corruption allegations. Could a ruling on same sex marriage in Japan have wider implications? One of the largest diamonds ever found, the Botswana Star, goes on display at Christie's auctioneers in New York. And scientists discover how octopuses grow large brains, giving them impressive intelligence.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
-Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.&lt;/p&gt;&lt;p&gt;Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
-Photo: Satellite image showing Sarov, a closed Soviet-era city in Nizhny Novgorod region, Russia.  
-Credit: Google/BBC News&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prj8wk.mp3" length="14248000" type="audio/mpeg"/>
+&lt;p&gt;In 2007, Gloria Stewart started the &quot;Home Alone At Christmas&quot; lunches, because she was worried about elderly people spending the holiday on their own. Every year since, hundreds of strangers have come together to enjoy a free meal and great company thanks to Gloria's kindness. She's preparing for her final Christmas lunch this year, and after that she will hand the baton on to a new host.&lt;/p&gt;&lt;p&gt;Also: California has opened its long-awaited Wallis Annenberg Wildlife Crossing near Los Angeles. The bridge is designed to help mountain lions and other animals move safely between habitats in the Santa Monica mountains without risking traffic. We hear about a customised period tracking app and a podcast helping young women in Nepal to better understand their monthly cycle. An Australian police officer shares the story of how he and a colleague unexpectedly helped deliver a baby girl at the side of a road. Venezuela has set a new Guinness World Record for the largest marching band. And the new type of Antarctic sea worm with ''blond locks'' so striking that scientists named it after Dolly Parton.&lt;/p&gt;&lt;p&gt;(Photo: Gloria Stewart, host of the 'Home Alone at Christmas' lunches in Sheffield, UK.
+Credit: BBC)&lt;/p&gt;&lt;p&gt;Presenter: Chantal Hartle
+Music: Iona Hampson&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prhnbf.mp3" length="12712000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
