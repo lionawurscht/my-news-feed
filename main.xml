@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:52:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:05:12 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,87 +13,63 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 10:23): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3638112.html</link>
-      <pubDate>Sat, 05 Dec 2026 12:52:39 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 22:16): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3638876.html</link>
+      <pubDate>Sat, 05 Dec 2026 21:05:12 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">0b626a13-b77f-4b06-b585-4a7231acdd16</guid>
-      <description>Originally published Sat 05 Dec 2026 10:23 IST.
+      <guid isPermaLink="false">b8e207e7-f25b-448b-b501-23ad87bc8814</guid>
+      <description>Originally published Sat 05 Dec 2026 22:16 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1205/AU-20261205-0923-1600.mp3" length="1888651" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1205/AU-20261205-2116-3700.mp3" length="1934731" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sat 14:10): 7am ET, December 05 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sat 22:09): 3pm ET, December 05 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sat, 05 Dec 2026 12:51:39 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 21:04:12 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">12f8cdb2-9a2f-4096-b9e2-d01f1a82f18a</guid>
-      <description>Originally published Sat 05 Dec 2026 14:10 IST.
+      <guid isPermaLink="false">15c3899b-d1ea-47d4-a11d-52802405a6f3</guid>
+      <description>Originally published Sat 05 Dec 2026 22:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/79c1bd1b-0eb5-4a38-8c4b-1371b01f5ddf/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=79c1bd1b-0eb5-4a38-8c4b-1371b01f5ddf&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261205-0700-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/f3ef1cdb-cc90-4b3b-bf07-784bf568b01b/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=f3ef1cdb-cc90-4b3b-bf07-784bf568b01b&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261205-1500-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Fri 21:00): tagesschau 20:00 Uhr, 04.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3637598.html</link>
-      <pubDate>Sat, 05 Dec 2026 12:50:39 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Sat 21:00): tagesschau 20:00 Uhr, 05.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3638858.html</link>
+      <pubDate>Sat, 05 Dec 2026 21:03:12 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">a28f39d5-098d-479d-a86b-16a249b08405-SENDUNGSAUDIO</guid>
-      <description>Originally published Fri 04 Dec 2026 21:00 IST.
+      <guid isPermaLink="false">f9745f53-1da6-400e-82c5-0f8f43bd3a82-SENDUNGSAUDIO</guid>
+      <description>Originally published Sat 05 Dec 2026 21:00 IST.
 
-Schwerer Unfall in Russlands wichtigstem Forschungszentrum für Atomwaffen, Grüne stecken auf Bundesparteitag zukünftigen Kurs ab, Schwarz-rote Koalition einigt sich auf Nachbesserungen bei der Pflegereform, Gleichstromleitung &quot;Ultranet&quot; zwischen Nordrhein-Westfalen und Baden-Württemberg in Betrieb genommen, Offene Fragen nach Aussagen von Nvidia-Chef Huang vor US-Senat wegen mutmaßlicher Spionage-Affäre, 100 Jahre Bauhausgebäude in Dessau, Deutsche Handballerinnen starten mit Sieg in Handball-EM, Trauer um Komponist und Schlagerproduzenten Ralf Siegel, Das Wetter Hinweis: Der Beitrag zum Thema &quot;Handball&quot; darf aus rechtlichen Gründen nicht auf tagesschau.de gezeigt werden.</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1204/AU-20261204-2048-1100.mp3" length="15156642" type="audio/mpeg"/>
+Grünen-Vorsitzende Brantner und Banaszak wiedergewählt, Müller neuer CDU-Landeschef in Sachsen-Anhalt, Mercedes-Benz will alle Werke in Deutschland erhalten, Kandischer Premierminister Mark Carney erhält Karlspreis 2027, Wirtschaftliche Lage in Venezuela, US-Kampfflugzeug nahe der Straße von Hormus abgestürzt, Mronz neuer Präsident des deutschen Olympischen Sportbunds, 12. Spieltag der Fußball-Bundesliga, Komponist und Musikproduzent Ralph Siegel gestorben, Das Wetter Hinweis: Die Beiträge zur &quot;Fußball-Bundesliga&quot; dürfen aus rechtlichen Gründen nicht auf tagesschau.de gezeigt werden.</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1205/AU-20261205-2049-3900.mp3" length="15246102" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 14:30): Die Nachrichten vom 05.12.2026, 13:30 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47286.html</link>
-      <pubDate>Sat, 05 Dec 2026 12:49:39 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 21:00): Die Nachrichten vom 05.12.2026, 20:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47300.html</link>
+      <pubDate>Sat, 05 Dec 2026 21:02:12 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">8cbcb101-d9bc-5684-bc44-08f9752e4095</guid>
-      <description>Originally published Sat 05 Dec 2026 14:30 IST.
+      <guid isPermaLink="false">c8eae25c-8bf3-5ccf-8f05-5eaa112970cf</guid>
+      <description>Originally published Sat 05 Dec 2026 21:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/05/nachrichten_dlf_20261205_1330_732ec7d8.mp3?refId=nachrichten-108" length="5013190" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/05/nachrichten_dlf_20261205_2000_ed93d3c7.mp3?refId=nachrichten-108" length="4979335" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Ö1 Journal um acht (Sat 14:28): Mittagsjournal (05.12.2026)</title>
       <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-05122026</link>
-      <pubDate>Sat, 05 Dec 2026 12:48:39 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 21:01:12 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">di_oe1_journale_da1_51d10c9fd4bb4ae7b5d965091cd43dc0</guid>
       <description>Originally published Sat 05 Dec 2026 14:28 IST.</description>
       <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_51d10c9fd4bb4ae7b5d965091cd43dc0.mp3?etag=68c9f51d9a065b2002cb19a3f6ab180a" length="81217785" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Fri 19:17): Berliner Koalitionsverhandlungen | Tarifstreit bei Charité | Böllerverbot</title>
-      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/berliner-koalitionsverhandlungen-charite-boellerverbot.html</link>
-      <pubDate>Sat, 05 Dec 2026 12:47:39 +0000</pubDate>
-      <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/58/26/5826c489-bc2a-43f0-8fca-6295cb49208d/5826c489-bc2a-43f0-8fca-6295cb49208d_mp3-256kd.mp3</guid>
-      <description>Originally published Fri 04 Dec 2026 19:17 IST.
-
-Linke, SPD und Gr&amp;#252;ne basteln weiter an einem Koalitionsvertrag. Fest steht: Auch eine neue Landesregierung wird sich nicht alles leisten k&amp;#246;nnen. Berlin hat Schulden und muss sparen. Au&amp;#223;erdem: Tarifstreit bei Charit&amp;#233;. Stimmen zum B&amp;#246;llerverbot. Brandenburg will leichter abschieben k&amp;#246;nnen.
-&amp;#160;
-&quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
-      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/58/26/5826c489-bc2a-43f0-8fca-6295cb49208d/5826c489-bc2a-43f0-8fca-6295cb49208d_mp3-256kd.mp3" length="28801292" type="audio/x-mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Fri 17:59): Cybercrime, Drohnen, AfD: Innenminister beschließen Sicherheitsstrategie</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/cybercrime-drohnen-afd-innenminister-beschliessen-sicherheitsstrategie/2124845</link>
-      <pubDate>Sat, 05 Dec 2026 12:46:39 +0000</pubDate>
-      <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">bd82741b-8de8-4f22-8160-cd084b67d950</guid>
-      <description>Originally published Fri 04 Dec 2026 17:59 IST.
-
-Am Ende ihrer dreitägigen Konferenz fassten sie mehrere einstimmige Beschlüsse, die helfen sollen, die Bevölkerung angesichts der hohen Bedrohungslage zu schützen.</description>
-      <enclosure url="https://media.neuland.br.de/file/2124845/c/feed/cybercrime-drohnen-afd-innenminister-beschliessen-sicherheitsstrategie.mp3" length="9138093" type="audio/mpeg"/>
-    </item>
-    <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Sat 14:00): The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'</title>
       <link>http://www.bbc.co.uk/programmes/p0prhpss</link>
-      <pubDate>Sat, 05 Dec 2026 12:45:39 +0000</pubDate>
-      <itunes:episode>8</itunes:episode>
+      <pubDate>Sat, 05 Dec 2026 21:00:12 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0prhpss</guid>
       <description>Originally published Sat 05 Dec 2026 14:00 IST.
 
