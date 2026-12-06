@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sun, 06 Dec 2026 11:22:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:47:48 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,74 +13,63 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 10:36): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3639338.html</link>
-      <pubDate>Sun, 06 Dec 2026 11:22:00 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 18:28): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3639888.html</link>
+      <pubDate>Sun, 06 Dec 2026 19:47:48 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">c3ff5ae6-94e5-4aa9-ad85-7f46d310aad8</guid>
-      <description>Originally published Sun 06 Dec 2026 10:36 IST.
+      <guid isPermaLink="false">11866d62-0c70-4197-b86a-d8e5f41edc76</guid>
+      <description>Originally published Sun 06 Dec 2026 18:28 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1206/AU-20261206-0936-1000.mp3" length="2188939" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1206/AU-20261206-1728-1900.mp3" length="1947019" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sun 13:09): 6am ET, December 06 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sun 21:09): 2pm ET, December 06 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sun, 06 Dec 2026 11:21:00 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 19:46:48 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">09e1c77b-0bcb-45f7-901c-05432258ea9a</guid>
-      <description>Originally published Sun 06 Dec 2026 13:09 IST.
+      <guid isPermaLink="false">a5e6a4e9-1afe-4608-94e9-319577020d70</guid>
+      <description>Originally published Sun 06 Dec 2026 21:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/781d8b86-b6e6-433d-8bab-e71fdd657d8a/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=781d8b86-b6e6-433d-8bab-e71fdd657d8a&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261206-0600-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/130d5986-d37c-44d3-b328-49eb36fad9b4/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=130d5986-d37c-44d3-b328-49eb36fad9b4&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261206-1400-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Sat 21:00): tagesschau 20:00 Uhr, 05.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3638858.html</link>
-      <pubDate>Sun, 06 Dec 2026 11:20:00 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 21:00): Die Nachrichten vom 06.12.2026, 20:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47346.html</link>
+      <pubDate>Sun, 06 Dec 2026 19:45:48 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">f9745f53-1da6-400e-82c5-0f8f43bd3a82-SENDUNGSAUDIO</guid>
-      <description>Originally published Sat 05 Dec 2026 21:00 IST.
-
-Grünen-Vorsitzende Brantner und Banaszak wiedergewählt, Müller neuer CDU-Landeschef in Sachsen-Anhalt, Mercedes-Benz will alle Werke in Deutschland erhalten, Kandischer Premierminister Mark Carney erhält Karlspreis 2027, Wirtschaftliche Lage in Venezuela, US-Kampfflugzeug nahe der Straße von Hormus abgestürzt, Mronz neuer Präsident des deutschen Olympischen Sportbunds, 12. Spieltag der Fußball-Bundesliga, Komponist und Musikproduzent Ralph Siegel gestorben, Das Wetter Hinweis: Die Beiträge zur &quot;Fußball-Bundesliga&quot; dürfen aus rechtlichen Gründen nicht auf tagesschau.de gezeigt werden.</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1205/AU-20261205-2049-3900.mp3" length="15246102" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 13:00): Die Nachrichten vom 06.12.2026, 12:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47330.html</link>
-      <pubDate>Sun, 06 Dec 2026 11:19:00 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">0bf0c9c7-f1b9-581a-bc4b-cddf1e479fd2</guid>
-      <description>Originally published Sun 06 Dec 2026 13:00 IST.
+      <guid isPermaLink="false">aa1bf6f8-84b6-5202-9df6-c67ea0402435</guid>
+      <description>Originally published Sun 06 Dec 2026 21:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/06/nachrichten_dlf_20261206_1200_5202be30.mp3?refId=nachrichten-108" length="9825572" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/06/nachrichten_dlf_20261206_2000_d9ba309e.mp3?refId=nachrichten-108" length="4991874" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Sun 09:19): Morgenjournal um 8 (06.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-06122026</link>
-      <pubDate>Sun, 06 Dec 2026 11:18:00 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Sun 19:23): Abendjournal um 18 (06.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-06122026</link>
+      <pubDate>Sun, 06 Dec 2026 19:44:48 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
+      <guid isPermaLink="false">di_oe1_journale_da1_e4cf6114d588439e8865130c16d981eb</guid>
+      <description>Originally published Sun 06 Dec 2026 19:23 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_e4cf6114d588439e8865130c16d981eb.mp3?etag=bbdaa670eb8b6b2d03c58c92b144427e" length="22112983" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Sun 20:00): Die Bundesdelegiertenkonferenz der Grünen</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/die-bundesdelegiertenkonferenz-der-gruenen/2124877</link>
+      <pubDate>Sun, 06 Dec 2026 19:43:48 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_2d0e908fc1f548c09bc6a2f1d5786de7</guid>
-      <description>Originally published Sun 06 Dec 2026 09:19 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_2d0e908fc1f548c09bc6a2f1d5786de7.mp3?etag=5235a5166e20d923c406607d4a025ae3" length="15048774" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Sun 11:14): Das Wichtigste am Sonntagmorgen</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/das-wichtigste-am-sonntagmorgen-5/2124874</link>
-      <pubDate>Sun, 06 Dec 2026 11:17:00 +0000</pubDate>
-      <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">d541b2d4-db2c-4938-9631-6b3bd7d8ac20</guid>
-      <description>Originally published Sun 06 Dec 2026 11:14 IST.
+      <guid isPermaLink="false">60b32a87-3508-4ae6-a8f8-46480eba79ae</guid>
+      <description>Originally published Sun 06 Dec 2026 20:00 IST.
 
-Führende Bundespolitiker der Union warnen Parteikollegen vor Stimmen für den AfD Politiker Ulrich Siegmund bei der Ministerpräsidentenwahl in Sachsen-Anhalt.</description>
-      <enclosure url="https://media.neuland.br.de/file/2124874/c/feed/das-wichtigste-am-sonntagmorgen-5.mp3" length="16097709" type="audio/mpeg"/>
+Die Bundesdelegiertenkonferenz der Grünen geht zu Ende. Die Partei will ihr wirtschaftspoltisches Profil schärfen und so neue Wählerschichten für sich gewinnen.</description>
+      <enclosure url="https://media.neuland.br.de/file/2124877/c/feed/die-bundesdelegiertenkonferenz-der-gruenen.mp3" length="14670765" type="audio/mpeg"/>
     </item>
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Sun 05:50): US military executes Fort Hood killer by firing squad</title>
       <link>http://www.bbc.co.uk/programmes/p0prr3vv</link>
-      <pubDate>Sun, 06 Dec 2026 11:16:00 +0000</pubDate>
-      <itunes:episode>7</itunes:episode>
+      <pubDate>Sun, 06 Dec 2026 19:42:48 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0prr3vv</guid>
       <description>Originally published Sun 06 Dec 2026 05:50 IST.
 
