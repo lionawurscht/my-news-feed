@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sun, 06 Dec 2026 02:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:22:00 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 03:55): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3639028.html</link>
-      <pubDate>Sun, 06 Dec 2026 02:55:48 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 10:36): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3639338.html</link>
+      <pubDate>Sun, 06 Dec 2026 11:22:00 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">fd8eb4a9-c2a8-4da7-a33d-b9fd14f35137</guid>
-      <description>Originally published Sun 06 Dec 2026 03:55 IST.
+      <guid isPermaLink="false">c3ff5ae6-94e5-4aa9-ad85-7f46d310aad8</guid>
+      <description>Originally published Sun 06 Dec 2026 10:36 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1206/AU-20261206-0255-1100.mp3" length="1971220" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1206/AU-20261206-0936-1000.mp3" length="2188939" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sun 04:09): 9pm ET, December 05 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sun 13:09): 6am ET, December 06 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sun, 06 Dec 2026 02:54:48 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 11:21:00 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">aa5bd0a4-1a01-406c-8e9a-0185cb6d1668</guid>
-      <description>Originally published Sun 06 Dec 2026 04:09 IST.
+      <guid isPermaLink="false">09e1c77b-0bcb-45f7-901c-05432258ea9a</guid>
+      <description>Originally published Sun 06 Dec 2026 13:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/ac6a0f5c-b32c-49a0-99c2-da9634ed1099/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=ac6a0f5c-b32c-49a0-99c2-da9634ed1099&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261205-2100-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/781d8b86-b6e6-433d-8bab-e71fdd657d8a/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=781d8b86-b6e6-433d-8bab-e71fdd657d8a&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261206-0600-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Sat 21:00): tagesschau 20:00 Uhr, 05.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3638858.html</link>
-      <pubDate>Sun, 06 Dec 2026 02:53:48 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 11:20:00 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">f9745f53-1da6-400e-82c5-0f8f43bd3a82-SENDUNGSAUDIO</guid>
       <description>Originally published Sat 05 Dec 2026 21:00 IST.
@@ -46,37 +46,50 @@ Grünen-Vorsitzende Brantner und Banaszak wiedergewählt, Müller neuer CDU-Land
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1205/AU-20261205-2049-3900.mp3" length="15246102" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 03:59): Die Nachrichten vom 06.12.2026, 02:59 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47312.html</link>
-      <pubDate>Sun, 06 Dec 2026 02:52:48 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 13:00): Die Nachrichten vom 06.12.2026, 12:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47330.html</link>
+      <pubDate>Sun, 06 Dec 2026 11:19:00 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">346b1e01-86cd-5cfc-a046-cb9b177648ba</guid>
-      <description>Originally published Sun 06 Dec 2026 03:59 IST.
+      <guid isPermaLink="false">0bf0c9c7-f1b9-581a-bc4b-cddf1e479fd2</guid>
+      <description>Originally published Sun 06 Dec 2026 13:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/06/nachrichten_dlf_20261206_0259_67144cbc.mp3?refId=nachrichten-108" length="5051642" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/06/nachrichten_dlf_20261206_1200_5202be30.mp3?refId=nachrichten-108" length="9825572" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Sat 14:28): Mittagsjournal (05.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-05122026</link>
-      <pubDate>Sun, 06 Dec 2026 02:51:48 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Sun 09:19): Morgenjournal um 8 (06.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-06122026</link>
+      <pubDate>Sun, 06 Dec 2026 11:18:00 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_51d10c9fd4bb4ae7b5d965091cd43dc0</guid>
-      <description>Originally published Sat 05 Dec 2026 14:28 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_51d10c9fd4bb4ae7b5d965091cd43dc0.mp3?etag=68c9f51d9a065b2002cb19a3f6ab180a" length="81217785" type="audio/mpeg"/>
+      <guid isPermaLink="false">di_oe1_journale_da1_2d0e908fc1f548c09bc6a2f1d5786de7</guid>
+      <description>Originally published Sun 06 Dec 2026 09:19 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_2d0e908fc1f548c09bc6a2f1d5786de7.mp3?etag=5235a5166e20d923c406607d4a025ae3" length="15048774" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Sat 14:00): The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'</title>
-      <link>http://www.bbc.co.uk/programmes/p0prhpss</link>
-      <pubDate>Sun, 06 Dec 2026 02:50:48 +0000</pubDate>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Sun 11:14): Das Wichtigste am Sonntagmorgen</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/das-wichtigste-am-sonntagmorgen-5/2124874</link>
+      <pubDate>Sun, 06 Dec 2026 11:17:00 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0prhpss</guid>
-      <description>Originally published Sat 05 Dec 2026 14:00 IST.
+      <guid isPermaLink="false">d541b2d4-db2c-4938-9631-6b3bd7d8ac20</guid>
+      <description>Originally published Sun 06 Dec 2026 11:14 IST.
 
-&lt;p&gt;In 2007, Gloria Stewart started the &quot;Home Alone At Christmas&quot; lunches, because she was worried about elderly people spending the holiday on their own. Every year since, hundreds of strangers have come together to enjoy a free meal and great company thanks to Gloria's kindness. She's preparing for her final Christmas lunch this year, and after that she will hand the baton on to a new host.&lt;/p&gt;&lt;p&gt;Also: California has opened its long-awaited Wallis Annenberg Wildlife Crossing near Los Angeles. The bridge is designed to help mountain lions and other animals move safely between habitats in the Santa Monica mountains without risking traffic. We hear about a customised period tracking app and a podcast helping young women in Nepal to better understand their monthly cycle. An Australian police officer shares the story of how he and a colleague unexpectedly helped deliver a baby girl at the side of a road. Venezuela has set a new Guinness World Record for the largest marching band. And the new type of Antarctic sea worm with ''blond locks'' so striking that scientists named it after Dolly Parton.&lt;/p&gt;&lt;p&gt;(Photo: Gloria Stewart, host of the 'Home Alone at Christmas' lunches in Sheffield, UK.
-Credit: BBC)&lt;/p&gt;&lt;p&gt;Presenter: Chantal Hartle
-Music: Iona Hampson&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prhnbf.mp3" length="12712000" type="audio/mpeg"/>
+Führende Bundespolitiker der Union warnen Parteikollegen vor Stimmen für den AfD Politiker Ulrich Siegmund bei der Ministerpräsidentenwahl in Sachsen-Anhalt.</description>
+      <enclosure url="https://media.neuland.br.de/file/2124874/c/feed/das-wichtigste-am-sonntagmorgen-5.mp3" length="16097709" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[EN|In-Depth] BBC Global News Podcast (Sun 05:50): US military executes Fort Hood killer by firing squad</title>
+      <link>http://www.bbc.co.uk/programmes/p0prr3vv</link>
+      <pubDate>Sun, 06 Dec 2026 11:16:00 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
+      <guid isPermaLink="false">urn:bbc:podcast:p0prr3vv</guid>
+      <description>Originally published Sun 06 Dec 2026 05:50 IST.
+
+&lt;p&gt;The US military has executed Nidal Hasan by firing squad at the Fort Hood base, where he killed 13 people. Survivors of the mass shooting described it as a moment of closure. Also: Pakistan's army fights separatist rebels to free hostages in Balochistan; who will be the UN's next leader; Welsh sheep are put inside virtual fences; and a music composer explains how the soundtrack to &quot;Behemoth!&quot; was a group project. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
+Photo: Former US army major, Nidal Hasan, who shot dead 13 people at Fort Hood, Texas. 
+Credit: Bell County Sheriff's Office&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prr3rh.mp3" length="14560000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
