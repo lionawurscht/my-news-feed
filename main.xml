@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:05:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:55:48 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 22:16): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3638876.html</link>
-      <pubDate>Sat, 05 Dec 2026 21:05:12 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 03:55): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3639028.html</link>
+      <pubDate>Sun, 06 Dec 2026 02:55:48 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">b8e207e7-f25b-448b-b501-23ad87bc8814</guid>
-      <description>Originally published Sat 05 Dec 2026 22:16 IST.
+      <guid isPermaLink="false">fd8eb4a9-c2a8-4da7-a33d-b9fd14f35137</guid>
+      <description>Originally published Sun 06 Dec 2026 03:55 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1205/AU-20261205-2116-3700.mp3" length="1934731" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1206/AU-20261206-0255-1100.mp3" length="1971220" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sat 22:09): 3pm ET, December 05 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sun 04:09): 9pm ET, December 05 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sat, 05 Dec 2026 21:04:12 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 02:54:48 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">15c3899b-d1ea-47d4-a11d-52802405a6f3</guid>
-      <description>Originally published Sat 05 Dec 2026 22:09 IST.
+      <guid isPermaLink="false">aa5bd0a4-1a01-406c-8e9a-0185cb6d1668</guid>
+      <description>Originally published Sun 06 Dec 2026 04:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/f3ef1cdb-cc90-4b3b-bf07-784bf568b01b/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=f3ef1cdb-cc90-4b3b-bf07-784bf568b01b&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261205-1500-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/ac6a0f5c-b32c-49a0-99c2-da9634ed1099/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=ac6a0f5c-b32c-49a0-99c2-da9634ed1099&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261205-2100-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Sat 21:00): tagesschau 20:00 Uhr, 05.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3638858.html</link>
-      <pubDate>Sat, 05 Dec 2026 21:03:12 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 02:53:48 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">f9745f53-1da6-400e-82c5-0f8f43bd3a82-SENDUNGSAUDIO</guid>
       <description>Originally published Sat 05 Dec 2026 21:00 IST.
@@ -46,20 +46,20 @@ Grünen-Vorsitzende Brantner und Banaszak wiedergewählt, Müller neuer CDU-Land
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1205/AU-20261205-2049-3900.mp3" length="15246102" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 21:00): Die Nachrichten vom 05.12.2026, 20:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47300.html</link>
-      <pubDate>Sat, 05 Dec 2026 21:02:12 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 03:59): Die Nachrichten vom 06.12.2026, 02:59 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47312.html</link>
+      <pubDate>Sun, 06 Dec 2026 02:52:48 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">c8eae25c-8bf3-5ccf-8f05-5eaa112970cf</guid>
-      <description>Originally published Sat 05 Dec 2026 21:00 IST.
+      <guid isPermaLink="false">346b1e01-86cd-5cfc-a046-cb9b177648ba</guid>
+      <description>Originally published Sun 06 Dec 2026 03:59 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/05/nachrichten_dlf_20261205_2000_ed93d3c7.mp3?refId=nachrichten-108" length="4979335" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/06/nachrichten_dlf_20261206_0259_67144cbc.mp3?refId=nachrichten-108" length="5051642" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Ö1 Journal um acht (Sat 14:28): Mittagsjournal (05.12.2026)</title>
       <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-05122026</link>
-      <pubDate>Sat, 05 Dec 2026 21:01:12 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 02:51:48 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">di_oe1_journale_da1_51d10c9fd4bb4ae7b5d965091cd43dc0</guid>
       <description>Originally published Sat 05 Dec 2026 14:28 IST.</description>
@@ -68,7 +68,7 @@ Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktual
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Sat 14:00): The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'</title>
       <link>http://www.bbc.co.uk/programmes/p0prhpss</link>
-      <pubDate>Sat, 05 Dec 2026 21:00:12 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 02:50:48 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0prhpss</guid>
       <description>Originally published Sat 05 Dec 2026 14:00 IST.
