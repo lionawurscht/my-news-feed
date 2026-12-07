@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sun, 06 Dec 2026 19:47:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:41:22 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,43 +13,54 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 18:28): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3639888.html</link>
-      <pubDate>Sun, 06 Dec 2026 19:47:48 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Mon 02:29): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3640196.html</link>
+      <pubDate>Mon, 07 Dec 2026 01:41:22 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">11866d62-0c70-4197-b86a-d8e5f41edc76</guid>
-      <description>Originally published Sun 06 Dec 2026 18:28 IST.
+      <guid isPermaLink="false">c565e473-a805-4a60-843a-dbee5b681120</guid>
+      <description>Originally published Mon 07 Dec 2026 02:29 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1206/AU-20261206-1728-1900.mp3" length="1947019" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1207/AU-20261207-0128-5400.mp3" length="2064912" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sun 21:09): 2pm ET, December 06 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Mon 03:09): 8pm ET, December 06 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sun, 06 Dec 2026 19:46:48 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 01:40:22 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">a5e6a4e9-1afe-4608-94e9-319577020d70</guid>
-      <description>Originally published Sun 06 Dec 2026 21:09 IST.
+      <guid isPermaLink="false">99495e91-66f6-4e4a-9aab-90887da9dc05</guid>
+      <description>Originally published Mon 07 Dec 2026 03:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/130d5986-d37c-44d3-b328-49eb36fad9b4/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=130d5986-d37c-44d3-b328-49eb36fad9b4&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261206-1400-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/2f877ff4-8af7-47a6-8ae6-73a409d78e2b/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=2f877ff4-8af7-47a6-8ae6-73a409d78e2b&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261206-2000-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 21:00): Die Nachrichten vom 06.12.2026, 20:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47346.html</link>
-      <pubDate>Sun, 06 Dec 2026 19:45:48 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Sun 21:00): tagesschau 20:00 Uhr, 06.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3640060.html</link>
+      <pubDate>Mon, 07 Dec 2026 01:39:22 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">aa1bf6f8-84b6-5202-9df6-c67ea0402435</guid>
+      <guid isPermaLink="false">a2c20f64-02be-4bff-9034-58ec54272dba-SENDUNGSAUDIO</guid>
       <description>Originally published Sun 06 Dec 2026 21:00 IST.
 
+CDU-Landesvorstand will nun doch eigenen Kandidaten bei Ministerpräsidentenwahl in Sachsen-Anhalt aufstellen, Ministerpräsidentin Meloni wirbt bei Kongress ihrer Partei für bessere Zusammenarbeit mir Rechtspopulisten in Frankreich und Spanien, Frist zur Bildung einer Regierung in Israel durch Gadi Eisenkot kurz vor Ablauf, 85. Jahrestag des Angriffs der japanischen Luftwaffe auf den US-Stützpunkt in Pearl Harbor, Oft Heizungsausfälle in der bulgarischen Hauptstadt Sofia wegen Krise des kommunalen Energieversorgers, Betreiber des Teilchenbeschleunigers in Hamburg will modernste Quelle für Röntgenstrahlen bauen, Ergebnisse des 12. Spieltags der Fußball-Bundesliga, Das Wetter Hinweis: Der Beitrag zum Thema &quot;Fußball&quot; darf aus rechtlichen Gründen nicht auf tagesschau.de gezeigt werden.</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1206/AU-20261206-2047-3900.mp3" length="15034914" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Mon 03:00): Die Nachrichten vom 07.12.2026, 02:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47356.html</link>
+      <pubDate>Mon, 07 Dec 2026 01:38:22 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
+      <guid isPermaLink="false">76a480ba-cf95-5cd0-a301-f8135fb82cd6</guid>
+      <description>Originally published Mon 07 Dec 2026 03:00 IST.
+
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/06/nachrichten_dlf_20261206_2000_d9ba309e.mp3?refId=nachrichten-108" length="4991874" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/07/nachrichten_dlf_20261207_0200_3103cabc.mp3?refId=nachrichten-108" length="5031580" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Ö1 Journal um acht (Sun 19:23): Abendjournal um 18 (06.12.2026)</title>
       <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-06122026</link>
-      <pubDate>Sun, 06 Dec 2026 19:44:48 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
+      <pubDate>Mon, 07 Dec 2026 01:37:22 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">di_oe1_journale_da1_e4cf6114d588439e8865130c16d981eb</guid>
       <description>Originally published Sun 06 Dec 2026 19:23 IST.</description>
       <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_e4cf6114d588439e8865130c16d981eb.mp3?etag=bbdaa670eb8b6b2d03c58c92b144427e" length="22112983" type="audio/mpeg"/>
@@ -57,8 +68,8 @@ Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktual
     <item>
       <title>[DE|Local] BR24 Thema des Tages (Bayern) (Sun 20:00): Die Bundesdelegiertenkonferenz der Grünen</title>
       <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/die-bundesdelegiertenkonferenz-der-gruenen/2124877</link>
-      <pubDate>Sun, 06 Dec 2026 19:43:48 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
+      <pubDate>Mon, 07 Dec 2026 01:36:22 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">60b32a87-3508-4ae6-a8f8-46480eba79ae</guid>
       <description>Originally published Sun 06 Dec 2026 20:00 IST.
 
@@ -66,19 +77,15 @@ Die Bundesdelegiertenkonferenz der Grünen geht zu Ende. Die Partei will ihr wir
       <enclosure url="https://media.neuland.br.de/file/2124877/c/feed/die-bundesdelegiertenkonferenz-der-gruenen.mp3" length="14670765" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Sun 05:50): US military executes Fort Hood killer by firing squad</title>
-      <link>http://www.bbc.co.uk/programmes/p0prr3vv</link>
-      <pubDate>Sun, 06 Dec 2026 19:42:48 +0000</pubDate>
-      <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0prr3vv</guid>
-      <description>Originally published Sun 06 Dec 2026 05:50 IST.
+      <title>[EN|In-Depth] BBC Global News Podcast (Sun 22:00): The Global Story: The journalist who took on Rodrigo Duterte</title>
+      <link>http://www.bbc.co.uk/programmes/p0prgyxf</link>
+      <pubDate>Mon, 07 Dec 2026 01:35:22 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
+      <guid isPermaLink="false">urn:bbc:podcast:p0prgyxf</guid>
+      <description>Originally published Sun 06 Dec 2026 22:00 IST.
 
-&lt;p&gt;The US military has executed Nidal Hasan by firing squad at the Fort Hood base, where he killed 13 people. Survivors of the mass shooting described it as a moment of closure. Also: Pakistan's army fights separatist rebels to free hostages in Balochistan; who will be the UN's next leader; Welsh sheep are put inside virtual fences; and a music composer explains how the soundtrack to &quot;Behemoth!&quot; was a group project. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
-Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
-Photo: Former US army major, Nidal Hasan, who shot dead 13 people at Fort Hood, Texas. 
-Credit: Bell County Sheriff's Office&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prr3rh.mp3" length="14560000" type="audio/mpeg"/>
+&lt;p&gt;Maria Ressa, the journalist and Nobel prize winner, has never been afraid to stand up to power. As former Philippine President Rodrigo Duterte begins his trial at the International Criminal Court this week, we speak to Ressa about her fight for press freedom in her home country – and her message to the tech industry. The Global Story brings clarity to politics, business and foreign policy in a time of connection and disruption. For more episodes, just search 'The Global Story' wherever you get your BBC Podcasts.&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prgypq.mp3" length="13288000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
