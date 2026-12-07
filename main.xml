@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 01:41:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:54:38 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,32 +13,54 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Mon 02:29): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3640196.html</link>
-      <pubDate>Mon, 07 Dec 2026 01:41:22 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Mon 12:05): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3641052.html</link>
+      <pubDate>Mon, 07 Dec 2026 10:54:38 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">c565e473-a805-4a60-843a-dbee5b681120</guid>
-      <description>Originally published Mon 07 Dec 2026 02:29 IST.
+      <guid isPermaLink="false">7b305fb1-cba9-4072-9b92-90804292c8d7</guid>
+      <description>Originally published Mon 07 Dec 2026 12:05 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1207/AU-20261207-0128-5400.mp3" length="2064912" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1207/AU-20261207-1105-2200.mp3" length="2418571" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Mon 03:09): 8pm ET, December 06 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Mon 12:09): 5am ET, December 07 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Mon, 07 Dec 2026 01:40:22 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 10:53:38 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">99495e91-66f6-4e4a-9aab-90887da9dc05</guid>
-      <description>Originally published Mon 07 Dec 2026 03:09 IST.
+      <guid isPermaLink="false">a2c7615f-9056-461f-bbfe-5bda3d338d0b</guid>
+      <description>Originally published Mon 07 Dec 2026 12:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/2f877ff4-8af7-47a6-8ae6-73a409d78e2b/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=2f877ff4-8af7-47a6-8ae6-73a409d78e2b&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261206-2000-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/59456d0c-4bf6-412f-8b41-c2c71e314ede/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=59456d0c-4bf6-412f-8b41-c2c71e314ede&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261207-0500-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[HE|Overview] חדשון בעברית קלה (Mon 07:00): חדשון בעברית קלה (07/12/2026)</title>
+      <link>https://hadshon.education.gov.il/</link>
+      <pubDate>Mon, 07 Dec 2026 10:52:38 +0000</pubDate>
+      <itunes:episode>3</itunes:episode>
+      <guid isPermaLink="false">https://tum-files.education.gov.il/hadshon/2026/12/7-12-26.m4a</guid>
+      <description>Originally published Mon 07 Dec 2026 07:00 IST.
+
+• דלג ל
+• משרד החינוך
+• יו&quot;ר 'יָשר!' גדי אַיזֵנקוֹט הוֹדִיעַ אֶמֶש לנשׂיא יִצחָק הֶרצוֹג: עָלָה בְּיָדִי להַרכִּיב מֶמשָלה. הרצוג אִיחֵל לו הַצלָחה רַבָּה וקִיוָוה שֶהמֶמשָלה תוּרחַב בּקָרוֹב
+• אַיזֵנקוֹט אָמר: יָדִי מוּשֶטֶת לכָל הסִיעוֹת שֶמְעוּניָינוֹת להִיכָּנֵס למֶמשַלתִי, כּוֹלֵל הַליכּוּד
+• רָאשֵי 'גוּש השִינוּי' בֵּירכוּ את אַיזנקוֹט. בּליכּוּד אָמרוּ שֶהוּא בּחר בּמֶמשֶלת מִיעוּט הנִשלֶטֶת עַל ידֵי אוֹיבֵי המְדינה
+• הרְשִימָה המְשוּתֶפֶת דוֹרֶשֶת את רָאשוּת וַעֲדַת הפְּנִים בּתְמוּרָה לתְמִיכָה בּמֶמשֶלת אַיזנקוֹט
+• שָנה לפִּיגוּעַ בּחוֹף בּוֹנדַיי: אֲלָפִים הִשתַתפוּ בּאֵירוּעַ מיוּחָד לזֵכֶר הנִרצָחִים
+• תַגלִית לחנוּכּה: נַעַר שֶהִתנַדֵב בּחֲפִירוֹת אַרכֵאוֹלוֹגִיוֹת בּבִקעַת היַרדֵן גִילָה מַטבֵּעַ חַשמוֹנָאִי בּן אַלפַּיִים שָנה
+• בּאֵזוֹר כּפַר אֲדוּמִים אוּתַר אתמול כֶּלב חוֹלֵה כַּלֶבֶת, ובאֵזוֹר קִיבּוּץ בֵּית אַלפָא שֶבּעֵמֶק יִזרְעֶאל אוּתַר תַן חוֹלֵה כַּלֶבת
+• הָעֶרב יַדלִיקוּ יְהוּדִים בּישׂראל ובָעוֹלָם את הנֵר הרְבִיעי של חנוּכּה
+• התַחֲזית: קר וגָשוּם
+• אִם יש לכם תְגוּבוֹת, הֶעָרוֹת והַצָעוֹת לחַדשוֹן - נִשׂמַח לִשמוֹעַ מִכֶּם!</description>
+      <enclosure url="https://tum-files.education.gov.il/hadshon/2026/12/7-12-26.m4a" length="1927566" type="audio/mp4"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Sun 21:00): tagesschau 20:00 Uhr, 06.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3640060.html</link>
-      <pubDate>Mon, 07 Dec 2026 01:39:22 +0000</pubDate>
-      <itunes:episode>3</itunes:episode>
+      <pubDate>Mon, 07 Dec 2026 10:51:38 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
       <guid isPermaLink="false">a2c20f64-02be-4bff-9034-58ec54272dba-SENDUNGSAUDIO</guid>
       <description>Originally published Sun 06 Dec 2026 21:00 IST.
 
@@ -46,30 +68,30 @@ CDU-Landesvorstand will nun doch eigenen Kandidaten bei Ministerpräsidentenwahl
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1206/AU-20261206-2047-3900.mp3" length="15034914" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Mon 03:00): Die Nachrichten vom 07.12.2026, 02:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47356.html</link>
-      <pubDate>Mon, 07 Dec 2026 01:38:22 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">76a480ba-cf95-5cd0-a301-f8135fb82cd6</guid>
-      <description>Originally published Mon 07 Dec 2026 03:00 IST.
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Mon 12:00): Die Nachrichten vom 07.12.2026, 11:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47376.html</link>
+      <pubDate>Mon, 07 Dec 2026 10:50:38 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">4d9235c6-3e84-5aa4-847c-67a043d1d625</guid>
+      <description>Originally published Mon 07 Dec 2026 12:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/07/nachrichten_dlf_20261207_0200_3103cabc.mp3?refId=nachrichten-108" length="5031580" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/07/nachrichten_dlf_20261207_1100_7cf2291c.mp3?refId=nachrichten-108" length="9902477" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Sun 19:23): Abendjournal um 18 (06.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-06122026</link>
-      <pubDate>Mon, 07 Dec 2026 01:37:22 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_e4cf6114d588439e8865130c16d981eb</guid>
-      <description>Originally published Sun 06 Dec 2026 19:23 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_e4cf6114d588439e8865130c16d981eb.mp3?etag=bbdaa670eb8b6b2d03c58c92b144427e" length="22112983" type="audio/mpeg"/>
+      <title>[DE|Primary] Ö1 Journal um acht (Mon 09:28): Morgenjournal um 8 (07.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-07122026</link>
+      <pubDate>Mon, 07 Dec 2026 10:49:38 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
+      <guid isPermaLink="false">di_oe1_journale_da1_b8aae72451614c6e9bec1173e30f465e</guid>
+      <description>Originally published Mon 07 Dec 2026 09:28 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_b8aae72451614c6e9bec1173e30f465e.mp3?etag=59d15ac30b53b5fa9859c498eaa94313" length="29253300" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Local] BR24 Thema des Tages (Bayern) (Sun 20:00): Die Bundesdelegiertenkonferenz der Grünen</title>
       <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/die-bundesdelegiertenkonferenz-der-gruenen/2124877</link>
-      <pubDate>Mon, 07 Dec 2026 01:36:22 +0000</pubDate>
-      <itunes:episode>6</itunes:episode>
+      <pubDate>Mon, 07 Dec 2026 10:48:38 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
       <guid isPermaLink="false">60b32a87-3508-4ae6-a8f8-46480eba79ae</guid>
       <description>Originally published Sun 06 Dec 2026 20:00 IST.
 
@@ -77,15 +99,18 @@ Die Bundesdelegiertenkonferenz der Grünen geht zu Ende. Die Partei will ihr wir
       <enclosure url="https://media.neuland.br.de/file/2124877/c/feed/die-bundesdelegiertenkonferenz-der-gruenen.mp3" length="14670765" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Sun 22:00): The Global Story: The journalist who took on Rodrigo Duterte</title>
-      <link>http://www.bbc.co.uk/programmes/p0prgyxf</link>
-      <pubDate>Mon, 07 Dec 2026 01:35:22 +0000</pubDate>
-      <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0prgyxf</guid>
-      <description>Originally published Sun 06 Dec 2026 22:00 IST.
+      <title>[EN|In-Depth] BBC Global News Podcast (Mon 07:21): Eisenkot announces new government to oust Netanyahu</title>
+      <link>http://www.bbc.co.uk/programmes/p0prvtxp</link>
+      <pubDate>Mon, 07 Dec 2026 10:47:38 +0000</pubDate>
+      <itunes:episode>8</itunes:episode>
+      <guid isPermaLink="false">urn:bbc:podcast:p0prvtxp</guid>
+      <description>Originally published Mon 07 Dec 2026 07:21 IST.
 
-&lt;p&gt;Maria Ressa, the journalist and Nobel prize winner, has never been afraid to stand up to power. As former Philippine President Rodrigo Duterte begins his trial at the International Criminal Court this week, we speak to Ressa about her fight for press freedom in her home country – and her message to the tech industry. The Global Story brings clarity to politics, business and foreign policy in a time of connection and disruption. For more episodes, just search 'The Global Story' wherever you get your BBC Podcasts.&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prgypq.mp3" length="13288000" type="audio/mpeg"/>
+&lt;p&gt;Israel's opposition leader, Gadi Eisenkot, has announced he's forming the next government after weeks of negotiations in the wake of October's inconclusive election. In a televised address, Mr Eisenkot described it as an emergency administration and said negotiations would continue to broaden his coalition.The government - which would oust Israel's longest serving prime minister, Benjamin Netanyahu - must still be approved by parliament.&lt;/p&gt;&lt;p&gt;Also: Thousands of people have taken part in a ceremony at Bondi Beach in Sydney, Australia, to remember the people killed there in an anti-semitic attack almost a year ago. The English Premier League has published a 958-page report listing details of how the football club, Manchester City, was found guilty of more than 100 breaches of financial rules. In Iran, women have finally been allowed to apply for motorbike licences, but under strict rules. The head of OpenAi, Sam Altman, says the US government is seeking to oversee work by AI firms on encryption protocols- amid reports that security officials are considering imposing broad restrictions. Why fake home photos or 'housefishing' are making finding a rental in New York city even harder... and India deploys commandos, thermal drones and goats in a bid to find a tiger that escaped from a zoo.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Israel's Yashar party leader Eisenkot attends a faction meeting at the Knesset in Jerusalem, November 17, 2026
+Credit: REUTERS/Ronen Zvulun/File Photo&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prvtvt.mp3" length="14952000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
