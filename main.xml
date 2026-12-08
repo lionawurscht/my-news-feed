@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:35:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:59:16 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,96 +13,85 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Tue 11:32): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3643200.html</link>
-      <pubDate>Tue, 08 Dec 2026 11:35:00 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Tue 20:36): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3644618.html</link>
+      <pubDate>Tue, 08 Dec 2026 22:59:16 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">f6699b72-9cc9-4b1b-b028-ce9a6a3e42d3</guid>
-      <description>Originally published Tue 08 Dec 2026 11:32 IST.
+      <guid isPermaLink="false">3a77c0e6-c5ae-43fe-99d9-2690ba1dc0f0</guid>
+      <description>Originally published Tue 08 Dec 2026 20:36 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1208/AU-20261208-1032-3500.mp3" length="2079499" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1208/AU-20261208-1936-4600.mp3" length="2217739" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Tue 13:09): 6am ET, December 08 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Wed 00:09): 5pm ET, December 08 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Tue, 08 Dec 2026 11:34:00 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 22:58:16 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">11a2b3ca-8fc8-43d2-aec2-22bb1beff557</guid>
-      <description>Originally published Tue 08 Dec 2026 13:09 IST.
+      <guid isPermaLink="false">6eec0160-93fb-4c18-b2d7-0b27bf97984b</guid>
+      <description>Originally published Wed 09 Dec 2026 00:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/cf40725c-a4ab-414b-8388-58b2156687ff/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=cf40725c-a4ab-414b-8388-58b2156687ff&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261208-0600-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/ab364c01-4b6b-407b-9f38-77a89c3bcad7/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=ab364c01-4b6b-407b-9f38-77a89c3bcad7&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261208-1700-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Mon 21:00): tagesschau 20:00 Uhr, 07.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3642294.html</link>
-      <pubDate>Tue, 08 Dec 2026 11:33:00 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Tue 21:00): tagesschau 20:00 Uhr, 08.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3644686.html</link>
+      <pubDate>Tue, 08 Dec 2026 22:57:16 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">63f04f2d-9a7a-4d2d-822b-41007c288120-SENDUNGSAUDIO</guid>
-      <description>Originally published Mon 07 Dec 2026 21:00 IST.
+      <guid isPermaLink="false">bced9053-a891-42b7-82db-3b165ec79e55-SENDUNGSAUDIO</guid>
+      <description>Originally published Tue 08 Dec 2026 21:00 IST.
 
-Mögliche Gegenkandidaten und Protestankündigungen gegen AfD vor Ministerpräsidentenwahl in Sachsen-Anhalt, Neuneinhalb Jahre Jugendstrafe für 22-jährigen Pädokriminellen &quot;White Tiger&quot; für unter anderem Mord über das Internet, Krise in der Automobilindustrie: Audi kündigt Stellenabbau und Kürzungen von Gehältern an, Autobauer Mercedes plant Investitionen und längere Arbeitszeiten für Beschäftigte, Internationale Konflikte bescheren Rüstungskonzernen laut Friedensforschungsinstitut SIPRI Rekordeinnahmen, Israels Oppositionsführer Eisenkot strebt Minderheitsregierung an, Pariser Kathedrale Notre-Dame erhält sieben Jahre nach Brand neue Buntglasfenster, Das Wetter</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1207/AU-20261207-2026-2500.mp3" length="15946913" type="audio/mpeg"/>
+AfD-Spitzenkandidat Siegmund im zweiten Wahlgang zum Ministerpräsidenten in Sachsen-Anhalt gewählt, Was eine AfD-Landesregierung rechtlich umsetzen könnte, Bundeskanzler Merz spricht von tiefer Zäsur nach Ministerpräsidentenwahl in Sachsen-Anhalt, Rentenreform von Regierung auf Januar 2027 verschoben, NASA zeigt erste Bilder des Nancy-Grace-Roman-Weltraumteleskops, Schauspielerin und Sängerin Cornelia Froboess gestorben, Das Wetter</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1208/AU-20261208-2028-0200.mp3" length="15423521" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Tue 13:00): Die Nachrichten vom 08.12.2026, 12:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47434.html</link>
-      <pubDate>Tue, 08 Dec 2026 11:32:00 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Wed 00:00): Die Nachrichten vom 08.12.2026, 23:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47456.html</link>
+      <pubDate>Tue, 08 Dec 2026 22:56:16 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">faca7f4c-ca4e-5f1d-8281-0b38eb7214a9</guid>
-      <description>Originally published Tue 08 Dec 2026 13:00 IST.
+      <guid isPermaLink="false">22b350fe-5e1a-5222-9e0a-04f792d39d16</guid>
+      <description>Originally published Wed 09 Dec 2026 00:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/08/nachrichten_dlf_20261208_1200_804f79c3.mp3?refId=nachrichten-108" length="9848560" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/08/nachrichten_dlf_20261208_2300_71abb6c2.mp3?refId=nachrichten-108" length="9632057" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Tue 09:16): Morgenjournal um 8 (08.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-08122026</link>
-      <pubDate>Tue, 08 Dec 2026 11:31:00 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Tue 19:22): Abendjournal um 18 (08.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-08122026</link>
+      <pubDate>Tue, 08 Dec 2026 22:55:16 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_5f88eeccaa5549068839be76938f58c9</guid>
-      <description>Originally published Tue 08 Dec 2026 09:16 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_5f88eeccaa5549068839be76938f58c9.mp3?etag=87df4637712a26397512720433ad855b" length="14752991" type="audio/mpeg"/>
+      <guid isPermaLink="false">di_oe1_journale_da1_a6d0566bea8a4a6189413373c78e2ab4</guid>
+      <description>Originally published Tue 08 Dec 2026 19:22 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_a6d0566bea8a4a6189413373c78e2ab4.mp3?etag=ca0b329e225eef4b44863e464b9d679d" length="22103181" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Tue 10:00): Audi plant Kahlschlag: Was kommt auf die Beschäftigten zu?</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/audi-plant-kahlschlag-was-kommt-auf-die-beschaeftigten-zu/2124926</link>
-      <pubDate>Tue, 08 Dec 2026 11:30:00 +0000</pubDate>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Tue 18:50): Wie 1932: Rechtsextreme Partei stellt Ministerpräsident in Sachsen-Anhalt</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/wie-1932-rechtsextreme-partei-stellt-ministerpraesident-in-sachsen-anhalt/2124946</link>
+      <pubDate>Tue, 08 Dec 2026 22:54:16 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">21047b7b-f391-4f50-93b6-d2ce20acd06c</guid>
-      <description>Originally published Tue 08 Dec 2026 10:00 IST.
+      <guid isPermaLink="false">10a31236-4c90-4102-b221-c45ce3e77d21</guid>
+      <description>Originally published Tue 08 Dec 2026 18:50 IST.
 
-Der Autobauer will seinen Sparkurs drastisch verschärfen und nach Angaben des Betriebsrats und der Gewerkschaft IG Metall weitere 12.500 Stellen streichen.</description>
-      <enclosure url="https://media.neuland.br.de/file/2124926/c/feed/audi-plant-kahlschlag-was-kommt-auf-die-beschaeftigten-zu.mp3" length="8708397" type="audio/mpeg"/>
+Ulrich Siegmund ist der erste Ministerpräsident der AfD in einem deutschen Bundesland. Viele Landtagsabgeordnete sind im Schock - andere euphorisch. Wir analysieren, wie es dazu gekommen ist - und ob die Wahl auch Konsequenzen für Kanzler Merz und seine Bundesregierung haben könnte.</description>
+      <enclosure url="https://media.neuland.br.de/file/2124946/c/feed/wie-1932-rechtsextreme-partei-stellt-ministerpraesident-in-sachsen-anhalt.mp3" length="10133037" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Mon 19:17): Koalitionsverhandlungen | Angehörige von Hamas-Opfern | Pflege-Demo</title>
-      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/koalition-verhandlungen-angehoerige-hamas-opfern-demo-pflege.html</link>
-      <pubDate>Tue, 08 Dec 2026 11:29:00 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Tue 18:30): Germany gets first far-right state premier since WW2</title>
+      <link>http://www.bbc.co.uk/programmes/p0ps52pp</link>
+      <pubDate>Tue, 08 Dec 2026 22:53:16 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/f8/e2/f8e219c5-7bd9-4ae5-92bd-620c8015676f/f8e219c5-7bd9-4ae5-92bd-620c8015676f_mp3-256kd.mp3</guid>
-      <description>Originally published Mon 07 Dec 2026 19:17 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0ps52pp</guid>
+      <description>Originally published Tue 08 Dec 2026 18:30 IST.
 
-Einen Monat verhandeln in Berlin schon die m&amp;#246;glichen rot-gr&amp;#252;n-roten Koalition&amp;#228;re. Jetzt hat sich wieder die sogenannte Dachgruppe getroffen - also die Verhandlungsf&amp;#252;hrer von Linken, Gr&amp;#252;nen und SPD. Dabei ging es um Gesundheit und Pflege. Ein Bereich, der aktuell von K&amp;#252;rzungen betroffen ist. Deshalb gab es vor dem Roten Rathaus auch Proteste. Weitere Themen: Angeh&amp;#246;rige von Hamas-Opfern im Brandenburger Landtag. Demo gegen das Pflegeneuordnungsgesetz in Potsdam.
-&amp;#160;
-&quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
-      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/f8/e2/f8e219c5-7bd9-4ae5-92bd-620c8015676f/f8e219c5-7bd9-4ae5-92bd-620c8015676f_mp3-256kd.mp3" length="29372684" type="audio/x-mpeg"/>
-    </item>
-    <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Tue 07:53): NASA publishes 'magical' first images from new telescope</title>
-      <link>http://www.bbc.co.uk/programmes/p0ps164l</link>
-      <pubDate>Tue, 08 Dec 2026 11:28:00 +0000</pubDate>
-      <itunes:episode>8</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0ps164l</guid>
-      <description>Originally published Tue 08 Dec 2026 07:53 IST.
-
-&lt;p&gt;NASA has released the first images from its new space telescope, mapping everything from far-flung galaxies to exploding stars. The pictures - described as &quot;nothing short of magical&quot; - allow us to see more of the Universe than ever before. Also: Flooding in Gaza is destroying tents sheltering displaced Palestinians. China urges US authorities to punish teenagers accused of killing an immigrant chef. The UK announces plans to ban under-16s from using social media. North Korea's government is trying to get its citizens to crowdfund warships. Christopher Nolan's The Odyssey leads the race for this year's Golden Globes. And the hit TV show, Only Murders in the Building, starring Selena Gomez, relocates to London.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;The German Chancellor Friedrich Merz has described the election of an AfD leader in the eastern state of Saxony-Anhalt as a profound turning point for Germany. It's the first time the far-right has won control of a regional government since the fall of Nazi Germany. Ulrich Siegmund won the second round of a secret ballot among members of the state assembly, securing the support of five MPs outside his party. Although the AfD rejects the far-right label, it has been designated extreme-right by German domestic intelligence in Saxony-Anhalt.
+Also: Syrians mark the second anniversary of their liberation and the overthrow of Bashar al-Assad's regime. President Trump threatens to withdraw American troops from Europe and halt aid to Ukraine if the US government shuts down. 
+A Kenyan court has ruled that a $2.5bn health agreement signed with the US government in 2025 was unconstitutional. A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using artificial intelligence. 
+Three young survivors of a knife attack have been awarded top UK civilian gallantry honours recognising their heroic actions to protect other children. And why are real Christmas trees more expensive in Europe this year?&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
-Photo: Image captured by NASA's Nancy Grace Roman Space Telescope showing part of the Carina Nebula Complex. 
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Ulrich Siegmund of the far-right Alternative for Germany (AFD) is sworn in as the new Saxony-Anhalt State Premier, in the State Parliament in Magdeburg, Germany, December 8, 2026.
 Credit: Reuters&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps15m2.mp3" length="13760000" type="audio/mpeg"/>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps4xnt.mp3" length="12400000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
