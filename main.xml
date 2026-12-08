@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:54:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:16:26 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,104 +13,95 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Mon 12:05): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3641052.html</link>
-      <pubDate>Mon, 07 Dec 2026 10:54:38 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Mon 22:43): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3642320.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:16:26 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">7b305fb1-cba9-4072-9b92-90804292c8d7</guid>
-      <description>Originally published Mon 07 Dec 2026 12:05 IST.
+      <guid isPermaLink="false">10ef3e92-4aae-4454-a772-8f879f6b1ca7</guid>
+      <description>Originally published Mon 07 Dec 2026 22:43 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1207/AU-20261207-1105-2200.mp3" length="2418571" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1207/AU-20261207-2143-0100.mp3" length="2065291" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Mon 12:09): 5am ET, December 07 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Tue 02:10): 7pm ET, December 07 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Mon, 07 Dec 2026 10:53:38 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 00:15:26 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">a2c7615f-9056-461f-bbfe-5bda3d338d0b</guid>
-      <description>Originally published Mon 07 Dec 2026 12:09 IST.
+      <guid isPermaLink="false">10805298-639c-45fe-a062-1ceac4cc2916</guid>
+      <description>Originally published Tue 08 Dec 2026 02:10 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/59456d0c-4bf6-412f-8b41-c2c71e314ede/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=59456d0c-4bf6-412f-8b41-c2c71e314ede&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261207-0500-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/ac5772ad-6ec2-4dea-a886-d96bbf5e34f0/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=ac5772ad-6ec2-4dea-a886-d96bbf5e34f0&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261207-1900-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[HE|Overview] חדשון בעברית קלה (Mon 07:00): חדשון בעברית קלה (07/12/2026)</title>
-      <link>https://hadshon.education.gov.il/</link>
-      <pubDate>Mon, 07 Dec 2026 10:52:38 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Mon 21:00): tagesschau 20:00 Uhr, 07.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3642294.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:14:26 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">https://tum-files.education.gov.il/hadshon/2026/12/7-12-26.m4a</guid>
-      <description>Originally published Mon 07 Dec 2026 07:00 IST.
+      <guid isPermaLink="false">63f04f2d-9a7a-4d2d-822b-41007c288120-SENDUNGSAUDIO</guid>
+      <description>Originally published Mon 07 Dec 2026 21:00 IST.
 
-• דלג ל
-• משרד החינוך
-• יו&quot;ר 'יָשר!' גדי אַיזֵנקוֹט הוֹדִיעַ אֶמֶש לנשׂיא יִצחָק הֶרצוֹג: עָלָה בְּיָדִי להַרכִּיב מֶמשָלה. הרצוג אִיחֵל לו הַצלָחה רַבָּה וקִיוָוה שֶהמֶמשָלה תוּרחַב בּקָרוֹב
-• אַיזֵנקוֹט אָמר: יָדִי מוּשֶטֶת לכָל הסִיעוֹת שֶמְעוּניָינוֹת להִיכָּנֵס למֶמשַלתִי, כּוֹלֵל הַליכּוּד
-• רָאשֵי 'גוּש השִינוּי' בֵּירכוּ את אַיזנקוֹט. בּליכּוּד אָמרוּ שֶהוּא בּחר בּמֶמשֶלת מִיעוּט הנִשלֶטֶת עַל ידֵי אוֹיבֵי המְדינה
-• הרְשִימָה המְשוּתֶפֶת דוֹרֶשֶת את רָאשוּת וַעֲדַת הפְּנִים בּתְמוּרָה לתְמִיכָה בּמֶמשֶלת אַיזנקוֹט
-• שָנה לפִּיגוּעַ בּחוֹף בּוֹנדַיי: אֲלָפִים הִשתַתפוּ בּאֵירוּעַ מיוּחָד לזֵכֶר הנִרצָחִים
-• תַגלִית לחנוּכּה: נַעַר שֶהִתנַדֵב בּחֲפִירוֹת אַרכֵאוֹלוֹגִיוֹת בּבִקעַת היַרדֵן גִילָה מַטבֵּעַ חַשמוֹנָאִי בּן אַלפַּיִים שָנה
-• בּאֵזוֹר כּפַר אֲדוּמִים אוּתַר אתמול כֶּלב חוֹלֵה כַּלֶבֶת, ובאֵזוֹר קִיבּוּץ בֵּית אַלפָא שֶבּעֵמֶק יִזרְעֶאל אוּתַר תַן חוֹלֵה כַּלֶבת
-• הָעֶרב יַדלִיקוּ יְהוּדִים בּישׂראל ובָעוֹלָם את הנֵר הרְבִיעי של חנוּכּה
-• התַחֲזית: קר וגָשוּם
-• אִם יש לכם תְגוּבוֹת, הֶעָרוֹת והַצָעוֹת לחַדשוֹן - נִשׂמַח לִשמוֹעַ מִכֶּם!</description>
-      <enclosure url="https://tum-files.education.gov.il/hadshon/2026/12/7-12-26.m4a" length="1927566" type="audio/mp4"/>
+Mögliche Gegenkandidaten und Protestankündigungen gegen AfD vor Ministerpräsidentenwahl in Sachsen-Anhalt, Neuneinhalb Jahre Jugendstrafe für 22-jährigen Pädokriminellen &quot;White Tiger&quot; für unter anderem Mord über das Internet, Krise in der Automobilindustrie: Audi kündigt Stellenabbau und Kürzungen von Gehältern an, Autobauer Mercedes plant Investitionen und längere Arbeitszeiten für Beschäftigte, Internationale Konflikte bescheren Rüstungskonzernen laut Friedensforschungsinstitut SIPRI Rekordeinnahmen, Israels Oppositionsführer Eisenkot strebt Minderheitsregierung an, Pariser Kathedrale Notre-Dame erhält sieben Jahre nach Brand neue Buntglasfenster, Das Wetter</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1207/AU-20261207-2026-2500.mp3" length="15946913" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Sun 21:00): tagesschau 20:00 Uhr, 06.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3640060.html</link>
-      <pubDate>Mon, 07 Dec 2026 10:51:38 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Tue 02:00): Die Nachrichten vom 08.12.2026, 01:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47404.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:13:26 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">a2c20f64-02be-4bff-9034-58ec54272dba-SENDUNGSAUDIO</guid>
-      <description>Originally published Sun 06 Dec 2026 21:00 IST.
-
-CDU-Landesvorstand will nun doch eigenen Kandidaten bei Ministerpräsidentenwahl in Sachsen-Anhalt aufstellen, Ministerpräsidentin Meloni wirbt bei Kongress ihrer Partei für bessere Zusammenarbeit mir Rechtspopulisten in Frankreich und Spanien, Frist zur Bildung einer Regierung in Israel durch Gadi Eisenkot kurz vor Ablauf, 85. Jahrestag des Angriffs der japanischen Luftwaffe auf den US-Stützpunkt in Pearl Harbor, Oft Heizungsausfälle in der bulgarischen Hauptstadt Sofia wegen Krise des kommunalen Energieversorgers, Betreiber des Teilchenbeschleunigers in Hamburg will modernste Quelle für Röntgenstrahlen bauen, Ergebnisse des 12. Spieltags der Fußball-Bundesliga, Das Wetter Hinweis: Der Beitrag zum Thema &quot;Fußball&quot; darf aus rechtlichen Gründen nicht auf tagesschau.de gezeigt werden.</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1206/AU-20261206-2047-3900.mp3" length="15034914" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Mon 12:00): Die Nachrichten vom 07.12.2026, 11:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47376.html</link>
-      <pubDate>Mon, 07 Dec 2026 10:50:38 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">4d9235c6-3e84-5aa4-847c-67a043d1d625</guid>
-      <description>Originally published Mon 07 Dec 2026 12:00 IST.
+      <guid isPermaLink="false">a3196b83-212e-5837-a623-4a0d8cece41b</guid>
+      <description>Originally published Tue 08 Dec 2026 02:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/07/nachrichten_dlf_20261207_1100_7cf2291c.mp3?refId=nachrichten-108" length="9902477" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/08/nachrichten_dlf_20261208_0100_91f33408.mp3?refId=nachrichten-108" length="4990202" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Mon 09:28): Morgenjournal um 8 (07.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-07122026</link>
-      <pubDate>Mon, 07 Dec 2026 10:49:38 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Mon 19:35): Abendjournal um 18 (07.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-07122026</link>
+      <pubDate>Tue, 08 Dec 2026 00:12:26 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">di_oe1_journale_da1_8b0a8fe56ea842b798cc90266607d9c0</guid>
+      <description>Originally published Mon 07 Dec 2026 19:35 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_8b0a8fe56ea842b798cc90266607d9c0.mp3?etag=d1c58cc8d8bd6e9b16ce52a790bcf95a" length="36402843" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Mon 19:17): Koalitionsverhandlungen | Angehörige von Hamas-Opfern | Pflege-Demo</title>
+      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/koalition-verhandlungen-angehoerige-hamas-opfern-demo-pflege.html</link>
+      <pubDate>Tue, 08 Dec 2026 00:11:26 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_b8aae72451614c6e9bec1173e30f465e</guid>
-      <description>Originally published Mon 07 Dec 2026 09:28 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_b8aae72451614c6e9bec1173e30f465e.mp3?etag=59d15ac30b53b5fa9859c498eaa94313" length="29253300" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/f8/e2/f8e219c5-7bd9-4ae5-92bd-620c8015676f/f8e219c5-7bd9-4ae5-92bd-620c8015676f_mp3-256kd.mp3</guid>
+      <description>Originally published Mon 07 Dec 2026 19:17 IST.
+
+Einen Monat verhandeln in Berlin schon die m&amp;#246;glichen rot-gr&amp;#252;n-roten Koalition&amp;#228;re. Jetzt hat sich wieder die sogenannte Dachgruppe getroffen - also die Verhandlungsf&amp;#252;hrer von Linken, Gr&amp;#252;nen und SPD. Dabei ging es um Gesundheit und Pflege. Ein Bereich, der aktuell von K&amp;#252;rzungen betroffen ist. Deshalb gab es vor dem Roten Rathaus auch Proteste. Weitere Themen: Angeh&amp;#246;rige von Hamas-Opfern im Brandenburger Landtag. Demo gegen das Pflegeneuordnungsgesetz in Potsdam.
+&amp;#160;
+&quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
+      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/f8/e2/f8e219c5-7bd9-4ae5-92bd-620c8015676f/f8e219c5-7bd9-4ae5-92bd-620c8015676f_mp3-256kd.mp3" length="29372684" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Sun 20:00): Die Bundesdelegiertenkonferenz der Grünen</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/die-bundesdelegiertenkonferenz-der-gruenen/2124877</link>
-      <pubDate>Mon, 07 Dec 2026 10:48:38 +0000</pubDate>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Mon 19:15): Großer Wurf oder lokale Lösung? Erster netzdienlicher Energiespeicher in Wutzldorf in Betrieb</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/grosser-wurf-oder-lokale-loesung-erster-netzdienlicher-energiespeicher-in-wutzldorf-in-betrieb/2124908</link>
+      <pubDate>Tue, 08 Dec 2026 00:10:26 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">60b32a87-3508-4ae6-a8f8-46480eba79ae</guid>
-      <description>Originally published Sun 06 Dec 2026 20:00 IST.
+      <guid isPermaLink="false">7256272a-e366-4106-888c-61fd9161db66</guid>
+      <description>Originally published Mon 07 Dec 2026 19:15 IST.
 
-Die Bundesdelegiertenkonferenz der Grünen geht zu Ende. Die Partei will ihr wirtschaftspoltisches Profil schärfen und so neue Wählerschichten für sich gewinnen.</description>
-      <enclosure url="https://media.neuland.br.de/file/2124877/c/feed/die-bundesdelegiertenkonferenz-der-gruenen.mp3" length="14670765" type="audio/mpeg"/>
+Im Landkreis Cham, da gibt es seit heute etwas, was es so nirgends in Europa bisher gibt: Ein netzdienlicher Speicher für Solarenergie.  Während herkömmliche Großspeicher häufig vor allem dann Energie speichern und verkaufen, wenn es wirtschaftlich attraktiv ist, richtet sich dieser neue Speicher nach den Anforderungen des örtlichen Stromnetzes.</description>
+      <enclosure url="https://media.neuland.br.de/file/2124908/c/feed/grosser-wurf-oder-lokale-loesung-erster-netzdienlicher-energiespeicher-in-wutzldorf-in-betrieb.mp3" length="7489965" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Mon 07:21): Eisenkot announces new government to oust Netanyahu</title>
-      <link>http://www.bbc.co.uk/programmes/p0prvtxp</link>
-      <pubDate>Mon, 07 Dec 2026 10:47:38 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Mon 18:05): Global battery giant suffers cyber attack</title>
+      <link>http://www.bbc.co.uk/programmes/p0pryx8k</link>
+      <pubDate>Tue, 08 Dec 2026 00:09:26 +0000</pubDate>
       <itunes:episode>8</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0prvtxp</guid>
-      <description>Originally published Mon 07 Dec 2026 07:21 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0pryx8k</guid>
+      <description>Originally published Mon 07 Dec 2026 18:05 IST.
 
-&lt;p&gt;Israel's opposition leader, Gadi Eisenkot, has announced he's forming the next government after weeks of negotiations in the wake of October's inconclusive election. In a televised address, Mr Eisenkot described it as an emergency administration and said negotiations would continue to broaden his coalition.The government - which would oust Israel's longest serving prime minister, Benjamin Netanyahu - must still be approved by parliament.&lt;/p&gt;&lt;p&gt;Also: Thousands of people have taken part in a ceremony at Bondi Beach in Sydney, Australia, to remember the people killed there in an anti-semitic attack almost a year ago. The English Premier League has published a 958-page report listing details of how the football club, Manchester City, was found guilty of more than 100 breaches of financial rules. In Iran, women have finally been allowed to apply for motorbike licences, but under strict rules. The head of OpenAi, Sam Altman, says the US government is seeking to oversee work by AI firms on encryption protocols- amid reports that security officials are considering imposing broad restrictions. Why fake home photos or 'housefishing' are making finding a rental in New York city even harder... and India deploys commandos, thermal drones and goats in a bid to find a tiger that escaped from a zoo.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;The South Korean battery maker, LG Energy Solution, has been restarting some of its operations, a day after suffering a suspected ransomware attack; production has resumed at seven of its 15 global factories; the company is one of the biggest makers of electric vehicle and mobile phone batteries worldwide. Also: US shares open for their first 23-hour session in Asia, ushering in a new era of round-the-clock trading in the world's biggest stock markets. A new TV version of the Harry Potter books is to be streamed from Christmas Day. We consider how the US government may try to oversee work by AI companies to safeguard encryption. Residents in the southern Somalian city of Baidoa report at least 40 deaths in heavy fighting between government and rebel forces. A woman jailed for 30 years in Belgium for the murder of her former husband has escaped after swapping places with her daughter during a family prison visit. And the Neolithic site, Stonehenge, in south-west England, has been granted a licence to hold weddings.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Israel's Yashar party leader Eisenkot attends a faction meeting at the Knesset in Jerusalem, November 17, 2026
-Credit: REUTERS/Ronen Zvulun/File Photo&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prvtvt.mp3" length="14952000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: The logo of LG Energy Solution displayed at the company headquarters in Seoul, South Korea
+Credit: Reuters&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pryv8h.mp3" length="11768000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
