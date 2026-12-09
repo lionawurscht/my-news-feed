@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:59:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:34:46 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,32 +13,54 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Tue 20:36): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3644618.html</link>
-      <pubDate>Tue, 08 Dec 2026 22:59:16 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Wed 06:00): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3644912.html</link>
+      <pubDate>Wed, 09 Dec 2026 07:34:46 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">3a77c0e6-c5ae-43fe-99d9-2690ba1dc0f0</guid>
-      <description>Originally published Tue 08 Dec 2026 20:36 IST.
+      <guid isPermaLink="false">8d280080-7cb4-44f9-af0a-801c38696591</guid>
+      <description>Originally published Wed 09 Dec 2026 06:00 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1208/AU-20261208-1936-4600.mp3" length="2217739" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1209/AU-20261209-0500-3300.mp3" length="1899787" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Wed 00:09): 5pm ET, December 08 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Wed 09:09): 2am ET, December 09 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Tue, 08 Dec 2026 22:58:16 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 07:33:46 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">6eec0160-93fb-4c18-b2d7-0b27bf97984b</guid>
-      <description>Originally published Wed 09 Dec 2026 00:09 IST.
+      <guid isPermaLink="false">e7674848-e35c-4a9c-940e-c4b2cb2fd283</guid>
+      <description>Originally published Wed 09 Dec 2026 09:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/ab364c01-4b6b-407b-9f38-77a89c3bcad7/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=ab364c01-4b6b-407b-9f38-77a89c3bcad7&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261208-1700-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/981d18a8-0958-4637-9216-1f337ebdee1f/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=981d18a8-0958-4637-9216-1f337ebdee1f&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261209-0200-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[HE|Overview] חדשון בעברית קלה (Wed 07:00): חדשון בעברית קלה (09/12/2026)</title>
+      <link>https://hadshon.education.gov.il/</link>
+      <pubDate>Wed, 09 Dec 2026 07:32:46 +0000</pubDate>
+      <itunes:episode>3</itunes:episode>
+      <guid isPermaLink="false">https://tum-files.education.gov.il/hadshon/2026/12/9-12-26.m4a</guid>
+      <description>Originally published Wed 09 Dec 2026 07:00 IST.
+
+• דלג ל
+• משרד החינוך
+• צְוָותים ממִפלְגוֹת 'יָשר!' ו'יַהֲדוּת התוֹרה' עָבדוּ הלַילָה על ההֶסכֵּם בֵּין המִפלָגוֹת, אך הוא עֲדַיִין לא נֶחתַם, בִּגלַל בְּעָיוֹת בּמִתוֵוה הגִיוּס (התוֹכְנִית לחוֹק הגִיוּס החדָש)
+• גָדי אַיזנקוֹט: המִתוֶוה הזה יָכוֹל לִהיוֹת פְּרִיצַת דֶרֶך הִיסטוֹרִית בּנוֹשֵׂא שֶמְפַלֵג את החֶברָה הישׂראֵלית שָנים רבּוֹת. רַק טוֹבַת המדִינה חשוּבה לנו
+• ח&quot;כ חִילִי טְרוּפֶּר מ'יָשר!' הִתפַּטֵר מהכְּנֶסֶת
+• בּמדִינַת המָחוֹז סַקסוֹניָה-אַנהַלט בּגֶרמַניה נִבחַר אתמול רֹאש מֶמשלה מִמפלֶגֶת יָמין קִיצוֹנִי, בּפַּעַם הרִאשוֹנה מֵאָז מִלחֶמֶת העוֹלם השְנִייָה
+• הרַמַטכַּ&quot;ל הִדלִיק נֵר חנוּכּה עִם פְּצוּעֵי צַה&quot;ל, וחִיבֵּר בִּדבָרָיו בֵּין סִיפּוּר חנוּכּה לבֵין ההִתמוֹדְדוּת של הפְּצוּעִים
+• אֲתַר החֶרמוֹן יִיפָּתַח היום למְבַקרים, ללֹא תַשלוּם
+• מָדָ&quot;א פּוֹנֶה בּקרִיאָה דְחוּפָה לצִיבּוּר לִתרוֹם דָם, בּגלַל מַחסוֹר חָמוּר בּכָל סוּגֵי הדָם ובעִיקָר דם מִסוּג O. היום יִתקַיימוּ הַתרָמוֹת דם מיוּחָדוֹת בּירוּשלים, בּרָמַת גַן ובחֲדֵרָה
+• הָעֶרב יַדלִיקוּ יְהוּדִים בּישׂראל ובָעוֹלָם את הנֵר השִישִי של חנוּכּה
+• התַחֲזית: קר מהָרָגיל וגָשוּם
+• אִם יש לכם תְגוּבוֹת, הֶעָרוֹת והַצָעוֹת לחַדשוֹן - נִשׂמַח לִשמוֹעַ מִכֶּם!</description>
+      <enclosure url="https://tum-files.education.gov.il/hadshon/2026/12/9-12-26.m4a" length="1887828" type="audio/mp4"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Tue 21:00): tagesschau 20:00 Uhr, 08.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3644686.html</link>
-      <pubDate>Tue, 08 Dec 2026 22:57:16 +0000</pubDate>
-      <itunes:episode>3</itunes:episode>
+      <pubDate>Wed, 09 Dec 2026 07:31:46 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
       <guid isPermaLink="false">bced9053-a891-42b7-82db-3b165ec79e55-SENDUNGSAUDIO</guid>
       <description>Originally published Tue 08 Dec 2026 21:00 IST.
 
@@ -46,52 +68,49 @@ AfD-Spitzenkandidat Siegmund im zweiten Wahlgang zum Ministerpräsidenten in Sac
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1208/AU-20261208-2028-0200.mp3" length="15423521" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Wed 00:00): Die Nachrichten vom 08.12.2026, 23:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47456.html</link>
-      <pubDate>Tue, 08 Dec 2026 22:56:16 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">22b350fe-5e1a-5222-9e0a-04f792d39d16</guid>
-      <description>Originally published Wed 09 Dec 2026 00:00 IST.
+      <title>[DE|Primary] Ö1 Journal um acht (Wed 09:30): Morgenjournal um 8 (09.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-09122026</link>
+      <pubDate>Wed, 09 Dec 2026 07:30:46 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">di_oe1_journale_da1_11e51acb5b0341099e6f9139bb2525fa</guid>
+      <description>Originally published Wed 09 Dec 2026 09:30 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_11e51acb5b0341099e6f9139bb2525fa.mp3?etag=3956812aa027181931e1569836fe59f2" length="29286165" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Wed 09:00): Die Nachrichten vom 09.12.2026, 08:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47480.html</link>
+      <pubDate>Wed, 09 Dec 2026 07:29:46 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
+      <guid isPermaLink="false">13a1164d-bdf1-5eb4-a395-3c0929274c4d</guid>
+      <description>Originally published Wed 09 Dec 2026 09:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/08/nachrichten_dlf_20261208_2300_71abb6c2.mp3?refId=nachrichten-108" length="9632057" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/09/nachrichten_dlf_20261209_0800_239a18b1.mp3?refId=nachrichten-108" length="9613667" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Tue 19:22): Abendjournal um 18 (08.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-08122026</link>
-      <pubDate>Tue, 08 Dec 2026 22:55:16 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_a6d0566bea8a4a6189413373c78e2ab4</guid>
-      <description>Originally published Tue 08 Dec 2026 19:22 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_a6d0566bea8a4a6189413373c78e2ab4.mp3?etag=ca0b329e225eef4b44863e464b9d679d" length="22103181" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Tue 18:50): Wie 1932: Rechtsextreme Partei stellt Ministerpräsident in Sachsen-Anhalt</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/wie-1932-rechtsextreme-partei-stellt-ministerpraesident-in-sachsen-anhalt/2124946</link>
-      <pubDate>Tue, 08 Dec 2026 22:54:16 +0000</pubDate>
-      <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">10a31236-4c90-4102-b221-c45ce3e77d21</guid>
-      <description>Originally published Tue 08 Dec 2026 18:50 IST.
-
-Ulrich Siegmund ist der erste Ministerpräsident der AfD in einem deutschen Bundesland. Viele Landtagsabgeordnete sind im Schock - andere euphorisch. Wir analysieren, wie es dazu gekommen ist - und ob die Wahl auch Konsequenzen für Kanzler Merz und seine Bundesregierung haben könnte.</description>
-      <enclosure url="https://media.neuland.br.de/file/2124946/c/feed/wie-1932-rechtsextreme-partei-stellt-ministerpraesident-in-sachsen-anhalt.mp3" length="10133037" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Tue 18:30): Germany gets first far-right state premier since WW2</title>
-      <link>http://www.bbc.co.uk/programmes/p0ps52pp</link>
-      <pubDate>Tue, 08 Dec 2026 22:53:16 +0000</pubDate>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Wed 09:08): Nach der Ministerpräsidentenwahl in Sachsen-Anhalt: Wie gehts weiter?</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/nach-der-ministerpraesidentenwahl-in-sachsen-anhalt-wie-gehts-weiter/2124964</link>
+      <pubDate>Wed, 09 Dec 2026 07:28:46 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0ps52pp</guid>
-      <description>Originally published Tue 08 Dec 2026 18:30 IST.
+      <guid isPermaLink="false">22c9da43-0a1b-4bda-bfc7-530dae48764c</guid>
+      <description>Originally published Wed 09 Dec 2026 09:08 IST.
 
-&lt;p&gt;The German Chancellor Friedrich Merz has described the election of an AfD leader in the eastern state of Saxony-Anhalt as a profound turning point for Germany. It's the first time the far-right has won control of a regional government since the fall of Nazi Germany. Ulrich Siegmund won the second round of a secret ballot among members of the state assembly, securing the support of five MPs outside his party. Although the AfD rejects the far-right label, it has been designated extreme-right by German domestic intelligence in Saxony-Anhalt.
-Also: Syrians mark the second anniversary of their liberation and the overthrow of Bashar al-Assad's regime. President Trump threatens to withdraw American troops from Europe and halt aid to Ukraine if the US government shuts down. 
-A Kenyan court has ruled that a $2.5bn health agreement signed with the US government in 2025 was unconstitutional. A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using artificial intelligence. 
-Three young survivors of a knife attack have been awarded top UK civilian gallantry honours recognising their heroic actions to protect other children. And why are real Christmas trees more expensive in Europe this year?&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+Ulrich Siegmund ist zum deutschlandweit ersten AfD-Ministerpräsidenten gewählt worden. Während sich Siegmunds Anhänger freuen, sprechen viele von einer &quot;historischen Zäsur&quot;.</description>
+      <enclosure url="https://media.neuland.br.de/file/2124964/c/feed/nach-der-ministerpraesidentenwahl-in-sachsen-anhalt-wie-gehts-weiter.mp3" length="9549741" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[EN|In-Depth] BBC Global News Podcast (Wed 07:34): Chinese executive accused of smuggling Nvidia chips to China</title>
+      <link>http://www.bbc.co.uk/programmes/p0ps76x2</link>
+      <pubDate>Wed, 09 Dec 2026 07:27:46 +0000</pubDate>
+      <itunes:episode>8</itunes:episode>
+      <guid isPermaLink="false">urn:bbc:podcast:p0ps76x2</guid>
+      <description>Originally published Wed 09 Dec 2026 07:34 IST.
+
+&lt;p&gt;The US Justice Department says it has charged an executive working for the Singaporean firm Megaspeed with conspiring to divert Nvidia chips to China. Shuwei Shao is accused, alongside two other men, of breaching US export control laws. They were allegedly involved in a multibillion-dollar scheme to export computer servers containing advanced Nvidia technology to China. Megaspeed is currently at the centre of a scandal involving Nvidia's chief executive, Jensen Huang.&lt;/p&gt;&lt;p&gt;Also: The president of Microsoft has issued a dire warning about artificial intelligence, urging global action to reduce the risks posed by AI. The UK's National Crime Agency says it has uncovered hundreds of international online drug rape networks. The comic book artist Frank Miller has died at the age of 69. Alexandria Ocasio-Cortez has announced that she will run for the Senate in 2028. And Mongolia has reached its annual tourism target for the first time.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Ulrich Siegmund of the far-right Alternative for Germany (AFD) is sworn in as the new Saxony-Anhalt State Premier, in the State Parliament in Magdeburg, Germany, December 8, 2026.
-Credit: Reuters&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps4xnt.mp3" length="12400000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Shuwei Shao (left) and Yih-Shyan Liaw (right) are accused of breaching export controls laws by the US justice department. 
+Credit: Supplied - US Department of Justice&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps76k5.mp3" length="13680000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
