@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:34:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:00:32 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,104 +13,96 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Wed 06:00): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3644912.html</link>
-      <pubDate>Wed, 09 Dec 2026 07:34:46 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Wed 22:46): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3646944.html</link>
+      <pubDate>Wed, 09 Dec 2026 23:00:32 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">8d280080-7cb4-44f9-af0a-801c38696591</guid>
-      <description>Originally published Wed 09 Dec 2026 06:00 IST.
+      <guid isPermaLink="false">4638801e-a5cc-4dad-b6a4-a66d8c9c3f22</guid>
+      <description>Originally published Wed 09 Dec 2026 22:46 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1209/AU-20261209-0500-3300.mp3" length="1899787" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1209/AU-20261209-2146-4600.mp3" length="1881739" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Wed 09:09): 2am ET, December 09 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Thu 00:09): 5pm ET, December 09 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Wed, 09 Dec 2026 07:33:46 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 22:59:32 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">e7674848-e35c-4a9c-940e-c4b2cb2fd283</guid>
-      <description>Originally published Wed 09 Dec 2026 09:09 IST.
+      <guid isPermaLink="false">e34e0f0b-cd86-4e8d-9a58-a4b829dddebb</guid>
+      <description>Originally published Thu 10 Dec 2026 00:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/981d18a8-0958-4637-9216-1f337ebdee1f/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=981d18a8-0958-4637-9216-1f337ebdee1f&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261209-0200-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/86dd39b8-cf27-4565-9727-41403b909991/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=86dd39b8-cf27-4565-9727-41403b909991&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261209-1700-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[HE|Overview] חדשון בעברית קלה (Wed 07:00): חדשון בעברית קלה (09/12/2026)</title>
-      <link>https://hadshon.education.gov.il/</link>
-      <pubDate>Wed, 09 Dec 2026 07:32:46 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Wed 21:00): tagesschau 20:00 Uhr, 09.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3646902.html</link>
+      <pubDate>Wed, 09 Dec 2026 22:58:32 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">https://tum-files.education.gov.il/hadshon/2026/12/9-12-26.m4a</guid>
-      <description>Originally published Wed 09 Dec 2026 07:00 IST.
+      <guid isPermaLink="false">0907c889-d004-4801-a35e-94c0c36dcbaf-SENDUNGSAUDIO</guid>
+      <description>Originally published Wed 09 Dec 2026 21:00 IST.
 
-• דלג ל
-• משרד החינוך
-• צְוָותים ממִפלְגוֹת 'יָשר!' ו'יַהֲדוּת התוֹרה' עָבדוּ הלַילָה על ההֶסכֵּם בֵּין המִפלָגוֹת, אך הוא עֲדַיִין לא נֶחתַם, בִּגלַל בְּעָיוֹת בּמִתוֵוה הגִיוּס (התוֹכְנִית לחוֹק הגִיוּס החדָש)
-• גָדי אַיזנקוֹט: המִתוֶוה הזה יָכוֹל לִהיוֹת פְּרִיצַת דֶרֶך הִיסטוֹרִית בּנוֹשֵׂא שֶמְפַלֵג את החֶברָה הישׂראֵלית שָנים רבּוֹת. רַק טוֹבַת המדִינה חשוּבה לנו
-• ח&quot;כ חִילִי טְרוּפֶּר מ'יָשר!' הִתפַּטֵר מהכְּנֶסֶת
-• בּמדִינַת המָחוֹז סַקסוֹניָה-אַנהַלט בּגֶרמַניה נִבחַר אתמול רֹאש מֶמשלה מִמפלֶגֶת יָמין קִיצוֹנִי, בּפַּעַם הרִאשוֹנה מֵאָז מִלחֶמֶת העוֹלם השְנִייָה
-• הרַמַטכַּ&quot;ל הִדלִיק נֵר חנוּכּה עִם פְּצוּעֵי צַה&quot;ל, וחִיבֵּר בִּדבָרָיו בֵּין סִיפּוּר חנוּכּה לבֵין ההִתמוֹדְדוּת של הפְּצוּעִים
-• אֲתַר החֶרמוֹן יִיפָּתַח היום למְבַקרים, ללֹא תַשלוּם
-• מָדָ&quot;א פּוֹנֶה בּקרִיאָה דְחוּפָה לצִיבּוּר לִתרוֹם דָם, בּגלַל מַחסוֹר חָמוּר בּכָל סוּגֵי הדָם ובעִיקָר דם מִסוּג O. היום יִתקַיימוּ הַתרָמוֹת דם מיוּחָדוֹת בּירוּשלים, בּרָמַת גַן ובחֲדֵרָה
-• הָעֶרב יַדלִיקוּ יְהוּדִים בּישׂראל ובָעוֹלָם את הנֵר השִישִי של חנוּכּה
-• התַחֲזית: קר מהָרָגיל וגָשוּם
-• אִם יש לכם תְגוּבוֹת, הֶעָרוֹת והַצָעוֹת לחַדשוֹן - נִשׂמַח לִשמוֹעַ מִכֶּם!</description>
-      <enclosure url="https://tum-files.education.gov.il/hadshon/2026/12/9-12-26.m4a" length="1887828" type="audio/mp4"/>
+Erster Tag nach der Wahl des ersten AfD-Ministerpräsidenten in Sachsen-Anhalt, Was die AfD ohne Mehrheit umsetzen kann, 12-Uhr-Regel an den Tankstellen wird abgeschafft, Bundestag stimmt für Widerspruchsregelung bei der Organspende, Syrien im Aufbau zwei Jahre nach Assad-Sturz, Ehrenamt: Bundespräsident Steinmeier ehrt 24 Bürgerinnen und Bürger mit dem Bundesverdienstkreuz, Das Wetter Korrektur: In der tagesschau vom 9.12. haben wir eine Meldung zur Bundestagsdebatte über die Organspende ohne Hintergrund-Illustration gezeigt. Dies wurde erforderlich, weil die Einigung der Abgeordneten während der Sendung kam. Wir haben die Hintergrund-Illustration später hinzugefügt.</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1209/AU-20261209-2043-1400.mp3" length="15578275" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Tue 21:00): tagesschau 20:00 Uhr, 08.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3644686.html</link>
-      <pubDate>Wed, 09 Dec 2026 07:31:46 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Thu 00:00): Die Nachrichten vom 09.12.2026, 23:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47516.html</link>
+      <pubDate>Wed, 09 Dec 2026 22:57:32 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">bced9053-a891-42b7-82db-3b165ec79e55-SENDUNGSAUDIO</guid>
-      <description>Originally published Tue 08 Dec 2026 21:00 IST.
-
-AfD-Spitzenkandidat Siegmund im zweiten Wahlgang zum Ministerpräsidenten in Sachsen-Anhalt gewählt, Was eine AfD-Landesregierung rechtlich umsetzen könnte, Bundeskanzler Merz spricht von tiefer Zäsur nach Ministerpräsidentenwahl in Sachsen-Anhalt, Rentenreform von Regierung auf Januar 2027 verschoben, NASA zeigt erste Bilder des Nancy-Grace-Roman-Weltraumteleskops, Schauspielerin und Sängerin Cornelia Froboess gestorben, Das Wetter</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1208/AU-20261208-2028-0200.mp3" length="15423521" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Wed 09:30): Morgenjournal um 8 (09.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-09122026</link>
-      <pubDate>Wed, 09 Dec 2026 07:30:46 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_11e51acb5b0341099e6f9139bb2525fa</guid>
-      <description>Originally published Wed 09 Dec 2026 09:30 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_11e51acb5b0341099e6f9139bb2525fa.mp3?etag=3956812aa027181931e1569836fe59f2" length="29286165" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Wed 09:00): Die Nachrichten vom 09.12.2026, 08:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47480.html</link>
-      <pubDate>Wed, 09 Dec 2026 07:29:46 +0000</pubDate>
-      <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">13a1164d-bdf1-5eb4-a395-3c0929274c4d</guid>
-      <description>Originally published Wed 09 Dec 2026 09:00 IST.
+      <guid isPermaLink="false">6bbf3e41-0526-5a67-bc73-e6c061f5f1ad</guid>
+      <description>Originally published Thu 10 Dec 2026 00:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/09/nachrichten_dlf_20261209_0800_239a18b1.mp3?refId=nachrichten-108" length="9613667" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/09/nachrichten_dlf_20261209_2300_abd20f99.mp3?refId=nachrichten-108" length="9784194" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Wed 09:08): Nach der Ministerpräsidentenwahl in Sachsen-Anhalt: Wie gehts weiter?</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/nach-der-ministerpraesidentenwahl-in-sachsen-anhalt-wie-gehts-weiter/2124964</link>
-      <pubDate>Wed, 09 Dec 2026 07:28:46 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Wed 19:35): Abendjournal um 18 (09.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-09122026</link>
+      <pubDate>Wed, 09 Dec 2026 22:56:32 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">di_oe1_journale_da1_8c63c4140e7a457c87ba5794cc448701</guid>
+      <description>Originally published Wed 09 Dec 2026 19:35 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_8c63c4140e7a457c87ba5794cc448701.mp3?etag=ddecb5308c21a9367626dcdf232b1d5f" length="36390735" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Wed 19:17): Berliner Koalitionsverhandlungen | Brandenburg Trend | Gesundheitsoffensive</title>
+      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/koalition-in-berlin-brandenburg-trend-gesundheitsoffensive.html</link>
+      <pubDate>Wed, 09 Dec 2026 22:55:32 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
+      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/1c/f9/1cf92f09-27bc-4124-a232-c123ded9e9e2/1cf92f09-27bc-4124-a232-c123ded9e9e2_mp3-256kd.mp3</guid>
+      <description>Originally published Wed 09 Dec 2026 19:17 IST.
+
+Linkspartei, SPD und Gr&amp;#252;ne haben sich in Berlin am Mittwoch wieder getroffen und verhandelt. Schwerpunktthema diesmal; Verkehr und Mobili&amp;#228;t. Abseits landespolitischer Themen ging es aber auch um die Wahl in Sachsen-Anhalt. Au&amp;#223;erdem: Brandenburg Trend. Gesundheitsoffensive in Brandenburg. Nahverkehr mit Wasserstoff.
+&amp;#160;
+&quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
+      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/1c/f9/1cf92f09-27bc-4124-a232-c123ded9e9e2/1cf92f09-27bc-4124-a232-c123ded9e9e2_mp3-256kd.mp3" length="21036072" type="audio/x-mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Wed 17:57): AfD in Sachsen-Anhalt: Was plant die neue Minderheitsregierung?</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/afd-in-sachsen-anhalt-was-plant-die-neue-minderheitsregierung/2124982</link>
+      <pubDate>Wed, 09 Dec 2026 22:54:32 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">22c9da43-0a1b-4bda-bfc7-530dae48764c</guid>
-      <description>Originally published Wed 09 Dec 2026 09:08 IST.
+      <guid isPermaLink="false">e2d2e531-05b9-4cac-8530-a1612632bcb2</guid>
+      <description>Originally published Wed 09 Dec 2026 17:57 IST.
 
-Ulrich Siegmund ist zum deutschlandweit ersten AfD-Ministerpräsidenten gewählt worden. Während sich Siegmunds Anhänger freuen, sprechen viele von einer &quot;historischen Zäsur&quot;.</description>
-      <enclosure url="https://media.neuland.br.de/file/2124964/c/feed/nach-der-ministerpraesidentenwahl-in-sachsen-anhalt-wie-gehts-weiter.mp3" length="9549741" type="audio/mpeg"/>
+Die AfD hat mit Ulrich Siegmund ihren ersten Ministerpräsidenten und will ab sofort in Sachsen-Anhalt ihre Politik umsetzen. Wir blicken auf das 100 Tage Programm der AfD und stellen es auf den Prüfstand: was davon kann die Partei direkt umsetzen und was wird eher schwierig?</description>
+      <enclosure url="https://media.neuland.br.de/file/2124982/c/feed/afd-in-sachsen-anhalt-was-plant-die-neue-minderheitsregierung.mp3" length="8620077" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Wed 07:34): Chinese executive accused of smuggling Nvidia chips to China</title>
-      <link>http://www.bbc.co.uk/programmes/p0ps76x2</link>
-      <pubDate>Wed, 09 Dec 2026 07:27:46 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Wed 18:08): An impromptu public holiday takes place in Iran</title>
+      <link>http://www.bbc.co.uk/programmes/p0psbqfn</link>
+      <pubDate>Wed, 09 Dec 2026 22:53:32 +0000</pubDate>
       <itunes:episode>8</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0ps76x2</guid>
-      <description>Originally published Wed 09 Dec 2026 07:34 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0psbqfn</guid>
+      <description>Originally published Wed 09 Dec 2026 18:08 IST.
 
-&lt;p&gt;The US Justice Department says it has charged an executive working for the Singaporean firm Megaspeed with conspiring to divert Nvidia chips to China. Shuwei Shao is accused, alongside two other men, of breaching US export control laws. They were allegedly involved in a multibillion-dollar scheme to export computer servers containing advanced Nvidia technology to China. Megaspeed is currently at the centre of a scandal involving Nvidia's chief executive, Jensen Huang.&lt;/p&gt;&lt;p&gt;Also: The president of Microsoft has issued a dire warning about artificial intelligence, urging global action to reduce the risks posed by AI. The UK's National Crime Agency says it has uncovered hundreds of international online drug rape networks. The comic book artist Frank Miller has died at the age of 69. Alexandria Ocasio-Cortez has announced that she will run for the Senate in 2028. And Mongolia has reached its annual tourism target for the first time.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;Schools and universities, government offices and public facilities across Iran have been closed for the day in an impromptu shutdown declared by the government to save energy. Iran, hit by sanctions, says its severe natural gas shortages have been compounded by US and Israeli attacks on its gas facilities.  Also: The Israeli opposition leader Gadi Eisenkot, who's trying to form the next government, signs a coalition deal with an ultra-orthodox Jewish party in a breakthrough that brings him closer to replacing the prime minister, Benjamin Netanyahu. Officials in Saudi Arabia say at least 13 people have been injured after one of the tallest buildings in Riyadh was damaged by missiles fired by the Houthis in Yemen. The US Supreme Court is to hear arguments relating to the Trump administration's so-called third country deportations policy. And a black silk cocktail dress which became known as Princess Diana's &quot;revenge dress&quot; is being sold at auction in New York.  &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Shuwei Shao (left) and Yih-Shyan Liaw (right) are accused of breaching export controls laws by the US justice department. 
-Credit: Supplied - US Department of Justice&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps76k5.mp3" length="13680000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
+Photo: A woman walks next to a wall painting depicting the late Iranian supreme leader Ayatollah Ali Khamenei in Tehran, Iran.
+Credit: Abedin Taherkenareh/EPA/Shutterstock&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psbnyg.mp3" length="13016000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
