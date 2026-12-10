@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:00:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:43:01 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Wed 22:46): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3646944.html</link>
-      <pubDate>Wed, 09 Dec 2026 23:00:32 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Thu 11:11): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3647804.html</link>
+      <pubDate>Thu, 10 Dec 2026 12:43:01 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">4638801e-a5cc-4dad-b6a4-a66d8c9c3f22</guid>
-      <description>Originally published Wed 09 Dec 2026 22:46 IST.
+      <guid isPermaLink="false">4e8e5324-19eb-47b7-bde0-25d514df4c99</guid>
+      <description>Originally published Thu 10 Dec 2026 11:11 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1209/AU-20261209-2146-4600.mp3" length="1881739" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1210/AU-20261210-1011-1400.mp3" length="1984267" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Thu 00:09): 5pm ET, December 09 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Thu 14:09): 7am ET, December 10 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Wed, 09 Dec 2026 22:59:32 +0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 12:42:01 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">e34e0f0b-cd86-4e8d-9a58-a4b829dddebb</guid>
-      <description>Originally published Thu 10 Dec 2026 00:09 IST.
+      <guid isPermaLink="false">16d773d0-d3e1-4cf6-802c-b2d5b7710275</guid>
+      <description>Originally published Thu 10 Dec 2026 14:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/86dd39b8-cf27-4565-9727-41403b909991/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=86dd39b8-cf27-4565-9727-41403b909991&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261209-1700-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/6f8fc23d-b76f-44ae-a815-8e2bd27944dd/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=6f8fc23d-b76f-44ae-a815-8e2bd27944dd&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261210-0700-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Wed 21:00): tagesschau 20:00 Uhr, 09.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3646902.html</link>
-      <pubDate>Wed, 09 Dec 2026 22:58:32 +0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 12:41:01 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">0907c889-d004-4801-a35e-94c0c36dcbaf-SENDUNGSAUDIO</guid>
       <description>Originally published Wed 09 Dec 2026 21:00 IST.
@@ -46,30 +46,41 @@ Erster Tag nach der Wahl des ersten AfD-Ministerpräsidenten in Sachsen-Anhalt, 
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1209/AU-20261209-2043-1400.mp3" length="15578275" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Thu 00:00): Die Nachrichten vom 09.12.2026, 23:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47516.html</link>
-      <pubDate>Wed, 09 Dec 2026 22:57:32 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Thu 14:14): Mittagsjournal (10.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-10122026</link>
+      <pubDate>Thu, 10 Dec 2026 12:40:01 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">6bbf3e41-0526-5a67-bc73-e6c061f5f1ad</guid>
-      <description>Originally published Thu 10 Dec 2026 00:00 IST.
-
-Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/09/nachrichten_dlf_20261209_2300_abd20f99.mp3?refId=nachrichten-108" length="9784194" type="audio/mpeg"/>
+      <guid isPermaLink="false">di_oe1_journale_da1_ff037ab42e6e400d959535c4591550d6</guid>
+      <description>Originally published Thu 10 Dec 2026 14:14 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_ff037ab42e6e400d959535c4591550d6.mp3?etag=d77ae433dd996d2ef009c63e59a5e593" length="87283941" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Wed 19:35): Abendjournal um 18 (09.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-09122026</link>
-      <pubDate>Wed, 09 Dec 2026 22:56:32 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Thu 14:00): Die Nachrichten vom 10.12.2026, 13:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47554.html</link>
+      <pubDate>Thu, 10 Dec 2026 12:39:01 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_8c63c4140e7a457c87ba5794cc448701</guid>
-      <description>Originally published Wed 09 Dec 2026 19:35 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_8c63c4140e7a457c87ba5794cc448701.mp3?etag=ddecb5308c21a9367626dcdf232b1d5f" length="36390735" type="audio/mpeg"/>
+      <guid isPermaLink="false">9e245dc6-c983-5ec2-84d8-27325b7dbb6e</guid>
+      <description>Originally published Thu 10 Dec 2026 14:00 IST.
+
+Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/10/nachrichten_dlf_20261210_1300_f4d31c32.mp3?refId=nachrichten-108" length="9668837" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Thu 10:00): Der große Durst der Molkereien: Wie viel Wasser verbraucht Bayerns Milchindustrie?</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/der-grosse-durst-der-molkereien-wie-viel-wasser-verbraucht-bayerns-milchindustrie/2125002</link>
+      <pubDate>Thu, 10 Dec 2026 12:38:01 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
+      <guid isPermaLink="false">4b5ef52f-8855-447d-a4de-13be2d675dde</guid>
+      <description>Originally published Thu 10 Dec 2026 10:00 IST.
+
+Bayerns Molkereien beliefern ganz Deutschland und brauchen dafür enorme Mengen Wasser, oft in Regionen mit sinkendem Grundwasser. Eine Recherche von BR und Süddeutscher Zeitung zeigt, wie viel es ist.</description>
+      <enclosure url="https://media.neuland.br.de/file/2125002/c/feed/der-grosse-durst-der-molkereien-wie-viel-wasser-verbraucht-bayerns-milchindustrie.mp3" length="9323565" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Wed 19:17): Berliner Koalitionsverhandlungen | Brandenburg Trend | Gesundheitsoffensive</title>
       <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/koalition-in-berlin-brandenburg-trend-gesundheitsoffensive.html</link>
-      <pubDate>Wed, 09 Dec 2026 22:55:32 +0000</pubDate>
-      <itunes:episode>6</itunes:episode>
+      <pubDate>Thu, 10 Dec 2026 12:37:01 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
       <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/1c/f9/1cf92f09-27bc-4124-a232-c123ded9e9e2/1cf92f09-27bc-4124-a232-c123ded9e9e2_mp3-256kd.mp3</guid>
       <description>Originally published Wed 09 Dec 2026 19:17 IST.
 
@@ -79,30 +90,19 @@ Linkspartei, SPD und Gr&amp;#252;ne haben sich in Berlin am Mittwoch wieder getr
       <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/1c/f9/1cf92f09-27bc-4124-a232-c123ded9e9e2/1cf92f09-27bc-4124-a232-c123ded9e9e2_mp3-256kd.mp3" length="21036072" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Wed 17:57): AfD in Sachsen-Anhalt: Was plant die neue Minderheitsregierung?</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/afd-in-sachsen-anhalt-was-plant-die-neue-minderheitsregierung/2124982</link>
-      <pubDate>Wed, 09 Dec 2026 22:54:32 +0000</pubDate>
-      <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">e2d2e531-05b9-4cac-8530-a1612632bcb2</guid>
-      <description>Originally published Wed 09 Dec 2026 17:57 IST.
-
-Die AfD hat mit Ulrich Siegmund ihren ersten Ministerpräsidenten und will ab sofort in Sachsen-Anhalt ihre Politik umsetzen. Wir blicken auf das 100 Tage Programm der AfD und stellen es auf den Prüfstand: was davon kann die Partei direkt umsetzen und was wird eher schwierig?</description>
-      <enclosure url="https://media.neuland.br.de/file/2124982/c/feed/afd-in-sachsen-anhalt-was-plant-die-neue-minderheitsregierung.mp3" length="8620077" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Wed 18:08): An impromptu public holiday takes place in Iran</title>
-      <link>http://www.bbc.co.uk/programmes/p0psbqfn</link>
-      <pubDate>Wed, 09 Dec 2026 22:53:32 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Thu 07:39): Nvidia cuts Jensen Huang's salary to $1</title>
+      <link>http://www.bbc.co.uk/programmes/p0psfdyc</link>
+      <pubDate>Thu, 10 Dec 2026 12:36:01 +0000</pubDate>
       <itunes:episode>8</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0psbqfn</guid>
-      <description>Originally published Wed 09 Dec 2026 18:08 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0psfdyc</guid>
+      <description>Originally published Thu 10 Dec 2026 07:39 IST.
 
-&lt;p&gt;Schools and universities, government offices and public facilities across Iran have been closed for the day in an impromptu shutdown declared by the government to save energy. Iran, hit by sanctions, says its severe natural gas shortages have been compounded by US and Israeli attacks on its gas facilities.  Also: The Israeli opposition leader Gadi Eisenkot, who's trying to form the next government, signs a coalition deal with an ultra-orthodox Jewish party in a breakthrough that brings him closer to replacing the prime minister, Benjamin Netanyahu. Officials in Saudi Arabia say at least 13 people have been injured after one of the tallest buildings in Riyadh was damaged by missiles fired by the Houthis in Yemen. The US Supreme Court is to hear arguments relating to the Trump administration's so-called third country deportations policy. And a black silk cocktail dress which became known as Princess Diana's &quot;revenge dress&quot; is being sold at auction in New York.  &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;Nvidia's embattled CEO Jensen Huang has agreed to an annual base salary of just one US dollar - down from his previous salary of $1.5m. The chip giant said Mr Huang forfeited $189m in stock when he resigned last month, after his extramarital affairs became public, including one with a suspected Chinese spy. Also: The man trying to become Israel's next prime minister, Gadi Eisenkot, has signalled some big political shifts in his cabinet nominations. It comes as parliament prepares to vote on whether to approve his government. A BBC investigation has uncovered adverts on social media in China offering to sell “guaranteed” government jobs - targeting job-hunting graduates amid intense competition for work. President Trump has angrily criticised the US Federal Reserve for its decision to raise interest rates, claiming the central bank is doing everything possible to kill America's economy. Colombia's president has said a drone attack in the south-west of the country appeared to have targeted his helicopter and security team. An elephant grave offers a rare glimpse into the life of early humans. And Princess Diana's &quot;revenge dress&quot; has sold for $5.8m at a New York auction. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
 Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
-Photo: A woman walks next to a wall painting depicting the late Iranian supreme leader Ayatollah Ali Khamenei in Tehran, Iran.
-Credit: Abedin Taherkenareh/EPA/Shutterstock&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psbnyg.mp3" length="13016000" type="audio/mpeg"/>
+Photo: Nvidia CEO Jensen Huang testifies at the Senate Banking, Housing and Urban Affairs Committee, Washington, USA - 03 Dec 2026
+Credit: EPA/Shuttershock&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psfdqq.mp3" length="13648000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
