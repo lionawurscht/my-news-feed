@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:43:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:21:11 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,96 +13,96 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Thu 11:11): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3647804.html</link>
-      <pubDate>Thu, 10 Dec 2026 12:43:01 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Fri 05:50): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3649520.html</link>
+      <pubDate>Fri, 11 Dec 2026 06:21:11 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">4e8e5324-19eb-47b7-bde0-25d514df4c99</guid>
-      <description>Originally published Thu 10 Dec 2026 11:11 IST.
+      <guid isPermaLink="false">36ded0b2-ce20-4867-92d4-743190bf5a37</guid>
+      <description>Originally published Fri 11 Dec 2026 05:50 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1210/AU-20261210-1011-1400.mp3" length="1984267" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1211/AU-20261211-0450-3100.mp3" length="1597579" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Thu 14:09): 7am ET, December 10 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Fri 08:09): 1am ET, December 11 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Thu, 10 Dec 2026 12:42:01 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 06:20:11 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">16d773d0-d3e1-4cf6-802c-b2d5b7710275</guid>
-      <description>Originally published Thu 10 Dec 2026 14:09 IST.
+      <guid isPermaLink="false">540a9681-aa8a-4301-b38b-ed5f43963407</guid>
+      <description>Originally published Fri 11 Dec 2026 08:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/6f8fc23d-b76f-44ae-a815-8e2bd27944dd/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=6f8fc23d-b76f-44ae-a815-8e2bd27944dd&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261210-0700-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/5289e16d-eae3-450c-be9b-f8550c67492d/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=5289e16d-eae3-450c-be9b-f8550c67492d&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261211-0100-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Wed 21:00): tagesschau 20:00 Uhr, 09.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3646902.html</link>
-      <pubDate>Thu, 10 Dec 2026 12:41:01 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Thu 21:00): tagesschau 20:00 Uhr, 10.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3649274.html</link>
+      <pubDate>Fri, 11 Dec 2026 06:19:11 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">0907c889-d004-4801-a35e-94c0c36dcbaf-SENDUNGSAUDIO</guid>
-      <description>Originally published Wed 09 Dec 2026 21:00 IST.
+      <guid isPermaLink="false">955a117e-3776-433d-8d35-ef1407bead2b-SENDUNGSAUDIO</guid>
+      <description>Originally published Thu 10 Dec 2026 21:00 IST.
 
-Erster Tag nach der Wahl des ersten AfD-Ministerpräsidenten in Sachsen-Anhalt, Was die AfD ohne Mehrheit umsetzen kann, 12-Uhr-Regel an den Tankstellen wird abgeschafft, Bundestag stimmt für Widerspruchsregelung bei der Organspende, Syrien im Aufbau zwei Jahre nach Assad-Sturz, Ehrenamt: Bundespräsident Steinmeier ehrt 24 Bürgerinnen und Bürger mit dem Bundesverdienstkreuz, Das Wetter Korrektur: In der tagesschau vom 9.12. haben wir eine Meldung zur Bundestagsdebatte über die Organspende ohne Hintergrund-Illustration gezeigt. Dies wurde erforderlich, weil die Einigung der Abgeordneten während der Sendung kam. Wir haben die Hintergrund-Illustration später hinzugefügt.</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1209/AU-20261209-2043-1400.mp3" length="15578275" type="audio/mpeg"/>
+Bundesländer schließen auf Ministerpräsidentenkonferenz Zusammenarbeit mit AfD-Regierung in Sachsen-Anhalt aus, Finanzminister Kurth aus Sachsen-Anhalt verhängt Haushaltsperre, Bundestag beschließt EEG–Reform, Knesset stimmt über neue Minderheitskoalition unter Eisenkot ab, Jahrespressekonferenz von Russlands Präsidenten Putin, Beschäftigte von Mercedes-Benz stimmen in Urabstimmung längeren Arbeitszeiten zu, EU-Parlament plant Einführung des digitalen Euros, Auszeichnung der diesjährigen Nobelpreisträger in Stockholm, Das Wetter</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1210/AU-20261210-2027-4700.mp3" length="15915811" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Thu 14:14): Mittagsjournal (10.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-10122026</link>
-      <pubDate>Thu, 10 Dec 2026 12:40:01 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Fri 08:00): Die Nachrichten vom 11.12.2026, 07:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47594.html</link>
+      <pubDate>Fri, 11 Dec 2026 06:18:11 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_ff037ab42e6e400d959535c4591550d6</guid>
-      <description>Originally published Thu 10 Dec 2026 14:14 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_ff037ab42e6e400d959535c4591550d6.mp3?etag=d77ae433dd996d2ef009c63e59a5e593" length="87283941" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Thu 14:00): Die Nachrichten vom 10.12.2026, 13:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47554.html</link>
-      <pubDate>Thu, 10 Dec 2026 12:39:01 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">9e245dc6-c983-5ec2-84d8-27325b7dbb6e</guid>
-      <description>Originally published Thu 10 Dec 2026 14:00 IST.
+      <guid isPermaLink="false">bbfb7f02-a7be-5d96-9c72-d28dd3d446e9</guid>
+      <description>Originally published Fri 11 Dec 2026 08:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/10/nachrichten_dlf_20261210_1300_f4d31c32.mp3?refId=nachrichten-108" length="9668837" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/11/nachrichten_dlf_20261211_0700_6eafdf3d.mp3?refId=nachrichten-108" length="5056240" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Thu 10:00): Der große Durst der Molkereien: Wie viel Wasser verbraucht Bayerns Milchindustrie?</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/der-grosse-durst-der-molkereien-wie-viel-wasser-verbraucht-bayerns-milchindustrie/2125002</link>
-      <pubDate>Thu, 10 Dec 2026 12:38:01 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Fri 07:19): Frühjournal um 6 (11.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-11122026</link>
+      <pubDate>Fri, 11 Dec 2026 06:17:11 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">di_oe1_journale_da1_7affe66adead4c97820b6e53766a2716</guid>
+      <description>Originally published Fri 11 Dec 2026 07:19 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_7affe66adead4c97820b6e53766a2716.mp3?etag=baea2af0ce4c0d223dc24b1c70020661" length="14908088" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Thu 19:17): Lange-Comeback | Lagebild in Berlin | Bernau wieder am Netz</title>
+      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/lange-comeback-lagebild-in-berlin-bernau-wieder-am-netz.html</link>
+      <pubDate>Fri, 11 Dec 2026 06:16:11 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">4b5ef52f-8855-447d-a4de-13be2d675dde</guid>
-      <description>Originally published Thu 10 Dec 2026 10:00 IST.
+      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/f2/a2/f2a2aba1-cfd2-492d-80c7-6f2a64b2a125/f2a2aba1-cfd2-492d-80c7-6f2a64b2a125_mp3-256kd.mp3</guid>
+      <description>Originally published Thu 10 Dec 2026 19:17 IST.
 
-Bayerns Molkereien beliefern ganz Deutschland und brauchen dafür enorme Mengen Wasser, oft in Regionen mit sinkendem Grundwasser. Eine Recherche von BR und Süddeutscher Zeitung zeigt, wie viel es ist.</description>
-      <enclosure url="https://media.neuland.br.de/file/2125002/c/feed/der-grosse-durst-der-molkereien-wie-viel-wasser-verbraucht-bayerns-milchindustrie.mp3" length="9323565" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Wed 19:17): Berliner Koalitionsverhandlungen | Brandenburg Trend | Gesundheitsoffensive</title>
-      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/koalition-in-berlin-brandenburg-trend-gesundheitsoffensive.html</link>
-      <pubDate>Thu, 10 Dec 2026 12:37:01 +0000</pubDate>
-      <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/1c/f9/1cf92f09-27bc-4124-a232-c123ded9e9e2/1cf92f09-27bc-4124-a232-c123ded9e9e2_mp3-256kd.mp3</guid>
-      <description>Originally published Wed 09 Dec 2026 19:17 IST.
-
-Linkspartei, SPD und Gr&amp;#252;ne haben sich in Berlin am Mittwoch wieder getroffen und verhandelt. Schwerpunktthema diesmal; Verkehr und Mobili&amp;#228;t. Abseits landespolitischer Themen ging es aber auch um die Wahl in Sachsen-Anhalt. Au&amp;#223;erdem: Brandenburg Trend. Gesundheitsoffensive in Brandenburg. Nahverkehr mit Wasserstoff.
+Die ehemalige Brandenburger SPD-Innenministerin Katrin Lange kehrt als Chefin der Staatskanzlei nach Potsdam zur&amp;#252;ck. Wegen ihrer Haltung zur AfD gibt es Kritik. Weitere Themen: Das neue Lagebild von Innenverwaltung und Polizei in Berlin zeigt: Die Organisierte Kriminalit&amp;#228;t ist weiter auf dem Vormarsch. Bernau hat wieder Strom. Und: Der Physik-Nobelpreis an Francis Halzen freut auch das Desy-Forschungszentrum in Zeuthen. Denn was der Spitzenforscher einst erdachte, wird hier in die Tat umgesetzt.
 &amp;#160;
 &quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
-      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/1c/f9/1cf92f09-27bc-4124-a232-c123ded9e9e2/1cf92f09-27bc-4124-a232-c123ded9e9e2_mp3-256kd.mp3" length="21036072" type="audio/x-mpeg"/>
+      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/f2/a2/f2a2aba1-cfd2-492d-80c7-6f2a64b2a125/f2a2aba1-cfd2-492d-80c7-6f2a64b2a125_mp3-256kd.mp3" length="28921896" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Thu 07:39): Nvidia cuts Jensen Huang's salary to $1</title>
-      <link>http://www.bbc.co.uk/programmes/p0psfdyc</link>
-      <pubDate>Thu, 10 Dec 2026 12:36:01 +0000</pubDate>
-      <itunes:episode>8</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0psfdyc</guid>
-      <description>Originally published Thu 10 Dec 2026 07:39 IST.
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Thu 19:00): Digitaler Euro rückt näher: Brüssel einigt sich auf Rahmenbedingungen</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/digitaler-euro-rueckt-naeher-bruessel-einigt-sich-auf-rahmenbedingungen/2125021</link>
+      <pubDate>Fri, 11 Dec 2026 06:15:11 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
+      <guid isPermaLink="false">38b7bde9-a9a9-40f5-b2f4-e65457b04115</guid>
+      <description>Originally published Thu 10 Dec 2026 19:00 IST.
 
-&lt;p&gt;Nvidia's embattled CEO Jensen Huang has agreed to an annual base salary of just one US dollar - down from his previous salary of $1.5m. The chip giant said Mr Huang forfeited $189m in stock when he resigned last month, after his extramarital affairs became public, including one with a suspected Chinese spy. Also: The man trying to become Israel's next prime minister, Gadi Eisenkot, has signalled some big political shifts in his cabinet nominations. It comes as parliament prepares to vote on whether to approve his government. A BBC investigation has uncovered adverts on social media in China offering to sell “guaranteed” government jobs - targeting job-hunting graduates amid intense competition for work. President Trump has angrily criticised the US Federal Reserve for its decision to raise interest rates, claiming the central bank is doing everything possible to kill America's economy. Colombia's president has said a drone attack in the south-west of the country appeared to have targeted his helicopter and security team. An elephant grave offers a rare glimpse into the life of early humans. And Princess Diana's &quot;revenge dress&quot; has sold for $5.8m at a New York auction. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+Seit Jahren wird in der EU über den digitalen Euro diskutiert, jetzt ist er ein Stück näher gerückt.  2029 soll im Euroraum eine digitale Währung eingeführt werden - in Ergänzung zum Bargeld.</description>
+      <enclosure url="https://media.neuland.br.de/file/2125021/c/feed/digitaler-euro-rueckt-naeher-bruessel-einigt-sich-auf-rahmenbedingungen.mp3" length="8680749" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[EN|In-Depth] BBC Global News Podcast (Fri 08:02): Eisenkot ousts Netanyahu as Israeli PM</title>
+      <link>http://www.bbc.co.uk/programmes/p0psnwbs</link>
+      <pubDate>Fri, 11 Dec 2026 06:14:11 +0000</pubDate>
+      <itunes:episode>8</itunes:episode>
+      <guid isPermaLink="false">urn:bbc:podcast:p0psnwbs</guid>
+      <description>Originally published Fri 11 Dec 2026 08:02 IST.
+
+&lt;p&gt;The former Chief of Staff of the Israel Defense Forces, Gadi Eisenkot, has been sworn in as the country's new prime minister.  He has vowed to govern for all Israelis and ensure security in the country. Mr Eisenkot's backers are celebrating the ousting of Israel's longest-serving prime minister. Supporters of Benjamin Netanyahu have blocked roads in protest against the new government. &lt;/p&gt;&lt;p&gt;Also: The folk singer, Don McLean, best known for his massive hit American Pie, has died at the age of 81. An American cyber security researcher says thousands of people's details have been leaked after Nigeria’s Immigration Service was hacked. They're said to include high-profile figures, including former British prime ministers Boris Johnson and Tony Blair, Microsoft founder Bill Gates, and OpenAI’s Sam Altman -- as well as Prince Harry and his wife Meghan. A special report from the Netherlands about a woman who was coerced into having hundreds of tattoos. President Putin says Russia's nuclear arsenal is superior to NATO's. And a new study has found that the British bulldog is actually German.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
 Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
-Photo: Nvidia CEO Jensen Huang testifies at the Senate Banking, Housing and Urban Affairs Committee, Washington, USA - 03 Dec 2026
-Credit: EPA/Shuttershock&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psfdqq.mp3" length="13648000" type="audio/mpeg"/>
+Photo: Israeli Prime Minister Gadi Eisenkot steps out of the Knesset, Israel's parliament, after his cabinet won a vote of confidence, in Jerusalem, December 10, 2026. 
+Credit: REUTERS/Amir Cohen&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psnkgn.mp3" length="13440000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
