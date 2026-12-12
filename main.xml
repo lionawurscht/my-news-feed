@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:21:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:06:41 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,96 +13,94 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Fri 05:50): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3649520.html</link>
-      <pubDate>Fri, 11 Dec 2026 06:21:11 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Fri 22:35): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3651720.html</link>
+      <pubDate>Sat, 12 Dec 2026 00:06:41 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">36ded0b2-ce20-4867-92d4-743190bf5a37</guid>
-      <description>Originally published Fri 11 Dec 2026 05:50 IST.
+      <guid isPermaLink="false">7619b998-6d30-4983-806d-9c38435ed706</guid>
+      <description>Originally published Fri 11 Dec 2026 22:35 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1211/AU-20261211-0450-3100.mp3" length="1597579" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1211/AU-20261211-2135-3900.mp3" length="1945099" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Fri 08:09): 1am ET, December 11 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sat 01:09): 6pm ET, December 11 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Fri, 11 Dec 2026 06:20:11 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 00:05:41 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">540a9681-aa8a-4301-b38b-ed5f43963407</guid>
-      <description>Originally published Fri 11 Dec 2026 08:09 IST.
+      <guid isPermaLink="false">ebe9f3cd-cd8e-4852-9414-c7081f90a372</guid>
+      <description>Originally published Sat 12 Dec 2026 01:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/5289e16d-eae3-450c-be9b-f8550c67492d/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=5289e16d-eae3-450c-be9b-f8550c67492d&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261211-0100-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/b35ece5c-84ee-49e6-879d-ae60bbf28b57/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=b35ece5c-84ee-49e6-879d-ae60bbf28b57&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261211-1800-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Thu 21:00): tagesschau 20:00 Uhr, 10.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3649274.html</link>
-      <pubDate>Fri, 11 Dec 2026 06:19:11 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Fri 21:00): tagesschau 20:00 Uhr, 11.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3651692.html</link>
+      <pubDate>Sat, 12 Dec 2026 00:04:41 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">955a117e-3776-433d-8d35-ef1407bead2b-SENDUNGSAUDIO</guid>
-      <description>Originally published Thu 10 Dec 2026 21:00 IST.
+      <guid isPermaLink="false">ded78387-432f-4673-88a0-0953c97c4921-SENDUNGSAUDIO</guid>
+      <description>Originally published Fri 11 Dec 2026 21:00 IST.
 
-Bundesländer schließen auf Ministerpräsidentenkonferenz Zusammenarbeit mit AfD-Regierung in Sachsen-Anhalt aus, Finanzminister Kurth aus Sachsen-Anhalt verhängt Haushaltsperre, Bundestag beschließt EEG–Reform, Knesset stimmt über neue Minderheitskoalition unter Eisenkot ab, Jahrespressekonferenz von Russlands Präsidenten Putin, Beschäftigte von Mercedes-Benz stimmen in Urabstimmung längeren Arbeitszeiten zu, EU-Parlament plant Einführung des digitalen Euros, Auszeichnung der diesjährigen Nobelpreisträger in Stockholm, Das Wetter</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1210/AU-20261210-2027-4700.mp3" length="15915811" type="audio/mpeg"/>
+SPD-Chef Klingbeil kandidiert nicht erneut für den Parteivorsitz, Bundestag billigt erste Stufe der Pflegereform, Bundestag beschließt Deckel für Spritpreise, Neuer israelischer Premierminister Eisenkot kündigt grundlegenden Politikwechsel an, US-Präsident Trump vereinbart mit Russland zwei Waffenruhen im Krieg gegen die Ukraine, Tote und Verletzte bei russischen Angriffen auf die Ukraine, Regierungskritische Online-Zeitung in der Ukraine beklagt Überwachung und Einschüchterung vom Geheimdienst, David Lisnard offenbar aussichtsreicher Kandidat für Präsidentenwahl in Frankreich, „Anpassungskrise“ ist Wort des Jahres, US-Sänger und Songwriter Don McLean ist tot, Das Wetter</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1211/AU-20261211-2026-2100.mp3" length="15360931" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Fri 08:00): Die Nachrichten vom 11.12.2026, 07:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47594.html</link>
-      <pubDate>Fri, 11 Dec 2026 06:18:11 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 01:00): Die Nachrichten vom 12.12.2026, 00:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47636.html</link>
+      <pubDate>Sat, 12 Dec 2026 00:03:41 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">bbfb7f02-a7be-5d96-9c72-d28dd3d446e9</guid>
-      <description>Originally published Fri 11 Dec 2026 08:00 IST.
+      <guid isPermaLink="false">07bc8198-da62-5058-8b4e-1fdb97749d9d</guid>
+      <description>Originally published Sat 12 Dec 2026 01:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/11/nachrichten_dlf_20261211_0700_6eafdf3d.mp3?refId=nachrichten-108" length="5056240" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/12/nachrichten_dlf_20261212_0000_3755b9eb.mp3?refId=nachrichten-108" length="5011518" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Fri 07:19): Frühjournal um 6 (11.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-11122026</link>
-      <pubDate>Fri, 11 Dec 2026 06:17:11 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Fri 19:32): Abendjournal um 18 (11.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-11122026</link>
+      <pubDate>Sat, 12 Dec 2026 00:02:41 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_7affe66adead4c97820b6e53766a2716</guid>
-      <description>Originally published Fri 11 Dec 2026 07:19 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_7affe66adead4c97820b6e53766a2716.mp3?etag=baea2af0ce4c0d223dc24b1c70020661" length="14908088" type="audio/mpeg"/>
+      <guid isPermaLink="false">di_oe1_journale_da1_eedc29f9e9c74ef2810c578d13433b62</guid>
+      <description>Originally published Fri 11 Dec 2026 19:32 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_eedc29f9e9c74ef2810c578d13433b62.mp3?etag=e4639eb9958989495da8c4115189124e" length="36221798" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Thu 19:17): Lange-Comeback | Lagebild in Berlin | Bernau wieder am Netz</title>
-      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/lange-comeback-lagebild-in-berlin-bernau-wieder-am-netz.html</link>
-      <pubDate>Fri, 11 Dec 2026 06:16:11 +0000</pubDate>
+      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Fri 19:17): Stromausfall in Bernau |  Maßregelvollzug voll | Erster Schnee</title>
+      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/stromausfall-in-bernau-massregelvollzug-ueberbelegt-erster-schnee.html</link>
+      <pubDate>Sat, 12 Dec 2026 00:01:41 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/f2/a2/f2a2aba1-cfd2-492d-80c7-6f2a64b2a125/f2a2aba1-cfd2-492d-80c7-6f2a64b2a125_mp3-256kd.mp3</guid>
-      <description>Originally published Thu 10 Dec 2026 19:17 IST.
+      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/28/78/287844dc-3682-48c4-b1c7-94e20bc80c01/287844dc-3682-48c4-b1c7-94e20bc80c01_mp3-256kd.mp3</guid>
+      <description>Originally published Fri 11 Dec 2026 19:17 IST.
 
-Die ehemalige Brandenburger SPD-Innenministerin Katrin Lange kehrt als Chefin der Staatskanzlei nach Potsdam zur&amp;#252;ck. Wegen ihrer Haltung zur AfD gibt es Kritik. Weitere Themen: Das neue Lagebild von Innenverwaltung und Polizei in Berlin zeigt: Die Organisierte Kriminalit&amp;#228;t ist weiter auf dem Vormarsch. Bernau hat wieder Strom. Und: Der Physik-Nobelpreis an Francis Halzen freut auch das Desy-Forschungszentrum in Zeuthen. Denn was der Spitzenforscher einst erdachte, wird hier in die Tat umgesetzt.
+Nach dem Stromausfall in Bernau im Barnim ist die Frage, ob kleinere St&amp;#228;dte im Katastrophenfall ausreichend gesch&amp;#252;tzt sind. Weitere Themen: Der Ma&amp;#223;regelvollzug in Berlin ist &amp;#252;berf&amp;#252;llt, erste Patienten werden in andere Bundesl&amp;#228;nder verlegt. Und: In Berlin und Brandenburg hat es erstmals in diesem Winter geschneit.
 &amp;#160;
 &quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
-      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/f2/a2/f2a2aba1-cfd2-492d-80c7-6f2a64b2a125/f2a2aba1-cfd2-492d-80c7-6f2a64b2a125_mp3-256kd.mp3" length="28921896" type="audio/x-mpeg"/>
+      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/28/78/287844dc-3682-48c4-b1c7-94e20bc80c01/287844dc-3682-48c4-b1c7-94e20bc80c01_mp3-256kd.mp3" length="30200642" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Thu 19:00): Digitaler Euro rückt näher: Brüssel einigt sich auf Rahmenbedingungen</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/digitaler-euro-rueckt-naeher-bruessel-einigt-sich-auf-rahmenbedingungen/2125021</link>
-      <pubDate>Fri, 11 Dec 2026 06:15:11 +0000</pubDate>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Fri 09:21): Großer Sternstunden-Tag im BR: Gemeinsam für Kinder in Not</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/grosser-sternstunden-tag-im-br-gemeinsam-fuer-kinder-in-not/2125042</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:41 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">38b7bde9-a9a9-40f5-b2f4-e65457b04115</guid>
-      <description>Originally published Thu 10 Dec 2026 19:00 IST.
+      <guid isPermaLink="false">3680235d-750d-41b4-98a9-b5b489da3e3e</guid>
+      <description>Originally published Fri 11 Dec 2026 09:21 IST.
 
-Seit Jahren wird in der EU über den digitalen Euro diskutiert, jetzt ist er ein Stück näher gerückt.  2029 soll im Euroraum eine digitale Währung eingeführt werden - in Ergänzung zum Bargeld.</description>
-      <enclosure url="https://media.neuland.br.de/file/2125021/c/feed/digitaler-euro-rueckt-naeher-bruessel-einigt-sich-auf-rahmenbedingungen.mp3" length="8680749" type="audio/mpeg"/>
+BR-Mitarbeitende und Prominente sitzen den ganzen Tag über an den Spendentelefonen.</description>
+      <enclosure url="https://media.neuland.br.de/file/2125042/c/feed/grosser-sternstunden-tag-im-br-gemeinsam-fuer-kinder-in-not.mp3" length="8139693" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Fri 08:02): Eisenkot ousts Netanyahu as Israeli PM</title>
-      <link>http://www.bbc.co.uk/programmes/p0psnwbs</link>
-      <pubDate>Fri, 11 Dec 2026 06:14:11 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Fri 18:16): Passport hacker: 'I wanted to expose security risk'</title>
+      <link>http://www.bbc.co.uk/programmes/p0psrxh3</link>
+      <pubDate>Fri, 11 Dec 2026 23:59:41 +0000</pubDate>
       <itunes:episode>8</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0psnwbs</guid>
-      <description>Originally published Fri 11 Dec 2026 08:02 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0psrxh3</guid>
+      <description>Originally published Fri 11 Dec 2026 18:16 IST.
 
-&lt;p&gt;The former Chief of Staff of the Israel Defense Forces, Gadi Eisenkot, has been sworn in as the country's new prime minister.  He has vowed to govern for all Israelis and ensure security in the country. Mr Eisenkot's backers are celebrating the ousting of Israel's longest-serving prime minister. Supporters of Benjamin Netanyahu have blocked roads in protest against the new government. &lt;/p&gt;&lt;p&gt;Also: The folk singer, Don McLean, best known for his massive hit American Pie, has died at the age of 81. An American cyber security researcher says thousands of people's details have been leaked after Nigeria’s Immigration Service was hacked. They're said to include high-profile figures, including former British prime ministers Boris Johnson and Tony Blair, Microsoft founder Bill Gates, and OpenAI’s Sam Altman -- as well as Prince Harry and his wife Meghan. A special report from the Netherlands about a woman who was coerced into having hundreds of tattoos. President Putin says Russia's nuclear arsenal is superior to NATO's. And a new study has found that the British bulldog is actually German.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
-Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
-Photo: Israeli Prime Minister Gadi Eisenkot steps out of the Knesset, Israel's parliament, after his cabinet won a vote of confidence, in Jerusalem, December 10, 2026. 
-Credit: REUTERS/Amir Cohen&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psnkgn.mp3" length="13440000" type="audio/mpeg"/>
+&lt;p&gt;Nigeria confirms its border control system was breached last year, after a hacker said he'd managed to obtain the passport details and visa applications of millions of people, including those of royals and politicians. Also: Ukraine's intelligence services blame Russia for explosion in Kyiv that killed high-ranking army general. Almost a year after US imposed fuel blockade on Cuba, we examine its effect on people’s mental health. Heavyweight boxers Tyson Fury and Anthony Joshua to finally meet in the ring in the early hours of Saturday morning. Punch, the tiny Japanese macaque who became an internet star for his attachment to a cuddly toy orangutan, has died at just one year old. Videos of him wandering in his enclosure clutching the stuffed toy to cope with his loneliness, captured the hearts of many around the world. Morocco announces plans to spend nearly a million dollars to create rain by seeding clouds. And the mystery of 20 skeletons unearthed during archeological excavations at the Tower of London.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.&lt;/p&gt;&lt;p&gt;Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Close up of British passport
+Credit: Press Association&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psrvm5.mp3" length="12896000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
