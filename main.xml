@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:06:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:17:49 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,32 +13,21 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Fri 22:35): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3651720.html</link>
-      <pubDate>Sat, 12 Dec 2026 00:06:41 +0000</pubDate>
-      <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">7619b998-6d30-4983-806d-9c38435ed706</guid>
-      <description>Originally published Fri 11 Dec 2026 22:35 IST.
-
-tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1211/AU-20261211-2135-3900.mp3" length="1945099" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[EN|Overview] NPR News Now (Sat 01:09): 6pm ET, December 11 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sat 17:09): 10am ET, December 12 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sat, 12 Dec 2026 00:05:41 +0000</pubDate>
-      <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">ebe9f3cd-cd8e-4852-9414-c7081f90a372</guid>
-      <description>Originally published Sat 12 Dec 2026 01:09 IST.
+      <pubDate>Sat, 12 Dec 2026 15:17:49 +0000</pubDate>
+      <itunes:episode>1</itunes:episode>
+      <guid isPermaLink="false">4aa9666d-65aa-45fe-a9eb-085c18d0f3ac</guid>
+      <description>Originally published Sat 12 Dec 2026 17:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/b35ece5c-84ee-49e6-879d-ae60bbf28b57/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=b35ece5c-84ee-49e6-879d-ae60bbf28b57&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261211-1800-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/696fc7ae-0c3e-4083-878d-3de974a35183/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=696fc7ae-0c3e-4083-878d-3de974a35183&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261212-1000-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Fri 21:00): tagesschau 20:00 Uhr, 11.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3651692.html</link>
-      <pubDate>Sat, 12 Dec 2026 00:04:41 +0000</pubDate>
-      <itunes:episode>3</itunes:episode>
+      <pubDate>Sat, 12 Dec 2026 15:16:49 +0000</pubDate>
+      <itunes:episode>2</itunes:episode>
       <guid isPermaLink="false">ded78387-432f-4673-88a0-0953c97c4921-SENDUNGSAUDIO</guid>
       <description>Originally published Fri 11 Dec 2026 21:00 IST.
 
@@ -46,30 +35,30 @@ SPD-Chef Klingbeil kandidiert nicht erneut für den Parteivorsitz, Bundestag bil
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1211/AU-20261211-2026-2100.mp3" length="15360931" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 01:00): Die Nachrichten vom 12.12.2026, 00:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47636.html</link>
-      <pubDate>Sat, 12 Dec 2026 00:03:41 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">07bc8198-da62-5058-8b4e-1fdb97749d9d</guid>
-      <description>Originally published Sat 12 Dec 2026 01:00 IST.
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 17:00): Die Nachrichten vom 12.12.2026, 16:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47676.html</link>
+      <pubDate>Sat, 12 Dec 2026 15:15:49 +0000</pubDate>
+      <itunes:episode>3</itunes:episode>
+      <guid isPermaLink="false">1cf75250-5a45-5aee-aa45-8da674bdb4dd</guid>
+      <description>Originally published Sat 12 Dec 2026 17:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/12/nachrichten_dlf_20261212_0000_3755b9eb.mp3?refId=nachrichten-108" length="5011518" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/12/nachrichten_dlf_20261212_1600_46c4a5f8.mp3?refId=nachrichten-108" length="5003995" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Fri 19:32): Abendjournal um 18 (11.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-11122026</link>
-      <pubDate>Sat, 12 Dec 2026 00:02:41 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_eedc29f9e9c74ef2810c578d13433b62</guid>
-      <description>Originally published Fri 11 Dec 2026 19:32 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_eedc29f9e9c74ef2810c578d13433b62.mp3?etag=e4639eb9958989495da8c4115189124e" length="36221798" type="audio/mpeg"/>
+      <title>[DE|Primary] Ö1 Journal um acht (Sat 14:10): Mittagsjournal (12.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-12122026</link>
+      <pubDate>Sat, 12 Dec 2026 15:14:49 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
+      <guid isPermaLink="false">di_oe1_journale_da1_065662ba12974a72abcae903126cf5ba</guid>
+      <description>Originally published Sat 12 Dec 2026 14:10 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_065662ba12974a72abcae903126cf5ba.mp3?etag=91ccaf052e3313b552412e19c76eb494" length="81197028" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Fri 19:17): Stromausfall in Bernau |  Maßregelvollzug voll | Erster Schnee</title>
       <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/stromausfall-in-bernau-massregelvollzug-ueberbelegt-erster-schnee.html</link>
-      <pubDate>Sat, 12 Dec 2026 00:01:41 +0000</pubDate>
-      <itunes:episode>6</itunes:episode>
+      <pubDate>Sat, 12 Dec 2026 15:13:49 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/28/78/287844dc-3682-48c4-b1c7-94e20bc80c01/287844dc-3682-48c4-b1c7-94e20bc80c01_mp3-256kd.mp3</guid>
       <description>Originally published Fri 11 Dec 2026 19:17 IST.
 
@@ -79,28 +68,15 @@ Nach dem Stromausfall in Bernau im Barnim ist die Frage, ob kleinere St&amp;#228
       <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/28/78/287844dc-3682-48c4-b1c7-94e20bc80c01/287844dc-3682-48c4-b1c7-94e20bc80c01_mp3-256kd.mp3" length="30200642" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Fri 09:21): Großer Sternstunden-Tag im BR: Gemeinsam für Kinder in Not</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/grosser-sternstunden-tag-im-br-gemeinsam-fuer-kinder-in-not/2125042</link>
-      <pubDate>Sat, 12 Dec 2026 00:00:41 +0000</pubDate>
-      <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">3680235d-750d-41b4-98a9-b5b489da3e3e</guid>
-      <description>Originally published Fri 11 Dec 2026 09:21 IST.
+      <title>[EN|In-Depth] BBC Global News Podcast (Sat 14:00): The Happy Pod: Birthday wishes to our baby, from the world</title>
+      <link>http://www.bbc.co.uk/programmes/p0psrhnh</link>
+      <pubDate>Sat, 12 Dec 2026 15:12:49 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
+      <guid isPermaLink="false">urn:bbc:podcast:p0psrhnh</guid>
+      <description>Originally published Sat 12 Dec 2026 14:00 IST.
 
-BR-Mitarbeitende und Prominente sitzen den ganzen Tag über an den Spendentelefonen.</description>
-      <enclosure url="https://media.neuland.br.de/file/2125042/c/feed/grosser-sternstunden-tag-im-br-gemeinsam-fuer-kinder-in-not.mp3" length="8139693" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Fri 18:16): Passport hacker: 'I wanted to expose security risk'</title>
-      <link>http://www.bbc.co.uk/programmes/p0psrxh3</link>
-      <pubDate>Fri, 11 Dec 2026 23:59:41 +0000</pubDate>
-      <itunes:episode>8</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0psrxh3</guid>
-      <description>Originally published Fri 11 Dec 2026 18:16 IST.
-
-&lt;p&gt;Nigeria confirms its border control system was breached last year, after a hacker said he'd managed to obtain the passport details and visa applications of millions of people, including those of royals and politicians. Also: Ukraine's intelligence services blame Russia for explosion in Kyiv that killed high-ranking army general. Almost a year after US imposed fuel blockade on Cuba, we examine its effect on people’s mental health. Heavyweight boxers Tyson Fury and Anthony Joshua to finally meet in the ring in the early hours of Saturday morning. Punch, the tiny Japanese macaque who became an internet star for his attachment to a cuddly toy orangutan, has died at just one year old. Videos of him wandering in his enclosure clutching the stuffed toy to cope with his loneliness, captured the hearts of many around the world. Morocco announces plans to spend nearly a million dollars to create rain by seeding clouds. And the mystery of 20 skeletons unearthed during archeological excavations at the Tower of London.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
-Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.&lt;/p&gt;&lt;p&gt;Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Close up of British passport
-Credit: Press Association&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psrvm5.mp3" length="12896000" type="audio/mpeg"/>
+&lt;p&gt;Nick and Makena have written to celebrities, royalty, musicians, sporting teams and organisations from across the globe to be part of their son Arlo's first birthday celebrations in January. They are making a time capsule. Also, would you eat a 52-year-old Christmas pudding? A man in the UK inherited his grandmother's final festive pudding which she baked in 1974. He shared it with 5 generations of his family and they said it didn't taste that bad. Plus, the two families who bought a house together so they could have their dream home. Three years later, the Wilcoxes and the Pullmans say they couldn't be happier with their living arrangement. Also in this edition: what do you get if you mix two ladies, one break room and The Prodigy? The answer is one of the most viral social media moments of the year. Esha Smith and Melly Turner also known as &quot;The Lunch Ladies&quot; online have been entertaining the world on breaks from their shifts as supermarket workers - and, we go to the Netherlands for a lesson in falling over. &lt;/p&gt;&lt;p&gt;Our weekly collection of inspiring, uplifting and happy news from around the world.&lt;/p&gt;&lt;p&gt;Image: Nick, Makena and Arlo. Credit: Family handout. &lt;/p&gt;&lt;p&gt;Presenter:  Holly Gibbs. Music composed by Iona Hampson&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psrh3n.mp3" length="12720000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
