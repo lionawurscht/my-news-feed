@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:12:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 22:30:41 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,69 +13,79 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 05:56): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3653190.html</link>
-      <pubDate>Sun, 13 Dec 2026 06:12:13 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 22:51): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3654190.html</link>
+      <pubDate>Sun, 13 Dec 2026 22:30:41 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">2bf3df69-d69c-4808-9a38-d55504b8b711</guid>
-      <description>Originally published Sun 13 Dec 2026 05:56 IST.
+      <guid isPermaLink="false">730508b5-dd33-4590-8363-e78b4496bf57</guid>
+      <description>Originally published Sun 13 Dec 2026 22:51 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1213/AU-20261213-0456-1500.mp3" length="2203147" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1213/AU-20261213-2151-4700.mp3" length="1890187" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sun 08:09): 1am ET, December 13 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Mon 00:09): 5pm ET, December 13 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sun, 13 Dec 2026 06:11:13 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 22:29:41 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">7d304330-6a81-4f27-90ad-b59d00a3dbdc</guid>
-      <description>Originally published Sun 13 Dec 2026 08:09 IST.
+      <guid isPermaLink="false">f02c570d-254d-42b2-8126-41cd00f1a687</guid>
+      <description>Originally published Mon 14 Dec 2026 00:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/9d0689e3-ae9e-4fad-93ce-ca038cc76bc7/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=9d0689e3-ae9e-4fad-93ce-ca038cc76bc7&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261213-0100-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/d6260c01-3685-44c5-92ae-1669769332df/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=d6260c01-3685-44c5-92ae-1669769332df&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261213-1700-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Sat 21:00): tagesschau 20:00 Uhr, 12.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3653016.html</link>
-      <pubDate>Sun, 13 Dec 2026 06:10:13 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Sun 21:00): tagesschau 20:00 Uhr, 13.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3654158.html</link>
+      <pubDate>Sun, 13 Dec 2026 22:28:41 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">cff365ac-8482-408d-9af9-b5c327214940-SENDUNGSAUDIO</guid>
-      <description>Originally published Sat 12 Dec 2026 21:00 IST.
+      <guid isPermaLink="false">dd4d764f-d544-4d88-9260-3c9f127d8ebc-SENDUNGSAUDIO</guid>
+      <description>Originally published Sun 13 Dec 2026 21:00 IST.
 
-Mindestens elf Tote nach gewaltiger Explosion auf Gelände einer Sprengstofffabrik in Serbien, SPD-Präsidium und Vorstand nominieren Manuela Schwesig einstimmig als Teil einer Partei-Doppelspitze, Bundesweit demonstrieren Zehntausende gegen AfD-geführte Landesregierung in Sachsen-Anhalt und für ein Partei-Verbotsverfahren, Unvermindert russische Raketen- und Drohnenangriffe gegen die Ukraine vor vereinbarter Waffenruhe an Feiertagen, Katalanischer Separatistenführer Puigdemont aus belgischem Exil nach Spanien zurückgekehrt, Mehrere Fluggesellschaften Ziel von Cyberangriffen, Gedenken von Angehörigen und Zeugen am 40. Jahrestag von Flugzeugunglück nahe des Ostberliner Flughafens Schönefeld, Ergebnisse des 13. Spieltags der Fußball-Bundesliga, Deutsches Eiskunstlauf-Paar gewinnt Gold bei WM in China, Das Wetter Hinweis: Die Beiträge zum Thema &quot;Fußball&quot; und &quot;Eiskunstlauf&quot; dürfen aus rechtlichen Gründen nicht auf tagesschau.de gezeigt werden.</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1212/AU-20261212-2026-0700.mp3" length="15175842" type="audio/mpeg"/>
+Große Hilfsbereitschaft in Serbien nach Explosion in Rüstungsfabrik mit Toten und Verletzten, Proteste nach Machtwechsel in Israel, US-Präsident Trump lädt zum G20-Gipfel, SPD sucht neue Parteispitze, Neuer Fahrplan bei der Deutschen Bahn, Schweres Busunglück auf der A24: Zwei Tote und zahlreiche Verletzte, Schauspieler Lee Majors im Alter von 87 Jahren gestorben, Ergebnisse des 13. Spieltags der Fußball-Bundesliga, Hanball-EM der Frauen: Deutschland gewinnt gegen Frankreich 23:22, Das Wetter Hinweis: Die Beiträge zum Thema &quot;Fußball&quot; und &quot;Handball&quot; dürfen aus rechtlichen Gründen nicht auf tagesschau.de gezeigt werden.</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1213/AU-20261213-2028-3100.mp3" length="14689315" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 07:00): Die Nachrichten vom 13.12.2026, 06:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47700.html</link>
-      <pubDate>Sun, 13 Dec 2026 06:09:13 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 23:59): Die Nachrichten vom 13.12.2026, 22:59 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47736.html</link>
+      <pubDate>Sun, 13 Dec 2026 22:27:41 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">0ff46d84-3f32-509f-a48c-54baf806a0af</guid>
-      <description>Originally published Sun 13 Dec 2026 07:00 IST.
+      <guid isPermaLink="false">dd6ca84e-fc10-5a81-abce-64c88802f6f5</guid>
+      <description>Originally published Sun 13 Dec 2026 23:59 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/13/nachrichten_dlf_20261213_0600_39c5a91f.mp3?refId=nachrichten-108" length="5010264" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/13/nachrichten_dlf_20261213_2259_6e6b7b36.mp3?refId=nachrichten-108" length="9807182" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Sat 14:10): Mittagsjournal (12.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-12122026</link>
-      <pubDate>Sun, 13 Dec 2026 06:08:13 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Sun 19:26): Abendjournal um 18 (13.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-13122026</link>
+      <pubDate>Sun, 13 Dec 2026 22:26:41 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_065662ba12974a72abcae903126cf5ba</guid>
-      <description>Originally published Sat 12 Dec 2026 14:10 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_065662ba12974a72abcae903126cf5ba.mp3?etag=91ccaf052e3313b552412e19c76eb494" length="81197028" type="audio/mpeg"/>
+      <guid isPermaLink="false">di_oe1_journale_da1_743066885af9491da9289154cc63f390</guid>
+      <description>Originally published Sun 13 Dec 2026 19:26 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_743066885af9491da9289154cc63f390.mp3?etag=6fd4284bf35b14ec9a99dbd3552fca87" length="22103181" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Sun 06:38): Serbia in mourning after deadly explosion at weapons factory</title>
-      <link>http://www.bbc.co.uk/programmes/p0pszkg4</link>
-      <pubDate>Sun, 13 Dec 2026 06:07:13 +0000</pubDate>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Sun 20:00): Nach der Explosion in einer serbischen Sprengstofffabrik</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/nach-der-explosion-in-einer-serbischen-sprengstofffabrik/2125102</link>
+      <pubDate>Sun, 13 Dec 2026 22:25:41 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pszkg4</guid>
-      <description>Originally published Sun 13 Dec 2026 06:38 IST.
+      <guid isPermaLink="false">b7b5078d-8277-441b-bef1-294cd518ef74</guid>
+      <description>Originally published Sun 13 Dec 2026 20:00 IST.
 
-&lt;p&gt;Three days of national mourning have been declared in Serbia after at least 11 people were killed and more than 1,700 injured in a blast near the capital Belgrade. There are fears the death toll will rise further. Also: Rallies have been held in cities across the United States to demand justice for Liang Jiecai -- a Chinese chef who died after being assaulted on the New York subway last month. In Israel, right-wing protestors have clashed with police, with tear gas, water cannon and stun grenades deployed in an effort to disperse the crowds. A special report on the search for the &quot;Disappeared&quot; in Northern Ireland - people who died in the Troubles but whose bodies were never found. A tiger whose escape from a wildlife rescue centre in southern India sparked a massive search has been recaptured alive. And we have an interview with the Indian filmmaker, Karan Johar, who's in London to mark the 25th anniversary of one of Bollywood's biggest international hits - Kabhi Khushi Kabhie Gham. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
-Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.&lt;/p&gt;&lt;p&gt;Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: A drone view shows smoke and fire rising following an explosion at a chemical industrial compound in Baric, Belgrade, Serbia.&lt;/p&gt;&lt;p&gt;Credit: Reuters/Marko Djurica&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pszjm0.mp3" length="12848000" type="audio/mpeg"/>
+Nach der Explosion in einer serbischen Sprengstofffabrik ist die Ursache der Katastrophe noch völlig offen. Außerdem: SPD-Kommunalpolitiker schlagen Leipzigs Oberbürgermeister Burkhard Jung als neuen Co-Partei-Chef vor. Währenddessen machen sich in Miami die Staats- und Regierungschefs bereit für den G20-Gipfel. Auf der A24 ist zu einem Busunglück mit zwei Tote gekommen. Und am heutigen &quot;Worldwide Candle Lighting Day&quot; gedenken Familien verstorbener Kinder. Moderation: Ann-Kathrin Mittelstraß Gesprächspartner: Oliver Soos, Südosteuropa-Korrespondent</description>
+      <enclosure url="https://media.neuland.br.de/file/2125102/c/feed/nach-der-explosion-in-einer-serbischen-sprengstofffabrik.mp3" length="12970797" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[EN|In-Depth] BBC Global News Podcast (Sun 22:00): The Global Story: The fake transcript that could upend the Ukraine peace talks</title>
+      <link>http://www.bbc.co.uk/programmes/p0psq520</link>
+      <pubDate>Sun, 13 Dec 2026 22:24:41 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
+      <guid isPermaLink="false">urn:bbc:podcast:p0psq520</guid>
+      <description>Originally published Sun 13 Dec 2026 22:00 IST.
+
+&lt;p&gt;A highly dubious transcript has emerged of a supposed phone call between the British prime minister and French president. In it, Andy Burnham and Emmanuel Macron appear to disparage the Russian people and suggest they want to prolong the war in Ukraine. The transcript has caused a major stir in Russia, with some officials now saying Europeans should be excluded from negotiations to end the war. But France and the UK insist the conversation never happened. So where did this transcript come from, and why has it emerged now? In this episode, we re-enact the alleged phone call and speak to BBC Monitoring’s Vitaly Shevchenko about why this transcript could have real consequences for the future of Russia-Ukraine peace talks despite being fake. The Global Story brings clarity to politics, business and foreign policy in a time of connection and disruption. For more episodes, just search 'The Global Story' wherever you get your BBC Podcasts.&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psq4hx.mp3" length="13304000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
