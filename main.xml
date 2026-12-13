@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sat, 12 Dec 2026 15:17:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:12:13 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,70 +13,69 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[EN|Overview] NPR News Now (Sat 17:09): 10am ET, December 12 | The latest headlines from NPR</title>
-      <link/>
-      <pubDate>Sat, 12 Dec 2026 15:17:49 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 05:56): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3653190.html</link>
+      <pubDate>Sun, 13 Dec 2026 06:12:13 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">4aa9666d-65aa-45fe-a9eb-085c18d0f3ac</guid>
-      <description>Originally published Sat 12 Dec 2026 17:09 IST.
+      <guid isPermaLink="false">2bf3df69-d69c-4808-9a38-d55504b8b711</guid>
+      <description>Originally published Sun 13 Dec 2026 05:56 IST.
+
+tagesschau in 100 Sekunden</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1213/AU-20261213-0456-1500.mp3" length="2203147" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[EN|Overview] NPR News Now (Sun 08:09): 1am ET, December 13 | The latest headlines from NPR</title>
+      <link/>
+      <pubDate>Sun, 13 Dec 2026 06:11:13 +0000</pubDate>
+      <itunes:episode>2</itunes:episode>
+      <guid isPermaLink="false">7d304330-6a81-4f27-90ad-b59d00a3dbdc</guid>
+      <description>Originally published Sun 13 Dec 2026 08:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/696fc7ae-0c3e-4083-878d-3de974a35183/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=696fc7ae-0c3e-4083-878d-3de974a35183&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261212-1000-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/9d0689e3-ae9e-4fad-93ce-ca038cc76bc7/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=9d0689e3-ae9e-4fad-93ce-ca038cc76bc7&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261213-0100-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Fri 21:00): tagesschau 20:00 Uhr, 11.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3651692.html</link>
-      <pubDate>Sat, 12 Dec 2026 15:16:49 +0000</pubDate>
-      <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">ded78387-432f-4673-88a0-0953c97c4921-SENDUNGSAUDIO</guid>
-      <description>Originally published Fri 11 Dec 2026 21:00 IST.
-
-SPD-Chef Klingbeil kandidiert nicht erneut für den Parteivorsitz, Bundestag billigt erste Stufe der Pflegereform, Bundestag beschließt Deckel für Spritpreise, Neuer israelischer Premierminister Eisenkot kündigt grundlegenden Politikwechsel an, US-Präsident Trump vereinbart mit Russland zwei Waffenruhen im Krieg gegen die Ukraine, Tote und Verletzte bei russischen Angriffen auf die Ukraine, Regierungskritische Online-Zeitung in der Ukraine beklagt Überwachung und Einschüchterung vom Geheimdienst, David Lisnard offenbar aussichtsreicher Kandidat für Präsidentenwahl in Frankreich, „Anpassungskrise“ ist Wort des Jahres, US-Sänger und Songwriter Don McLean ist tot, Das Wetter</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1211/AU-20261211-2026-2100.mp3" length="15360931" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 17:00): Die Nachrichten vom 12.12.2026, 16:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47676.html</link>
-      <pubDate>Sat, 12 Dec 2026 15:15:49 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Sat 21:00): tagesschau 20:00 Uhr, 12.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3653016.html</link>
+      <pubDate>Sun, 13 Dec 2026 06:10:13 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">1cf75250-5a45-5aee-aa45-8da674bdb4dd</guid>
-      <description>Originally published Sat 12 Dec 2026 17:00 IST.
+      <guid isPermaLink="false">cff365ac-8482-408d-9af9-b5c327214940-SENDUNGSAUDIO</guid>
+      <description>Originally published Sat 12 Dec 2026 21:00 IST.
+
+Mindestens elf Tote nach gewaltiger Explosion auf Gelände einer Sprengstofffabrik in Serbien, SPD-Präsidium und Vorstand nominieren Manuela Schwesig einstimmig als Teil einer Partei-Doppelspitze, Bundesweit demonstrieren Zehntausende gegen AfD-geführte Landesregierung in Sachsen-Anhalt und für ein Partei-Verbotsverfahren, Unvermindert russische Raketen- und Drohnenangriffe gegen die Ukraine vor vereinbarter Waffenruhe an Feiertagen, Katalanischer Separatistenführer Puigdemont aus belgischem Exil nach Spanien zurückgekehrt, Mehrere Fluggesellschaften Ziel von Cyberangriffen, Gedenken von Angehörigen und Zeugen am 40. Jahrestag von Flugzeugunglück nahe des Ostberliner Flughafens Schönefeld, Ergebnisse des 13. Spieltags der Fußball-Bundesliga, Deutsches Eiskunstlauf-Paar gewinnt Gold bei WM in China, Das Wetter Hinweis: Die Beiträge zum Thema &quot;Fußball&quot; und &quot;Eiskunstlauf&quot; dürfen aus rechtlichen Gründen nicht auf tagesschau.de gezeigt werden.</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1212/AU-20261212-2026-0700.mp3" length="15175842" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 07:00): Die Nachrichten vom 13.12.2026, 06:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47700.html</link>
+      <pubDate>Sun, 13 Dec 2026 06:09:13 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
+      <guid isPermaLink="false">0ff46d84-3f32-509f-a48c-54baf806a0af</guid>
+      <description>Originally published Sun 13 Dec 2026 07:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/12/nachrichten_dlf_20261212_1600_46c4a5f8.mp3?refId=nachrichten-108" length="5003995" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/13/nachrichten_dlf_20261213_0600_39c5a91f.mp3?refId=nachrichten-108" length="5010264" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Ö1 Journal um acht (Sat 14:10): Mittagsjournal (12.12.2026)</title>
       <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-12122026</link>
-      <pubDate>Sat, 12 Dec 2026 15:14:49 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
+      <pubDate>Sun, 13 Dec 2026 06:08:13 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">di_oe1_journale_da1_065662ba12974a72abcae903126cf5ba</guid>
       <description>Originally published Sat 12 Dec 2026 14:10 IST.</description>
       <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_065662ba12974a72abcae903126cf5ba.mp3?etag=91ccaf052e3313b552412e19c76eb494" length="81197028" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Fri 19:17): Stromausfall in Bernau |  Maßregelvollzug voll | Erster Schnee</title>
-      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/stromausfall-in-bernau-massregelvollzug-ueberbelegt-erster-schnee.html</link>
-      <pubDate>Sat, 12 Dec 2026 15:13:49 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/28/78/287844dc-3682-48c4-b1c7-94e20bc80c01/287844dc-3682-48c4-b1c7-94e20bc80c01_mp3-256kd.mp3</guid>
-      <description>Originally published Fri 11 Dec 2026 19:17 IST.
-
-Nach dem Stromausfall in Bernau im Barnim ist die Frage, ob kleinere St&amp;#228;dte im Katastrophenfall ausreichend gesch&amp;#252;tzt sind. Weitere Themen: Der Ma&amp;#223;regelvollzug in Berlin ist &amp;#252;berf&amp;#252;llt, erste Patienten werden in andere Bundesl&amp;#228;nder verlegt. Und: In Berlin und Brandenburg hat es erstmals in diesem Winter geschneit.
-&amp;#160;
-&quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
-      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/28/78/287844dc-3682-48c4-b1c7-94e20bc80c01/287844dc-3682-48c4-b1c7-94e20bc80c01_mp3-256kd.mp3" length="30200642" type="audio/x-mpeg"/>
-    </item>
-    <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Sat 14:00): The Happy Pod: Birthday wishes to our baby, from the world</title>
-      <link>http://www.bbc.co.uk/programmes/p0psrhnh</link>
-      <pubDate>Sat, 12 Dec 2026 15:12:49 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Sun 06:38): Serbia in mourning after deadly explosion at weapons factory</title>
+      <link>http://www.bbc.co.uk/programmes/p0pszkg4</link>
+      <pubDate>Sun, 13 Dec 2026 06:07:13 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0psrhnh</guid>
-      <description>Originally published Sat 12 Dec 2026 14:00 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0pszkg4</guid>
+      <description>Originally published Sun 13 Dec 2026 06:38 IST.
 
-&lt;p&gt;Nick and Makena have written to celebrities, royalty, musicians, sporting teams and organisations from across the globe to be part of their son Arlo's first birthday celebrations in January. They are making a time capsule. Also, would you eat a 52-year-old Christmas pudding? A man in the UK inherited his grandmother's final festive pudding which she baked in 1974. He shared it with 5 generations of his family and they said it didn't taste that bad. Plus, the two families who bought a house together so they could have their dream home. Three years later, the Wilcoxes and the Pullmans say they couldn't be happier with their living arrangement. Also in this edition: what do you get if you mix two ladies, one break room and The Prodigy? The answer is one of the most viral social media moments of the year. Esha Smith and Melly Turner also known as &quot;The Lunch Ladies&quot; online have been entertaining the world on breaks from their shifts as supermarket workers - and, we go to the Netherlands for a lesson in falling over. &lt;/p&gt;&lt;p&gt;Our weekly collection of inspiring, uplifting and happy news from around the world.&lt;/p&gt;&lt;p&gt;Image: Nick, Makena and Arlo. Credit: Family handout. &lt;/p&gt;&lt;p&gt;Presenter:  Holly Gibbs. Music composed by Iona Hampson&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psrh3n.mp3" length="12720000" type="audio/mpeg"/>
+&lt;p&gt;Three days of national mourning have been declared in Serbia after at least 11 people were killed and more than 1,700 injured in a blast near the capital Belgrade. There are fears the death toll will rise further. Also: Rallies have been held in cities across the United States to demand justice for Liang Jiecai -- a Chinese chef who died after being assaulted on the New York subway last month. In Israel, right-wing protestors have clashed with police, with tear gas, water cannon and stun grenades deployed in an effort to disperse the crowds. A special report on the search for the &quot;Disappeared&quot; in Northern Ireland - people who died in the Troubles but whose bodies were never found. A tiger whose escape from a wildlife rescue centre in southern India sparked a massive search has been recaptured alive. And we have an interview with the Indian filmmaker, Karan Johar, who's in London to mark the 25th anniversary of one of Bollywood's biggest international hits - Kabhi Khushi Kabhie Gham. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.&lt;/p&gt;&lt;p&gt;Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: A drone view shows smoke and fire rising following an explosion at a chemical industrial compound in Baric, Belgrade, Serbia.&lt;/p&gt;&lt;p&gt;Credit: Reuters/Marko Djurica&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pszjm0.mp3" length="12848000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
