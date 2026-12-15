@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:24:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:12:56 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,103 +13,117 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Mon 11:49): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3655106.html</link>
-      <pubDate>Mon, 14 Dec 2026 10:24:44 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Tue 09:05): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3656820.html</link>
+      <pubDate>Tue, 15 Dec 2026 08:12:56 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">beccf875-d1f1-4ff2-bcae-7c4079a46d47</guid>
-      <description>Originally published Mon 14 Dec 2026 11:49 IST.
+      <guid isPermaLink="false">b91f370a-809f-41e5-9ae4-b455b307a33e</guid>
+      <description>Originally published Tue 15 Dec 2026 09:05 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1214/AU-20261214-1048-5500.mp3" length="2478859" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1215/AU-20261215-0805-3700.mp3" length="2238859" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Mon 12:09): 5am ET, December 14 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Tue 10:09): 3am ET, December 15 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Mon, 14 Dec 2026 10:23:44 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 08:11:56 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">9c792da8-9800-4e32-ac56-25dde4d5a937</guid>
-      <description>Originally published Mon 14 Dec 2026 12:09 IST.
+      <guid isPermaLink="false">fc0904c0-8dd3-4489-9651-4e811483a2b4</guid>
+      <description>Originally published Tue 15 Dec 2026 10:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/bdd29053-fcac-470b-bd3d-db2124a0de67/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=bdd29053-fcac-470b-bd3d-db2124a0de67&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261214-0500-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/5f8e7804-7bbe-488f-8b4b-9d5f769a60c8/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=5f8e7804-7bbe-488f-8b4b-9d5f769a60c8&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261215-0300-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[HE|Overview] חדשון בעברית קלה (Mon 07:00): חדשון בעברית קלה (14/12/2026)</title>
+      <title>[HE|Overview] חדשון בעברית קלה (Tue 07:00): חדשון בעברית קלה (15/12/2026)</title>
       <link>https://hadshon.education.gov.il/</link>
-      <pubDate>Mon, 14 Dec 2026 10:22:44 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 08:10:56 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">https://tum-files.education.gov.il/hadshon/2026/12/14-12-26.m4a</guid>
-      <description>Originally published Mon 14 Dec 2026 07:00 IST.
+      <guid isPermaLink="false">https://tum-files.education.gov.il/hadshon/2026/12/15-12-26.m4a</guid>
+      <description>Originally published Tue 15 Dec 2026 07:00 IST.
 
 • דלג ל
 • משרד החינוך
-• יְשִיבָתָה הרִאשוֹנה של המֶמשָלה החדָשה תִתקַיֵים הבּוֹקֶר, והמֶמשלה תאַשֵר בּה הֲקָמַת וַעֲדַת חֲקִירָה מַמלַכתִית לטֶבַח 7/10 וכֵן הֲקָמַת וַעֲדַת שָׂרִים לעִניינֵי שַבַּ&quot;כּ
-• רה&quot;מ אַיזנקוֹט יִיפָּגֵש כּנִראֶה עִם נשׂיא ארה&quot;ב טראמפּ בּפְלוֹרִידָה בּיום שְלישי הבּא
-• בּישׂראל מַעֲרִיכים: הכַּטבָּ&quot;ם שֶיוֹרַט בּשֶטַח סוּריה בּיום חמישי שֶעָבר, יום הַשבָּעַת המֶמשלה, שוּגַר מאִיראן. האִירַאנים מַכחִישִים
-• רֹאש מֶמשֶלת אִירלַנד ושָׂרַת החוּץ שלה בֵּירכוּ על הוֹדָעַת שַׂר החוּץ יָאיר לַפִּיד כי ישׂראל תִפתַח מֵחָדש את השַגרירוּת בּדַבּלִין לאַחַר שְנָתַיִים שֶבָּהן הָייתָה סגוּרה
-• שַׂר העֲלִייָה והקְלִיטָה החָדש, אַלֶכְּס קוּשנִיר: &quot;כְּמִי שֶעָלָה בּעַצמוֹ, אני מַכִּיר את האֶתגָרִים&quot;
-• דוּ&quot;חַ הכְּנֶסֶת: יוֹקֶר המִחיָה הוא הנוֹשֵׂא האֶזָרחִי הדָחוּף בּיוֹתֵר לצִיבּוּר בּישׂראל
-• סִין: רְעִידַת אֲדָמה בּעוֹצמָה 5.8 הִתרַחֲשָה בּצְפוֹן-מַעֲרַב המְדינה. עַד כֹּה יָדוּעַ על 60 הֲרוּגִים ויֶשנם עֶשׂרוֹת פְּצוּעִים
-• התַחֲזית: עוד יְרִידָה קַלה בּטֶמפֶּרטוּרוֹ
+• 1,164 יָמים אַחרֵי הטֶבַח: המֶמשָלה אִישרָה אתמוֹל פֶּה אֶחָד הֲקָמַת וַעֲדַת חֲקִירָה מַמלַכתִית לשִבעָה בּאוֹקטוֹבּר
+• המוּעֲמֶדֶת המוּעֲדֶפֶת לַעֲמוֹד בּרֹאש וַעֲדַת החֲקִירה המַמלַכתית היא נְשִׂיאַת בֵּית המִשפּט העֶליוֹן לשֶעָבַר, אֶסתֵר חַיוּת
+• הכּנֶסֶת אִישרָה הבּוֹקר סוֹפִית את בִּיטוּל החוק להַחלָשַת מַעֲמָדוֹ של היוֹעֵץ המִשפָּטי למֶמשלה
+• אֶמֶש פָּרצָה שׂרֵפָה בּמִגדַל הָעִיר, רַב קוֹמוֹת בּמֶרכַּז ירוּשלים. לוֹחֲמֵי האֵש חִילצוּ 53 אנָשים מהבִּנייָן. 29 נִפגָעים הִגיעוּ לבָתֵי החוֹלים, מִתוֹכָם שנַיִים בּמַצָב קשֶה, 10 בּמצב בֵּינוֹני והשְאָר בּמצב קל. עֲדַיִין לא בָּרוּר מה גָרַם לשׂרֵפָה
+• חֵיל האֲוִויר תָקַף הלַילָה בּלְבָנוֹן אֲתָרִים תַת-קַרקָעִיִים לאִחסוּן אֶמצָעֵי לְחִימָה של חִיזבַּאללה
+• דוּ&quot;חַ העוֹנִי האַלטֶרנָטִיבִי של אִרגוּן 'לָתֵת' קוֹבֵעַ: יש יוֹתר משְלוֹשָה מִיליוֹן עֲנִיִים בּישׂראל, כ-35% מֵהֶם הם ילָדים
+• השַׂר לבִיטחוֹן פְּנִים יָאִיר גוֹלן נִפגַש עִם מִשפַּחתָה של הַיימָנוֹט קָסָאוֹ, והִבטִיחַ: &quot;אֲקַבֵּל תְמוּנַת מַצָב ואֶחזוֹר עִם תְשוּבוֹת&quot;
+• התַחֲזית: הִתחַמְמוּת קַלה, אך עֲדַיִין קַר מהרָגיל
 • אִם יש לכם תְגוּבוֹת, הֶעָרוֹת והַצָעוֹת לחַדשוֹן - נִשׂמַח לִשמוֹעַ מִכֶּם!
 • צבא ובטחון</description>
-      <enclosure url="https://tum-files.education.gov.il/hadshon/2026/12/14-12-26.m4a" length="1744846" type="audio/mp4"/>
+      <enclosure url="https://tum-files.education.gov.il/hadshon/2026/12/15-12-26.m4a" length="1868473" type="audio/mp4"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Sun 21:00): tagesschau 20:00 Uhr, 13.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3654158.html</link>
-      <pubDate>Mon, 14 Dec 2026 10:21:44 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Mon 21:00): tagesschau 20:00 Uhr, 14.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3656420.html</link>
+      <pubDate>Tue, 15 Dec 2026 08:09:56 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">dd4d764f-d544-4d88-9260-3c9f127d8ebc-SENDUNGSAUDIO</guid>
-      <description>Originally published Sun 13 Dec 2026 21:00 IST.
+      <guid isPermaLink="false">e5490197-1540-4a4b-aea6-71348aa4bd20-SENDUNGSAUDIO</guid>
+      <description>Originally published Mon 14 Dec 2026 21:00 IST.
 
-Große Hilfsbereitschaft in Serbien nach Explosion in Rüstungsfabrik mit Toten und Verletzten, Proteste nach Machtwechsel in Israel, US-Präsident Trump lädt zum G20-Gipfel, SPD sucht neue Parteispitze, Neuer Fahrplan bei der Deutschen Bahn, Schweres Busunglück auf der A24: Zwei Tote und zahlreiche Verletzte, Schauspieler Lee Majors im Alter von 87 Jahren gestorben, Ergebnisse des 13. Spieltags der Fußball-Bundesliga, Hanball-EM der Frauen: Deutschland gewinnt gegen Frankreich 23:22, Das Wetter Hinweis: Die Beiträge zum Thema &quot;Fußball&quot; und &quot;Handball&quot; dürfen aus rechtlichen Gründen nicht auf tagesschau.de gezeigt werden.</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1213/AU-20261213-2028-3100.mp3" length="14689315" type="audio/mpeg"/>
+G20-Gipfel im Luxus-Golf-Ressort von US-Präsident Trump in Miami, EU beschließt weiteres Sanktionspaket gegen Russland, Neue israelische Regierung beschließt Untersuchung der Hintergründe des Hamas-Überfalls 2023, Expertenkommission im Auftrag von Justizministerin Hubig erarbeitet Maßnahmenpaket für Mietrecht, Landtagsfraktion des BSW in Sachsen-Anhalt will Antrag der AfD zur Kündigung der Medienstaatsverträge zustimmen, Erstes neues Musterungszentrum für die Bundeswehr in Schwerin eröffnet, Schweres Erdbeben in China, Kegelrobben-Stream beim NDR - mit sehr niedlichen Robbenbabys, Das Wetter</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1214/AU-20261214-2025-3800.mp3" length="15040672" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Mon 12:00): Die Nachrichten vom 14.12.2026, 11:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47770.html</link>
-      <pubDate>Mon, 14 Dec 2026 10:20:44 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Tue 09:30): Die Nachrichten vom 15.12.2026, 08:30 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47818.html</link>
+      <pubDate>Tue, 15 Dec 2026 08:08:56 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">4ddab1c2-f036-550f-9c0b-69e9261ecc46</guid>
-      <description>Originally published Mon 14 Dec 2026 12:00 IST.
+      <guid isPermaLink="false">e38b1d96-35f9-545b-9c30-f15715c720f1</guid>
+      <description>Originally published Tue 15 Dec 2026 09:30 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/14/nachrichten_dlf_20261214_1100_0dfeb428.mp3?refId=nachrichten-108" length="9814705" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/15/nachrichten_dlf_20261215_0830_e19bb668.mp3?refId=nachrichten-108" length="4976410" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Mon 09:27): Morgenjournal um 8 (14.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-14122026</link>
-      <pubDate>Mon, 14 Dec 2026 10:19:44 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Tue 09:29): Morgenjournal um 8 (15.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-15122026</link>
+      <pubDate>Tue, 15 Dec 2026 08:07:56 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_9ab9122f6bda4f018f76a8e4ed46f393</guid>
-      <description>Originally published Mon 14 Dec 2026 09:27 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_9ab9122f6bda4f018f76a8e4ed46f393.mp3?etag=eb32ef340c217e42302177002c852f43" length="29300580" type="audio/mpeg"/>
+      <guid isPermaLink="false">di_oe1_journale_da1_6eea4c97eace4822be57991da84087b8</guid>
+      <description>Originally published Tue 15 Dec 2026 09:29 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_6eea4c97eace4822be57991da84087b8.mp3?etag=30df705775f2c2bc8419cdec93b3fcd3" length="29312111" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Mon 08:52): Litauen-Brigade: Wie die Bundeswehr die Abschreckung übt</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/litauen-brigade-wie-die-bundeswehr-die-abschreckung-uebt/2125116</link>
-      <pubDate>Mon, 14 Dec 2026 10:18:44 +0000</pubDate>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Tue 09:29): Welche Rolle spielt Kanzler Merz beim G20-Gipfel?</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/welche-rolle-spielt-kanzler-merz-beim-g20-gipfel/2125152</link>
+      <pubDate>Tue, 15 Dec 2026 08:06:56 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">e4da408b-9268-4bd9-a636-9ca39ebf07e7</guid>
-      <description>Originally published Mon 14 Dec 2026 08:52 IST.
+      <guid isPermaLink="false">b1b8cff1-0036-4de0-ae82-d984009275e6</guid>
+      <description>Originally published Tue 15 Dec 2026 09:29 IST.
 
-Ein gutes Jahr noch, dann soll die Litauen-Brigade der Bundeswehr einsatzbereit sein. Wir waren beim ersten Großmanöver dabei.</description>
-      <enclosure url="https://media.neuland.br.de/file/2125116/c/feed/litauen-brigade-wie-die-bundeswehr-die-abschreckung-uebt.mp3" length="9631917" type="audio/mpeg"/>
+In Miami geht der G20-Gipfel heute weiter. Doch der gestrige virtuelle Auftritt des russischen Präsidenten Putin wirkt noch nach. Kanzler Merz hat dazu deutliche Worte gefunden.</description>
+      <enclosure url="https://media.neuland.br.de/file/2125152/c/feed/welche-rolle-spielt-kanzler-merz-beim-g20-gipfel.mp3" length="8425005" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Mon 07:31): World leaders gathering in Florida ahead of G20 summit</title>
-      <link>http://www.bbc.co.uk/programmes/p0pt39jq</link>
-      <pubDate>Mon, 14 Dec 2026 10:17:44 +0000</pubDate>
+      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Mon 19:17): Koalitionsverhandlungen | Stimmung in der Rigaer | Jahresbericht Landesrechnungshof</title>
+      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/koalitionsverhandlungen-stimmung-rigaer-jahresbericht.html</link>
+      <pubDate>Tue, 15 Dec 2026 08:05:56 +0000</pubDate>
       <itunes:episode>8</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pt39jq</guid>
-      <description>Originally published Mon 14 Dec 2026 07:31 IST.
+      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/2e/61/2e610f36-c58b-4aa4-a856-d8f1f53ed21c/2e610f36-c58b-4aa4-a856-d8f1f53ed21c_mp3-256kd.mp3</guid>
+      <description>Originally published Mon 14 Dec 2026 19:17 IST.
 
-&lt;p&gt;World leaders are gathering in Florida ahead of a G20 summit that's likely to be dominated by tensions over Russia's war with Ukraine. President Zelensky has not been invited to the event at Donald Trump's private golf resort in Miami, but a Russian delegation will be there and President Putin may attend the summit by video-link. British Prime Minister Andy Burnham says he's ready to confront Mr Putin if this happens.&lt;/p&gt;&lt;p&gt;Also, as we publish this podcast, Chinese state media are reporting that a 5.8 magnitude earthquake has killed more than 60 people in the northwestern province of Gansu; The head of the EU says the bloc will reset relations with Israel after its new foreign minister sought to repair damage done under Benjamin Netanyahu's government; The long and complicated route to The Oscars in March is well underway. Our correspondent has been looking at awards season highlights so far - and what it all might mean for the Academy Awards; Serbia's acting president says security at military and defence facilities has been increased after an explosion at a munitions factory killed at least fourteen people; and the US actor, Lee Majors - star of the 70s worldwide TV hit, The Six-Million Dollar Man - has died at the age of 87.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
-Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.&lt;/p&gt;&lt;p&gt;Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: US President Donald Trump speaks during a meeting with Saudi Defence Minister Prince Khalid bin Salman (not pictured) ahead of the G20 leaders' summit in Doral, Florida, US
+Die siebte Woche der Koalitionsverhandlungen ist angebrochen. Die Themen Verwaltung, Personal, Bezirke und Digitalisierung stehen an. Au&amp;#223;erdem: Stimmung Anwohnende Rigaer Stra&amp;#223;e 94; Jahresbericht Landesrechnungshof; Erste Ma&amp;#223;nahmen gegen &amp;#196;rztemangel in Bernau.
+&quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
+      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/2e/61/2e610f36-c58b-4aa4-a856-d8f1f53ed21c/2e610f36-c58b-4aa4-a856-d8f1f53ed21c_mp3-256kd.mp3" length="28356638" type="audio/x-mpeg"/>
+    </item>
+    <item>
+      <title>[EN|In-Depth] BBC Global News Podcast (Tue 08:00): G20 summit overshadowed by Putin video call</title>
+      <link>http://www.bbc.co.uk/programmes/p0pt9dlf</link>
+      <pubDate>Tue, 15 Dec 2026 08:04:56 +0000</pubDate>
+      <itunes:episode>9</itunes:episode>
+      <guid isPermaLink="false">urn:bbc:podcast:p0pt9dlf</guid>
+      <description>Originally published Tue 15 Dec 2026 08:00 IST.
+
+&lt;p&gt;President Trump defends Vladimir Putin’s video appearance at the G20 summit saying &quot;it takes two to tango&quot; to end the war in Ukraine. Earlier at the gathering of world leaders in Miami, Putin used his address to deny that Russia had invaded Ukraine almost five years ago, drawing sharp pushback and confrontation from European leaders.&lt;/p&gt;&lt;p&gt;Also: South Korea launches a free homegrown AI service rivalling those of foreign competitors. The Amazonian chief who defended indigenous rights, Raoni Metuktire, has died. A 17-year-old has pleaded not guilty to murder in the New York killing of Jacky Liang, which sparked nationwide anti-Asian hate protests. A town in Sicily will fine tourists who film themselves at graves of mafia bosses. And we hear from a man who spent more time spotting birds than stealing cars in the latest GTA game.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
+Photo: US President Donald Trump and China's President Xi Jinping on the first day of the G20 Leaders' Summit, at Mar-a-Lago Club in Palm Beach, Florida, US, December 14, 2026. 
 Credit: REUTERS/Jonathan Ernst&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt398s.mp3" length="13792000" type="audio/mpeg"/>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt94hq.mp3" length="12648000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
