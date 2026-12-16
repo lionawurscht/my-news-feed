@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:45:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:51:55 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,63 +13,76 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Wed 11:47): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3659686.html</link>
-      <pubDate>Wed, 16 Dec 2026 15:45:30 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Wed 22:49): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3660994.html</link>
+      <pubDate>Wed, 16 Dec 2026 22:51:55 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">09337674-c800-46d0-8830-30076a4a60d3</guid>
-      <description>Originally published Wed 16 Dec 2026 11:47 IST.
+      <guid isPermaLink="false">92b037eb-aafb-47b1-97ae-88b8283ac990</guid>
+      <description>Originally published Wed 16 Dec 2026 22:49 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1216/AU-20261216-1047-0600.mp3" length="2581387" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1216/AU-20261216-2148-5500.mp3" length="1874059" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Wed 17:09): 10am ET, December 16 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Thu 00:09): 5pm ET, December 16 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Wed, 16 Dec 2026 15:44:30 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 22:50:55 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">c9698274-d589-4ea2-8f87-af97fba3ee3d</guid>
-      <description>Originally published Wed 16 Dec 2026 17:09 IST.
+      <guid isPermaLink="false">2405150d-faf8-4df6-991b-ab1cf8e4102d</guid>
+      <description>Originally published Thu 17 Dec 2026 00:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/04562e8c-a7b2-4ba0-9477-8188b3d4a967/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=04562e8c-a7b2-4ba0-9477-8188b3d4a967&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261216-1000-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/b62bc5b8-4d4e-458a-b8ba-7729d5131cef/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=b62bc5b8-4d4e-458a-b8ba-7729d5131cef&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261216-1700-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Tue 21:00): tagesschau 20:00 Uhr, 15.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3658632.html</link>
-      <pubDate>Wed, 16 Dec 2026 15:43:30 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Wed 21:00): tagesschau 20:00 Uhr, 16.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3660926.html</link>
+      <pubDate>Wed, 16 Dec 2026 22:49:55 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">ee575d8e-6c1a-482c-a597-a80cea818384-SENDUNGSAUDIO</guid>
-      <description>Originally published Tue 15 Dec 2026 21:00 IST.
+      <guid isPermaLink="false">c128ddaf-4eb3-46b9-9a5d-a5c988ec8932-SENDUNGSAUDIO</guid>
+      <description>Originally published Wed 16 Dec 2026 21:00 IST.
 
-Expertenkommission der Bundesregierung legt Bericht zur Stabilisierung der gesetzlichen Krankenkassen vor, BGH hebt mehrere Urteile gegen den Bund im Streit um die Maskenaffäre in der Corona-Pandemie auf, Zweiter und letzter Tag des G20-Gipfels in Miami, Austausch von Kriegsgefangenen zwischen Russland und der Ukraine, Sachsen-Anhalts Ministerpräsident Siegmund hält erste Regierungserklärung im Landtag, Polizei-Großaufgebot bei Räumung eines besetzten Wohnhauses in Berlins linksextremer Szene in der Rigaer Straße, Europäische Raumfahrtbehörde ESA beschließt Entwicklung von eigener Raumkapsel und Trägerrakete, Brasilianischer indigener Umweltaktivist Raoni mit Alter von 94 Jahren gestorben, Das Wetter</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1215/AU-20261215-2028-0500.mp3" length="15416984" type="audio/mpeg"/>
+Landtag in Sachsen-Anhalt votiert für Kündigung von Rundfunkverträgen, Heil soll mit Schwesig neues SPD-Spitzenduo bilden, Abschluss des G20-Gipfels bei Trump, Ukraine und Russland tauschen hunderte weitere Kriegsgefangene aus, Freihandelsabkommen zwischen EU und Indien unterzeichnet, Digitaler Führerschein gestartet, DHB-Frauen stehen im EM-Halbfinale, Das Wetter Hinweis: Der Beitrag zur &quot;Handball-EM&quot; darf aus rechtlichen Gründen nicht auf tagesschau.de gezeigt werden.</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1216/AU-20261216-2027-2500.mp3" length="15084438" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Wed 17:00): Die Nachrichten vom 16.12.2026, 16:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47898.html</link>
-      <pubDate>Wed, 16 Dec 2026 15:42:30 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Wed 23:59): Die Nachrichten vom 16.12.2026, 22:59 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47912.html</link>
+      <pubDate>Wed, 16 Dec 2026 22:48:55 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">a85853b9-9061-5854-b119-d47a2ce7ea6e</guid>
-      <description>Originally published Wed 16 Dec 2026 17:00 IST.
+      <guid isPermaLink="false">4777770d-fdb9-5180-b3ab-2309412c5392</guid>
+      <description>Originally published Wed 16 Dec 2026 23:59 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/16/nachrichten_dlf_20261216_1600_005e11f4.mp3?refId=nachrichten-108" length="9671763" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/16/nachrichten_dlf_20261216_2259_dade87e0.mp3?refId=nachrichten-108" length="9899133" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Wed 15:24): Mittagsjournal (16.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-16122026</link>
-      <pubDate>Wed, 16 Dec 2026 15:41:30 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Wed 19:35): Abendjournal um 18 (16.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-16122026</link>
+      <pubDate>Wed, 16 Dec 2026 22:47:55 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_0a5834fb9ecc46669e6ca082bef78efb</guid>
-      <description>Originally published Wed 16 Dec 2026 15:24 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_0a5834fb9ecc46669e6ca082bef78efb.mp3?etag=fc74688b36b0c04cb48b813fcaae0e45" length="86639906" type="audio/mpeg"/>
+      <guid isPermaLink="false">di_oe1_journale_da1_d748a7b86a1c4cdf9ed43d3665013605</guid>
+      <description>Originally published Wed 16 Dec 2026 19:35 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_d748a7b86a1c4cdf9ed43d3665013605.mp3?etag=9fd2f6fad1cb1f081823c9cf461d8c48" length="36425906" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Wed 19:17): RGR im Zeitplan | Rigaer danach | Generaldebatte</title>
+      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/rgr-im-zeitplan-rigaer-danach-generaldebatte.html</link>
+      <pubDate>Wed, 16 Dec 2026 22:46:55 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
+      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/af/47/af4709ad-942e-433d-bcdd-529292074ced/af4709ad-942e-433d-bcdd-529292074ced_mp3-256kd.mp3</guid>
+      <description>Originally published Wed 16 Dec 2026 19:17 IST.
+
+In Berlin wird weiter an einer m&amp;#246;glichen neuen Regierung gearbeitet - und offenbar kommen Linke, Gr&amp;#252;ne und SPD gut voran. Au&amp;#223;erdem: Rigaer Stra&amp;#223;e - Der Tag danach; Landtag: Generaldebatte Haushalt; Kerzenzieher aus dem Fl&amp;#228;ming im Weihnachtsstress.
+&amp;#160;
+&quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
+      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/af/47/af4709ad-942e-433d-bcdd-529292074ced/af4709ad-942e-433d-bcdd-529292074ced_mp3-256kd.mp3" length="30385702" type="audio/x-mpeg"/>
     </item>
     <item>
       <title>[DE|Local] BR24 Thema des Tages (Bayern) (Wed 09:25): Nach dem Tod von Freie-Wähler-Chef Aiwanger: Wer tritt seine Nachfolge an?</title>
       <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/nach-dem-tod-von-freie-waehler-chef-aiwanger-wer-tritt-seine-nachfolge-an/2125188</link>
-      <pubDate>Wed, 16 Dec 2026 15:40:30 +0000</pubDate>
-      <itunes:episode>6</itunes:episode>
+      <pubDate>Wed, 16 Dec 2026 22:45:55 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
       <guid isPermaLink="false">05753b7e-f114-49c8-8099-e53ef6cf5706</guid>
       <description>Originally published Wed 16 Dec 2026 09:25 IST.
 
@@ -77,32 +90,18 @@ Die Lebensgefährtin des verstorbenen Freie-Wähler-Chefs Aiwanger, Tanja Schwei
       <enclosure url="https://media.neuland.br.de/file/2125188/c/feed/nach-dem-tod-von-freie-waehler-chef-aiwanger-wer-tritt-seine-nachfolge-an.mp3" length="9924909" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Tue 19:17): Räumung Rigaer | Bombenfund Oranienburg | Bauernprotest</title>
-      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/raeumung-rigaer-bombenfund-oranienburg-bauernprotest.html</link>
-      <pubDate>Wed, 16 Dec 2026 15:39:30 +0000</pubDate>
-      <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/f9/46/f9462c2d-2993-4510-917d-d245e20e9c5d/f9462c2d-2993-4510-917d-d245e20e9c5d_mp3-256kd.mp3</guid>
-      <description>Originally published Tue 15 Dec 2026 19:17 IST.
-
-Mehrere Wohnungen der Rigaer Stra&amp;#223;e 94 in Berlin-Friedrichshain sollten am Dienstag auf Betreiben des Eigent&amp;#252;mers ger&amp;#228;umt werden. Ein Gro&amp;#223;aufgebot der Polizei war im Einsatz. Au&amp;#223;erdem: Bombenfund in den Havelwiesen; Bauernprotest gegen &amp;#214;ko-F&amp;#246;rder-Stopp; Buslinie FFO-Slubice - Letzte Fahrt oder Zukunft?
-&amp;#160;
-&quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
-      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/f9/46/f9462c2d-2993-4510-917d-d245e20e9c5d/f9462c2d-2993-4510-917d-d245e20e9c5d_mp3-256kd.mp3" length="30216742" type="audio/x-mpeg"/>
-    </item>
-    <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Wed 07:44): G20 wraps but AI and Ukraine divisions remain</title>
-      <link>http://www.bbc.co.uk/programmes/p0pth197</link>
-      <pubDate>Wed, 16 Dec 2026 15:38:30 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Wed 18:11): Hopes fade for Indian miners missing after blast</title>
+      <link>http://www.bbc.co.uk/programmes/p0ptlgym</link>
+      <pubDate>Wed, 16 Dec 2026 22:44:55 +0000</pubDate>
       <itunes:episode>8</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pth197</guid>
-      <description>Originally published Wed 16 Dec 2026 07:44 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0ptlgym</guid>
+      <description>Originally published Wed 16 Dec 2026 18:11 IST.
 
-&lt;p&gt;The G20 summit winds up with no final statement on the Russia-Ukraine war. Mr Trump defended his relationship with President Putin and demanded President Zelensky's resignation. He also rejected global AI regulation.&lt;/p&gt;&lt;p&gt;Also: A US immigration agent is charged with murder over the killing of a nurse in January at the height of anti-ICE protests in Minnesota. New Zealand police charge a suspect with 29 counts of manslaughter over the Pike River mine disaster. Scientists are analysing ancient human traces found on medieval books. Another vote is scheduled for who will lead the United Nations.  Europe considers sending astronauts into space without the help of Nasa or SpaceX. A highly controversial music festival is set to return after a decade. And we find out which Christmas films are worth watching.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;Families of coal miners trapped by an underground blast in a pit in the Indian state of West Bengal on Sunday wait anxiously for news of their loved ones; rescue workers struggle to reach them because of a high level of toxic gases. Multiple bodies are recovered. Also: more Ukrainian and Russian prisoners-of-war are swapped by the warring sides on day two of an exchange on the Ukraine-Belarus border, witnessed by the US envoys, Steve Witkoff and Jared Kushner. Beijing says Washington has agreed to sell more computer chips to China, though no details have been given, as talks on extending a tariffs truce continue. The UN warns that the Afghan Taliban's decision to stop women working with its polio vaccination programme will have serious implications for efforts to eradicate the disease. And UK research suggests foxes living in London are intelligent and better problem solvers than their counterparts in the countryside.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
-Photo: US President Donald Trump holds a press conference accompanied by US Commerce Secretary Howard Lutnick during the G20 Leaders' Summit at Trump National Doral Miami golf club in Doral, Florida, US, December 15, 2026.
-Credit:  Reuters/Yves Herman&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pth15r.mp3" length="14232000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: People react as a search and rescue operation continues for miners who remain trapped after an explosion at the Chinakuri No. 3 Colliery near Asansol, West Bengal, India, December 16, 2026. 
+Credit: REUTERS&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptlfdc.mp3" length="13992000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
