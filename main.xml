@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:03:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:45:30 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Wed 06:01): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3658914.html</link>
-      <pubDate>Wed, 16 Dec 2026 04:03:01 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Wed 11:47): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3659686.html</link>
+      <pubDate>Wed, 16 Dec 2026 15:45:30 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">6f2f63f8-88fe-492e-a5da-e13850ec5918</guid>
-      <description>Originally published Wed 16 Dec 2026 06:01 IST.
+      <guid isPermaLink="false">09337674-c800-46d0-8830-30076a4a60d3</guid>
+      <description>Originally published Wed 16 Dec 2026 11:47 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1216/AU-20261216-0501-1900.mp3" length="1881739" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1216/AU-20261216-1047-0600.mp3" length="2581387" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Wed 05:09): 10pm ET, December 15 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Wed 17:09): 10am ET, December 16 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Wed, 16 Dec 2026 04:02:01 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 15:44:30 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">c1c62653-50c0-4e76-ab7e-8996b22fd47c</guid>
-      <description>Originally published Wed 16 Dec 2026 05:09 IST.
+      <guid isPermaLink="false">c9698274-d589-4ea2-8f87-af97fba3ee3d</guid>
+      <description>Originally published Wed 16 Dec 2026 17:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/0a703001-13fe-4f87-baf1-72e79974ab69/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=0a703001-13fe-4f87-baf1-72e79974ab69&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261215-2200-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/04562e8c-a7b2-4ba0-9477-8188b3d4a967/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=04562e8c-a7b2-4ba0-9477-8188b3d4a967&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261216-1000-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Tue 21:00): tagesschau 20:00 Uhr, 15.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3658632.html</link>
-      <pubDate>Wed, 16 Dec 2026 04:01:01 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 15:43:30 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">ee575d8e-6c1a-482c-a597-a80cea818384-SENDUNGSAUDIO</guid>
       <description>Originally published Tue 15 Dec 2026 21:00 IST.
@@ -46,30 +46,41 @@ Expertenkommission der Bundesregierung legt Bericht zur Stabilisierung der geset
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1215/AU-20261215-2028-0500.mp3" length="15416984" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Wed 05:00): Die Nachrichten vom 16.12.2026, 04:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47862.html</link>
-      <pubDate>Wed, 16 Dec 2026 04:00:01 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Wed 17:00): Die Nachrichten vom 16.12.2026, 16:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47898.html</link>
+      <pubDate>Wed, 16 Dec 2026 15:42:30 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">dae9da52-6e77-5eeb-8ccd-9c52ebc17515</guid>
-      <description>Originally published Wed 16 Dec 2026 05:00 IST.
+      <guid isPermaLink="false">a85853b9-9061-5854-b119-d47a2ce7ea6e</guid>
+      <description>Originally published Wed 16 Dec 2026 17:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/16/nachrichten_dlf_20261216_0400_eacafe9f.mp3?refId=nachrichten-108" length="4865650" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/16/nachrichten_dlf_20261216_1600_005e11f4.mp3?refId=nachrichten-108" length="9671763" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Tue 18:19): Journal um 5 (15.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/journal-um-5-15122026</link>
-      <pubDate>Wed, 16 Dec 2026 03:59:01 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Wed 15:24): Mittagsjournal (16.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-16122026</link>
+      <pubDate>Wed, 16 Dec 2026 15:41:30 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_5f529764e0ec4e2eba1115b0f04cb974</guid>
-      <description>Originally published Tue 15 Dec 2026 18:19 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_5f529764e0ec4e2eba1115b0f04cb974.mp3?etag=fb65bba9d8d296ce7fea7a951027fe98" length="13195076" type="audio/mpeg"/>
+      <guid isPermaLink="false">di_oe1_journale_da1_0a5834fb9ecc46669e6ca082bef78efb</guid>
+      <description>Originally published Wed 16 Dec 2026 15:24 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_0a5834fb9ecc46669e6ca082bef78efb.mp3?etag=fc74688b36b0c04cb48b813fcaae0e45" length="86639906" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Wed 09:25): Nach dem Tod von Freie-Wähler-Chef Aiwanger: Wer tritt seine Nachfolge an?</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/nach-dem-tod-von-freie-waehler-chef-aiwanger-wer-tritt-seine-nachfolge-an/2125188</link>
+      <pubDate>Wed, 16 Dec 2026 15:40:30 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
+      <guid isPermaLink="false">05753b7e-f114-49c8-8099-e53ef6cf5706</guid>
+      <description>Originally published Wed 16 Dec 2026 09:25 IST.
+
+Die Lebensgefährtin des verstorbenen Freie-Wähler-Chefs Aiwanger, Tanja Schweiger, will nicht für den Co-Vorsitz kandidieren. Sie galt als Favoritin innerhalb der Partei.</description>
+      <enclosure url="https://media.neuland.br.de/file/2125188/c/feed/nach-dem-tod-von-freie-waehler-chef-aiwanger-wer-tritt-seine-nachfolge-an.mp3" length="9924909" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Tue 19:17): Räumung Rigaer | Bombenfund Oranienburg | Bauernprotest</title>
       <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/raeumung-rigaer-bombenfund-oranienburg-bauernprotest.html</link>
-      <pubDate>Wed, 16 Dec 2026 03:58:01 +0000</pubDate>
-      <itunes:episode>6</itunes:episode>
+      <pubDate>Wed, 16 Dec 2026 15:39:30 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
       <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/f9/46/f9462c2d-2993-4510-917d-d245e20e9c5d/f9462c2d-2993-4510-917d-d245e20e9c5d_mp3-256kd.mp3</guid>
       <description>Originally published Tue 15 Dec 2026 19:17 IST.
 
@@ -79,28 +90,19 @@ Mehrere Wohnungen der Rigaer Stra&amp;#223;e 94 in Berlin-Friedrichshain sollten
       <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/f9/46/f9462c2d-2993-4510-917d-d245e20e9c5d/f9462c2d-2993-4510-917d-d245e20e9c5d_mp3-256kd.mp3" length="30216742" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Tue 18:11): Wie teuer wird Gesundheit? Kommission legt Reformvorschläge vor</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/wie-teuer-wird-gesundheit-kommission-legt-reformvorschlaege-vor/2125168</link>
-      <pubDate>Wed, 16 Dec 2026 03:57:01 +0000</pubDate>
-      <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">3e758b79-8d7d-440e-b980-f2dd5faa46f4</guid>
-      <description>Originally published Tue 15 Dec 2026 18:11 IST.
-
-Für seine geplante Gesundheitsreform hat Gesundheitsminister Linnemann heute 76 Vorschläge bekommen. Seine Kommission schlägt auch ein &quot;Gesundheitsdepot&quot; vor.</description>
-      <enclosure url="https://media.neuland.br.de/file/2125168/c/feed/wie-teuer-wird-gesundheit-kommission-legt-reformvorschlaege-vor.mp3" length="8880813" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Tue 17:58): Russia and Ukraine begin largest prisoner exchange</title>
-      <link>http://www.bbc.co.uk/programmes/p0ptdf2t</link>
-      <pubDate>Wed, 16 Dec 2026 03:56:01 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Wed 07:44): G20 wraps but AI and Ukraine divisions remain</title>
+      <link>http://www.bbc.co.uk/programmes/p0pth197</link>
+      <pubDate>Wed, 16 Dec 2026 15:38:30 +0000</pubDate>
       <itunes:episode>8</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0ptdf2t</guid>
-      <description>Originally published Tue 15 Dec 2026 17:58 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0pth197</guid>
+      <description>Originally published Wed 16 Dec 2026 07:44 IST.
 
-&lt;p&gt;Russia and Ukraine are conducting the largest prisoner-of-war exchange so far, involving more than 3,000 people over two days. The deal was agreed as part of negotiations overseen by the United States. Also: EU foreign policy chief, Kaja Kallas, visits Israel as the country's new government seeks to reset relations with the West; Australian retail giant Woolworths reels from a major cyber-attack; an Oklahoma town’s entire police force resigns after outrage over the arrest of a 70-year-old woman; and who is the AI-generated, foul-mouthed teddy bear attacking all French politicians but one?&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;The G20 summit winds up with no final statement on the Russia-Ukraine war. Mr Trump defended his relationship with President Putin and demanded President Zelensky's resignation. He also rejected global AI regulation.&lt;/p&gt;&lt;p&gt;Also: A US immigration agent is charged with murder over the killing of a nurse in January at the height of anti-ICE protests in Minnesota. New Zealand police charge a suspect with 29 counts of manslaughter over the Pike River mine disaster. Scientists are analysing ancient human traces found on medieval books. Another vote is scheduled for who will lead the United Nations.  Europe considers sending astronauts into space without the help of Nasa or SpaceX. A highly controversial music festival is set to return after a decade. And we find out which Christmas films are worth watching.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Ukrainian serviceman on bus in Belarus&lt;/p&gt;&lt;p&gt;Credit: Belarus State TV and Radio Company/APTN&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptdd5f.mp3" length="14928000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
+Photo: US President Donald Trump holds a press conference accompanied by US Commerce Secretary Howard Lutnick during the G20 Leaders' Summit at Trump National Doral Miami golf club in Doral, Florida, US, December 15, 2026.
+Credit:  Reuters/Yves Herman&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pth15r.mp3" length="14232000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
