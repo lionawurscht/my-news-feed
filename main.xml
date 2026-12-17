@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:24:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:13:40 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,54 +13,32 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Thu 10:21): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3661724.html</link>
-      <pubDate>Thu, 17 Dec 2026 09:24:27 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Thu 12:33): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3662044.html</link>
+      <pubDate>Thu, 17 Dec 2026 16:13:40 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">bfffe8c0-a84b-4762-8713-46d9f4f77219</guid>
-      <description>Originally published Thu 17 Dec 2026 10:21 IST.
+      <guid isPermaLink="false">94300def-d11c-438d-91cd-4629dce3ec1c</guid>
+      <description>Originally published Thu 17 Dec 2026 12:33 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1217/AU-20261217-0921-0200.mp3" length="2443531" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1217/AU-20261217-1133-0400.mp3" length="2076427" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Thu 11:09): 4am ET, December 17 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Thu 18:09): 11am ET, December 17 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Thu, 17 Dec 2026 09:23:27 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 16:12:40 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">8f795588-bcfd-4f49-9aef-4549ef165060</guid>
-      <description>Originally published Thu 17 Dec 2026 11:09 IST.
+      <guid isPermaLink="false">6a9c15d2-18b0-43be-8df4-1f8e876e7b26</guid>
+      <description>Originally published Thu 17 Dec 2026 18:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/614b04c1-9b44-4f96-b209-b13a3cb63f12/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=614b04c1-9b44-4f96-b209-b13a3cb63f12&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261217-0400-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[HE|Overview] חדשון בעברית קלה (Thu 07:00): חדשון בעברית קלה (17/12/2026)</title>
-      <link>https://hadshon.education.gov.il/</link>
-      <pubDate>Thu, 17 Dec 2026 09:22:27 +0000</pubDate>
-      <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">https://tum-files.education.gov.il/hadshon/2026/12/17-12-26.m4a</guid>
-      <description>Originally published Thu 17 Dec 2026 07:00 IST.
-
-• דלג ל
-• משרד החינוך
-• כּוֹחוֹת צַה&quot;ל יָרוּ אתמול בּשוֹגֵג פָּגָז על חַיָילֵי אוּ&quot;ם בּדרוֹם סוּריָה. אַרבָּעָה חַיָילִים נֶהֶרגוּ וכַמָה נִפצְעוּ
-• הרַמטכַּ&quot;ל זָמִיר הוֹרָה להָקִים וַעֲדַת חֲקִירָה בּרָאשוּת קָצין בָּכִיר לבְדִיקַת התַקרִית בּסוּריָה
-• אתמול נֶעֶרכוּ הַפגָנוֹת נֶגד המֶמשָלה בּכַמה מְקוֹמוֹת בּאָרץ. בּכמה מִקרִים הוּתקְפוּ אֶזרָחים עַרבִים
-• השַׂר לבִיטחוֹן פְּנִים יָאיר גוֹלן כּתב בּרֶשת X: המְדִיניוּת שלנו היא אֶפֶס סוֹבלָנוּת לגִזעָנוּת, להֲסָתָה ולאַלימוּת
-• רה&quot;מ אַיזנקוֹט נִפגַש אתמול עִם שַגרִיר ארה&quot;ב בּישׂראל מַייק הַאקבּי, לִקרַאת פְּגִישָתוֹ עִם הנשׂיא טראמפּ בּפלוֹרִידה בּשָבוּעַ הבּא. הם דָנוּ גם בּטֵרוֹר היהוּדי בּיהוּדה ושוֹמרוֹן, ואַיזנקוֹט הִבטִיחַ שֶהמֶמשָלה תִילָחֵם בּו
-• שַגרִיר אִיחוּד האֱמִירוּיוֹת מוּחַמַד מַחמוּד אל-חַאגַ'ה נִפגַש השָבוּעַ עִם רה&quot;מ ועִם כּמה שָׂרים וחַברֵי כּנֶסת
-• מִשפָּחה יהוּדית בָּרחה מהוֹלַנד בּעִקבוֹת אַזהָרה של המִשטָרה
-• התַחֲזית: קַר מהרָגיל וגָשוּם
-• אִם יש לכם תְגוּבוֹת, הֶעָרוֹת והַצָעוֹת לחַדשוֹן - נִשׂמַח לִשמוֹעַ מִכֶּם!
-• צבא ובטחון</description>
-      <enclosure url="https://tum-files.education.gov.il/hadshon/2026/12/17-12-26.m4a" length="1661283" type="audio/mp4"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/24ede28b-d3a9-4a95-a480-799b2fbfe818/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=24ede28b-d3a9-4a95-a480-799b2fbfe818&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261217-1100-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Wed 21:00): tagesschau 20:00 Uhr, 16.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3660926.html</link>
-      <pubDate>Thu, 17 Dec 2026 09:21:27 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 16:11:40 +0000</pubDate>
+      <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">c128ddaf-4eb3-46b9-9a5d-a5c988ec8932-SENDUNGSAUDIO</guid>
       <description>Originally published Wed 16 Dec 2026 21:00 IST.
 
@@ -68,29 +46,40 @@ Landtag in Sachsen-Anhalt votiert für Kündigung von Rundfunkverträgen, Heil s
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1216/AU-20261216-2027-2500.mp3" length="15084438" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Thu 11:00): Die Nachrichten vom 17.12.2026, 10:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47944.html</link>
-      <pubDate>Thu, 17 Dec 2026 09:20:27 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">65a0dd42-eeab-5e5d-b67f-89f645833093</guid>
-      <description>Originally published Thu 17 Dec 2026 11:00 IST.
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Thu 17:00): Die Nachrichten vom 17.12.2026, 16:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47958.html</link>
+      <pubDate>Thu, 17 Dec 2026 16:10:40 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
+      <guid isPermaLink="false">6e170b56-0a83-5730-be99-d510995e1adb</guid>
+      <description>Originally published Thu 17 Dec 2026 17:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/17/nachrichten_dlf_20261217_1000_bc3ad478.mp3?refId=nachrichten-108" length="9774999" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/17/nachrichten_dlf_20261217_1600_90846cb3.mp3?refId=nachrichten-108" length="9761206" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Thu 09:27): Morgenjournal um 8 (17.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-17122026</link>
-      <pubDate>Thu, 17 Dec 2026 09:19:27 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Thu 14:20): Mittagsjournal (17.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-17122026</link>
+      <pubDate>Thu, 17 Dec 2026 16:09:40 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">di_oe1_journale_da1_b3c2bc68abca4415842d114d27ae3959</guid>
+      <description>Originally published Thu 17 Dec 2026 14:20 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_b3c2bc68abca4415842d114d27ae3959.mp3?etag=aa10ce3102551da0108a4baffea61336" length="86988158" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Thu 17:41): Teilkrankschreibung: Bundesausschuss legt Rahmen fest</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/teilkrankschreibung-bundesausschuss-legt-rahmen-fest/2125249</link>
+      <pubDate>Thu, 17 Dec 2026 16:08:40 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_e84e0d07cd4647c1a5f172005334c707</guid>
-      <description>Originally published Thu 17 Dec 2026 09:27 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_e84e0d07cd4647c1a5f172005334c707.mp3?etag=82fe27e69e5737891015a261e5c48bba" length="29310381" type="audio/mpeg"/>
+      <guid isPermaLink="false">3fff3ed2-0a4d-486e-ab58-85bce38f22de</guid>
+      <description>Originally published Thu 17 Dec 2026 17:41 IST.
+
+Mitte 2028 soll sie kommen, die sogenannte Teilkrankschreibung, wer länger krank ist, den können Ärztinnen und Ärzte dann zu 50 Prozent krankschreiben, oder aber auch zu 25 oder 75 Prozent.</description>
+      <enclosure url="https://media.neuland.br.de/file/2125249/c/feed/teilkrankschreibung-bundesausschuss-legt-rahmen-fest.mp3" length="10490541" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Wed 19:17): RGR im Zeitplan | Rigaer danach | Generaldebatte</title>
       <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/rgr-im-zeitplan-rigaer-danach-generaldebatte.html</link>
-      <pubDate>Thu, 17 Dec 2026 09:18:27 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 16:07:40 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
       <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/af/47/af4709ad-942e-433d-bcdd-529292074ced/af4709ad-942e-433d-bcdd-529292074ced_mp3-256kd.mp3</guid>
       <description>Originally published Wed 16 Dec 2026 19:17 IST.
@@ -103,7 +92,7 @@ In Berlin wird weiter an einer m&amp;#246;glichen neuen Regierung gearbeitet - u
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Thu 07:50): UN peacekeepers killed by Israeli artillery in Syria</title>
       <link>http://www.bbc.co.uk/programmes/p0ptp7xg</link>
-      <pubDate>Thu, 17 Dec 2026 09:17:27 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 16:06:40 +0000</pubDate>
       <itunes:episode>8</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0ptp7xg</guid>
       <description>Originally published Thu 17 Dec 2026 07:50 IST.
