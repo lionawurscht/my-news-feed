@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:58:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:24:27 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,32 +13,54 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Thu 03:19): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3661156.html</link>
-      <pubDate>Thu, 17 Dec 2026 02:58:01 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Thu 10:21): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3661724.html</link>
+      <pubDate>Thu, 17 Dec 2026 09:24:27 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">3acb5a2a-d1ad-4c89-8a4f-0d98ca60e013</guid>
-      <description>Originally published Thu 17 Dec 2026 03:19 IST.
+      <guid isPermaLink="false">bfffe8c0-a84b-4762-8713-46d9f4f77219</guid>
+      <description>Originally published Thu 17 Dec 2026 10:21 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1217/AU-20261217-0219-0100.mp3" length="2028816" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1217/AU-20261217-0921-0200.mp3" length="2443531" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Thu 04:09): 9pm ET, December 16 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Thu 11:09): 4am ET, December 17 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Thu, 17 Dec 2026 02:57:01 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 09:23:27 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">11ccd8af-bc1c-40b3-8d82-dc1ba8cdcc2a</guid>
-      <description>Originally published Thu 17 Dec 2026 04:09 IST.
+      <guid isPermaLink="false">8f795588-bcfd-4f49-9aef-4549ef165060</guid>
+      <description>Originally published Thu 17 Dec 2026 11:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/3adb97cc-6568-4266-b0c2-67bb8d490798/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=3adb97cc-6568-4266-b0c2-67bb8d490798&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261216-2100-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/614b04c1-9b44-4f96-b209-b13a3cb63f12/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=614b04c1-9b44-4f96-b209-b13a3cb63f12&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261217-0400-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[HE|Overview] חדשון בעברית קלה (Thu 07:00): חדשון בעברית קלה (17/12/2026)</title>
+      <link>https://hadshon.education.gov.il/</link>
+      <pubDate>Thu, 17 Dec 2026 09:22:27 +0000</pubDate>
+      <itunes:episode>3</itunes:episode>
+      <guid isPermaLink="false">https://tum-files.education.gov.il/hadshon/2026/12/17-12-26.m4a</guid>
+      <description>Originally published Thu 17 Dec 2026 07:00 IST.
+
+• דלג ל
+• משרד החינוך
+• כּוֹחוֹת צַה&quot;ל יָרוּ אתמול בּשוֹגֵג פָּגָז על חַיָילֵי אוּ&quot;ם בּדרוֹם סוּריָה. אַרבָּעָה חַיָילִים נֶהֶרגוּ וכַמָה נִפצְעוּ
+• הרַמטכַּ&quot;ל זָמִיר הוֹרָה להָקִים וַעֲדַת חֲקִירָה בּרָאשוּת קָצין בָּכִיר לבְדִיקַת התַקרִית בּסוּריָה
+• אתמול נֶעֶרכוּ הַפגָנוֹת נֶגד המֶמשָלה בּכַמה מְקוֹמוֹת בּאָרץ. בּכמה מִקרִים הוּתקְפוּ אֶזרָחים עַרבִים
+• השַׂר לבִיטחוֹן פְּנִים יָאיר גוֹלן כּתב בּרֶשת X: המְדִיניוּת שלנו היא אֶפֶס סוֹבלָנוּת לגִזעָנוּת, להֲסָתָה ולאַלימוּת
+• רה&quot;מ אַיזנקוֹט נִפגַש אתמול עִם שַגרִיר ארה&quot;ב בּישׂראל מַייק הַאקבּי, לִקרַאת פְּגִישָתוֹ עִם הנשׂיא טראמפּ בּפלוֹרִידה בּשָבוּעַ הבּא. הם דָנוּ גם בּטֵרוֹר היהוּדי בּיהוּדה ושוֹמרוֹן, ואַיזנקוֹט הִבטִיחַ שֶהמֶמשָלה תִילָחֵם בּו
+• שַגרִיר אִיחוּד האֱמִירוּיוֹת מוּחַמַד מַחמוּד אל-חַאגַ'ה נִפגַש השָבוּעַ עִם רה&quot;מ ועִם כּמה שָׂרים וחַברֵי כּנֶסת
+• מִשפָּחה יהוּדית בָּרחה מהוֹלַנד בּעִקבוֹת אַזהָרה של המִשטָרה
+• התַחֲזית: קַר מהרָגיל וגָשוּם
+• אִם יש לכם תְגוּבוֹת, הֶעָרוֹת והַצָעוֹת לחַדשוֹן - נִשׂמַח לִשמוֹעַ מִכֶּם!
+• צבא ובטחון</description>
+      <enclosure url="https://tum-files.education.gov.il/hadshon/2026/12/17-12-26.m4a" length="1661283" type="audio/mp4"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Wed 21:00): tagesschau 20:00 Uhr, 16.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3660926.html</link>
-      <pubDate>Thu, 17 Dec 2026 02:56:01 +0000</pubDate>
-      <itunes:episode>3</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 09:21:27 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
       <guid isPermaLink="false">c128ddaf-4eb3-46b9-9a5d-a5c988ec8932-SENDUNGSAUDIO</guid>
       <description>Originally published Wed 16 Dec 2026 21:00 IST.
 
@@ -46,30 +68,30 @@ Landtag in Sachsen-Anhalt votiert für Kündigung von Rundfunkverträgen, Heil s
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1216/AU-20261216-2027-2500.mp3" length="15084438" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Thu 04:00): Die Nachrichten vom 17.12.2026, 03:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47920.html</link>
-      <pubDate>Thu, 17 Dec 2026 02:55:01 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">d320e85c-573e-5b74-8c6e-62e883eb08de</guid>
-      <description>Originally published Thu 17 Dec 2026 04:00 IST.
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Thu 11:00): Die Nachrichten vom 17.12.2026, 10:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47944.html</link>
+      <pubDate>Thu, 17 Dec 2026 09:20:27 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">65a0dd42-eeab-5e5d-b67f-89f645833093</guid>
+      <description>Originally published Thu 17 Dec 2026 11:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/17/nachrichten_dlf_20261217_0300_faba697f.mp3?refId=nachrichten-108" length="4888638" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/17/nachrichten_dlf_20261217_1000_bc3ad478.mp3?refId=nachrichten-108" length="9774999" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Wed 19:35): Abendjournal um 18 (16.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-16122026</link>
-      <pubDate>Thu, 17 Dec 2026 02:54:01 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_d748a7b86a1c4cdf9ed43d3665013605</guid>
-      <description>Originally published Wed 16 Dec 2026 19:35 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_d748a7b86a1c4cdf9ed43d3665013605.mp3?etag=9fd2f6fad1cb1f081823c9cf461d8c48" length="36425906" type="audio/mpeg"/>
+      <title>[DE|Primary] Ö1 Journal um acht (Thu 09:27): Morgenjournal um 8 (17.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-17122026</link>
+      <pubDate>Thu, 17 Dec 2026 09:19:27 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
+      <guid isPermaLink="false">di_oe1_journale_da1_e84e0d07cd4647c1a5f172005334c707</guid>
+      <description>Originally published Thu 17 Dec 2026 09:27 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_e84e0d07cd4647c1a5f172005334c707.mp3?etag=82fe27e69e5737891015a261e5c48bba" length="29310381" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Wed 19:17): RGR im Zeitplan | Rigaer danach | Generaldebatte</title>
       <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/rgr-im-zeitplan-rigaer-danach-generaldebatte.html</link>
-      <pubDate>Thu, 17 Dec 2026 02:53:01 +0000</pubDate>
-      <itunes:episode>6</itunes:episode>
+      <pubDate>Thu, 17 Dec 2026 09:18:27 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
       <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/af/47/af4709ad-942e-433d-bcdd-529292074ced/af4709ad-942e-433d-bcdd-529292074ced_mp3-256kd.mp3</guid>
       <description>Originally published Wed 16 Dec 2026 19:17 IST.
 
@@ -79,29 +101,19 @@ In Berlin wird weiter an einer m&amp;#246;glichen neuen Regierung gearbeitet - u
       <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/af/47/af4709ad-942e-433d-bcdd-529292074ced/af4709ad-942e-433d-bcdd-529292074ced_mp3-256kd.mp3" length="30385702" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Wed 09:25): Nach dem Tod von Freie-Wähler-Chef Aiwanger: Wer tritt seine Nachfolge an?</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/nach-dem-tod-von-freie-waehler-chef-aiwanger-wer-tritt-seine-nachfolge-an/2125188</link>
-      <pubDate>Thu, 17 Dec 2026 02:52:01 +0000</pubDate>
-      <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">05753b7e-f114-49c8-8099-e53ef6cf5706</guid>
-      <description>Originally published Wed 16 Dec 2026 09:25 IST.
-
-Die Lebensgefährtin des verstorbenen Freie-Wähler-Chefs Aiwanger, Tanja Schweiger, will nicht für den Co-Vorsitz kandidieren. Sie galt als Favoritin innerhalb der Partei.</description>
-      <enclosure url="https://media.neuland.br.de/file/2125188/c/feed/nach-dem-tod-von-freie-waehler-chef-aiwanger-wer-tritt-seine-nachfolge-an.mp3" length="9924909" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Wed 18:11): Hopes fade for Indian miners missing after blast</title>
-      <link>http://www.bbc.co.uk/programmes/p0ptlgym</link>
-      <pubDate>Thu, 17 Dec 2026 02:51:01 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Thu 07:50): UN peacekeepers killed by Israeli artillery in Syria</title>
+      <link>http://www.bbc.co.uk/programmes/p0ptp7xg</link>
+      <pubDate>Thu, 17 Dec 2026 09:17:27 +0000</pubDate>
       <itunes:episode>8</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0ptlgym</guid>
-      <description>Originally published Wed 16 Dec 2026 18:11 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0ptp7xg</guid>
+      <description>Originally published Thu 17 Dec 2026 07:50 IST.
 
-&lt;p&gt;Families of coal miners trapped by an underground blast in a pit in the Indian state of West Bengal on Sunday wait anxiously for news of their loved ones; rescue workers struggle to reach them because of a high level of toxic gases. Multiple bodies are recovered. Also: more Ukrainian and Russian prisoners-of-war are swapped by the warring sides on day two of an exchange on the Ukraine-Belarus border, witnessed by the US envoys, Steve Witkoff and Jared Kushner. Beijing says Washington has agreed to sell more computer chips to China, though no details have been given, as talks on extending a tariffs truce continue. The UN warns that the Afghan Taliban's decision to stop women working with its polio vaccination programme will have serious implications for efforts to eradicate the disease. And UK research suggests foxes living in London are intelligent and better problem solvers than their counterparts in the countryside.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;Israel apologises after a military strike hits a UN post in southern Syria, killing four Nepali peacekeepers and injuring at least ten others. Both Nepal and Syria have criticised the attack. &lt;/p&gt;&lt;p&gt;Also: In the wake of a landmark court settlement in the US, the social media giant Meta begins rolling out new safety controls for teenagers on Facebook and Instagram. Argentina enters another recession in a blow to President Javier Milei, who took office three years ago promising to curb inflation and jumpstart the economy. The UK considers a compulsory household tax to fund the BBC. With fewer than five per cent of adults now smoking daily the WHO says Sweden has officially become the first country in the world to qualify as smoke-free. Kenyan health officials are monitoring 150 people following an anthrax outbreak. At least five have died after eating meat from an infected hippo.  Newly discovered documents suggest that the celebrated English playwright William  Shakespeare was sued in court for not paying a large debt. And a 103 year old UK man explains how websites are mistaking him for a child.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: People react as a search and rescue operation continues for miners who remain trapped after an explosion at the Chinakuri No. 3 Colliery near Asansol, West Bengal, India, December 16, 2026. 
-Credit: REUTERS&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptlfdc.mp3" length="13992000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
+Photo: UN Observer Force personnel carry injured peacekeepers, as seen from the ceasefire line between Israel and Syria, after Israeli artillery fire struck a UN facility in southern Syria.
+Credit: EPA/Shutterstock&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptp79h.mp3" length="14088000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
