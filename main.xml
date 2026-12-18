@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:54:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:08:44 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Thu 20:47): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3663332.html</link>
-      <pubDate>Thu, 17 Dec 2026 20:54:21 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Thu 22:55): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3663422.html</link>
+      <pubDate>Fri, 18 Dec 2026 00:08:44 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">726ab5d7-fad1-437a-ae96-63d21016a101</guid>
-      <description>Originally published Thu 17 Dec 2026 20:47 IST.
+      <guid isPermaLink="false">a0b494d5-b1ea-4589-9894-6484f4381bdd</guid>
+      <description>Originally published Thu 17 Dec 2026 22:55 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1217/AU-20261217-1947-3800.mp3" length="2058379" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1217/AU-20261217-2154-5700.mp3" length="1865611" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Thu 22:09): 3pm ET, December 17 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Fri 01:09): 6pm ET, December 17 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Thu, 17 Dec 2026 20:53:21 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 00:07:44 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">1195ad2a-484f-4004-9aee-dce36301786a</guid>
-      <description>Originally published Thu 17 Dec 2026 22:09 IST.
+      <guid isPermaLink="false">ac0db3ac-5c2d-4405-96ad-cdc6960f9275</guid>
+      <description>Originally published Fri 18 Dec 2026 01:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/ed8f3134-0928-4f49-986c-eeb38aa78e22/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=ed8f3134-0928-4f49-986c-eeb38aa78e22&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261217-1500-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/fb87283c-2a96-4fc4-8f40-3d4b1284aa53/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=fb87283c-2a96-4fc4-8f40-3d4b1284aa53&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261217-1800-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Thu 21:00): tagesschau 20:00 Uhr, 17.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3663386.html</link>
-      <pubDate>Thu, 17 Dec 2026 20:52:21 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 00:06:44 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">349666c9-d546-4fb1-bbbe-e684d0ba3041-SENDUNGSAUDIO</guid>
       <description>Originally published Thu 17 Dec 2026 21:00 IST.
@@ -46,20 +46,20 @@ Bundestag stimmt für mehr Mieterschutz, Ex-Minister Scheuer wegen Falschaussage
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1217/AU-20261217-2025-0200.mp3" length="14669731" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Thu 22:00): Die Nachrichten vom 17.12.2026, 21:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-47968.html</link>
-      <pubDate>Thu, 17 Dec 2026 20:51:21 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Fri 00:59): Die Nachrichten vom 17.12.2026, 23:59 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-47974.html</link>
+      <pubDate>Fri, 18 Dec 2026 00:05:44 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">f1d21bf7-ebbc-5029-a4a6-25bd461d3f45</guid>
-      <description>Originally published Thu 17 Dec 2026 22:00 IST.
+      <guid isPermaLink="false">a50735fa-ec6b-52da-9954-a61b46bdad49</guid>
+      <description>Originally published Fri 18 Dec 2026 00:59 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/17/nachrichten_dlf_20261217_2100_369714d2.mp3?refId=nachrichten-108" length="4982679" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/17/nachrichten_dlf_20261217_2359_8e3bdc36.mp3?refId=nachrichten-108" length="5080899" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Ö1 Journal um acht (Thu 19:33): Abendjournal um 18 (17.12.2026)</title>
       <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-17122026</link>
-      <pubDate>Thu, 17 Dec 2026 20:50:21 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 00:04:44 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">di_oe1_journale_da1_6dfe8c26d6424f4b834dff6acfa711e6</guid>
       <description>Originally published Thu 17 Dec 2026 19:33 IST.</description>
@@ -68,7 +68,7 @@ Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktual
     <item>
       <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Thu 19:17): Missbrauchs-Urteil | Gewalthilfegesetz | Böller-Prävention</title>
       <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/missbrauchs-urteil-gewalthilfegesetz-boeller-praevention.html</link>
-      <pubDate>Thu, 17 Dec 2026 20:49:21 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 00:03:44 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/25/ae/25ae8d01-e20c-47fb-a571-df81115086b1/25ae8d01-e20c-47fb-a571-df81115086b1_mp3-256kd.mp3</guid>
       <description>Originally published Thu 17 Dec 2026 19:17 IST.
@@ -81,7 +81,7 @@ In mehr als 130 F&amp;#228;llen hat sich ein Brandenburger Kinderarzt an Minderj
     <item>
       <title>[DE|Local] BR24 Thema des Tages (Bayern) (Thu 17:41): Teilkrankschreibung: Bundesausschuss legt Rahmen fest</title>
       <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/teilkrankschreibung-bundesausschuss-legt-rahmen-fest/2125249</link>
-      <pubDate>Thu, 17 Dec 2026 20:48:21 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 00:02:44 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
       <guid isPermaLink="false">3fff3ed2-0a4d-486e-ab58-85bce38f22de</guid>
       <description>Originally published Thu 17 Dec 2026 17:41 IST.
@@ -92,7 +92,7 @@ Mitte 2028 soll sie kommen, die sogenannte Teilkrankschreibung, wer länger kran
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Thu 18:55): US Congress defies Trump veto on Epstein files</title>
       <link>http://www.bbc.co.uk/programmes/p0pttr5p</link>
-      <pubDate>Thu, 17 Dec 2026 20:47:21 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 00:01:44 +0000</pubDate>
       <itunes:episode>8</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pttr5p</guid>
       <description>Originally published Thu 17 Dec 2026 18:55 IST.
