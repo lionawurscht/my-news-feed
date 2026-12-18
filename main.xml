@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:35:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:35:35 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Fri 10:07): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3664164.html</link>
-      <pubDate>Fri, 18 Dec 2026 13:35:26 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Fri 16:38): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3665242.html</link>
+      <pubDate>Fri, 18 Dec 2026 18:35:35 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">5c81b801-9e8e-4468-9a28-10aa377cfaaf</guid>
-      <description>Originally published Fri 18 Dec 2026 10:07 IST.
+      <guid isPermaLink="false">8680831b-1928-4627-8187-776fd1c5f1f6</guid>
+      <description>Originally published Fri 18 Dec 2026 16:38 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1218/AU-20261218-0907-4400.mp3" length="2857867" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1218/AU-20261218-1537-5300.mp3" length="2045707" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Fri 15:11): 8am ET, December 18 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Fri 20:09): 1pm ET, December 18 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Fri, 18 Dec 2026 13:34:26 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 18:34:35 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">6b765b6b-02c8-42ff-9c3a-b387dcc489f2</guid>
-      <description>Originally published Fri 18 Dec 2026 15:11 IST.
+      <guid isPermaLink="false">20fc2285-49bc-4cfb-b356-ec2f646c4ca8</guid>
+      <description>Originally published Fri 18 Dec 2026 20:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/9e3da9fc-05c2-4851-8827-2fb18618e72f/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=9e3da9fc-05c2-4851-8827-2fb18618e72f&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261218-0800-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/bf220c3a-3a55-416b-9643-331803dd46dc/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=bf220c3a-3a55-416b-9643-331803dd46dc&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261218-1300-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Thu 21:00): tagesschau 20:00 Uhr, 17.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3663386.html</link>
-      <pubDate>Fri, 18 Dec 2026 13:33:26 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 18:33:35 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">349666c9-d546-4fb1-bbbe-e684d0ba3041-SENDUNGSAUDIO</guid>
       <description>Originally published Thu 17 Dec 2026 21:00 IST.
@@ -46,63 +46,63 @@ Bundestag stimmt für mehr Mieterschutz, Ex-Minister Scheuer wegen Falschaussage
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1217/AU-20261217-2025-0200.mp3" length="14669731" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Fri 15:00): Die Nachrichten vom 18.12.2026, 14:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48014.html</link>
-      <pubDate>Fri, 18 Dec 2026 13:32:26 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Fri 19:37): Abendjournal um 18 (18.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-18122026</link>
+      <pubDate>Fri, 18 Dec 2026 18:32:35 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">67717687-19c5-5ea8-8ee1-5670d4db1904</guid>
-      <description>Originally published Fri 18 Dec 2026 15:00 IST.
+      <guid isPermaLink="false">di_oe1_journale_da1_fc5878f3e854409ead2829459cbc44c5</guid>
+      <description>Originally published Fri 18 Dec 2026 19:37 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_fc5878f3e854409ead2829459cbc44c5.mp3?etag=0e66293a06ea7a3953a5df36c823cbd9" length="36341726" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Fri 19:00): Die Nachrichten vom 18.12.2026, 18:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48024.html</link>
+      <pubDate>Fri, 18 Dec 2026 18:31:35 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">5c626928-2826-50d3-a991-b3103894fffe</guid>
+      <description>Originally published Fri 18 Dec 2026 19:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/18/nachrichten_dlf_20261218_1400_5d3cee57.mp3?refId=nachrichten-108" length="9634983" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/18/nachrichten_dlf_20261218_1800_a418a43f.mp3?refId=nachrichten-108" length="9429347" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Fri 14:33): Mittagsjournal (18.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-18122026</link>
-      <pubDate>Fri, 18 Dec 2026 13:31:26 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_c94d0e638c7d4a31958d2b98978970d1</guid>
-      <description>Originally published Fri 18 Dec 2026 14:33 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_c94d0e638c7d4a31958d2b98978970d1.mp3?etag=38d5268df15790f0204e877cdebec8b0" length="87120770" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Fri 08:40): Weihnachten zwischen Magie und Stress</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/weihnachten-zwischen-magie-und-stress/2125274</link>
-      <pubDate>Fri, 18 Dec 2026 13:30:26 +0000</pubDate>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Fri 19:20): Regionalligareform - Was sich für den Fußball in Bayern änder</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/regionalligareform-was-sich-fuer-den-fussball-in-bayern-aender/2125306</link>
+      <pubDate>Fri, 18 Dec 2026 18:30:35 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">0c76f0d3-9725-4a46-a256-3ee95e20cdf3</guid>
-      <description>Originally published Fri 18 Dec 2026 08:40 IST.
+      <guid isPermaLink="false">63878776-7aaa-42c4-b6ac-7f47937047a3</guid>
+      <description>Originally published Fri 18 Dec 2026 19:20 IST.
 
-Für Kinder ist die Weihnachtszeit voller Magie, für Erwachsene oft mit Stress und vielen Erledigungen verbunden. Wir fragen, was den Zauber für die Kleinen ausmacht und wie Eltern mit weniger Stress durch die Weihnachtszeit kommen.</description>
-      <enclosure url="https://media.neuland.br.de/file/2125274/c/feed/weihnachten-zwischen-magie-und-stress.mp3" length="9347373" type="audio/mpeg"/>
+Jahrelang wurde debattiert, jetzt hat der DFB-Bundestag eine Regionalligareform beschlossen, künftig steigen alle Regionalligameister direkt in die dritte Liga auf.</description>
+      <enclosure url="https://media.neuland.br.de/file/2125306/c/feed/regionalligareform-was-sich-fuer-den-fussball-in-bayern-aender.mp3" length="12001965" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Thu 19:17): Missbrauchs-Urteil | Gewalthilfegesetz | Böller-Prävention</title>
-      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/missbrauchs-urteil-gewalthilfegesetz-boeller-praevention.html</link>
-      <pubDate>Fri, 18 Dec 2026 13:29:26 +0000</pubDate>
+      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Fri 19:17): Bundesrats-Beschluss | Rundfunkstaatsverträge | 10 Jahre Breitscheidplatz</title>
+      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/bundesrats-beschluss-rundfunkstaatsvertraege-10-jahre-breitscheidplatz.html</link>
+      <pubDate>Fri, 18 Dec 2026 18:29:35 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/25/ae/25ae8d01-e20c-47fb-a571-df81115086b1/25ae8d01-e20c-47fb-a571-df81115086b1_mp3-256kd.mp3</guid>
-      <description>Originally published Thu 17 Dec 2026 19:17 IST.
+      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/bf/8d/bf8d064e-a499-4ddb-a097-4b0cad06c60b/bf8d064e-a499-4ddb-a097-4b0cad06c60b_mp3-256kd.mp3</guid>
+      <description>Originally published Fri 18 Dec 2026 19:17 IST.
 
-In mehr als 130 F&amp;#228;llen hat sich ein Brandenburger Kinderarzt an Minderj&amp;#228;hrigen vergangen. Am Donnerstag wurde er zu 12 Jahren Haft verurteilt. Au&amp;#223;erdem: Landtagssitzung: Gewalthilfegesetz; Gro&amp;#223;e Baustelle und Sperrungen an der Westendbr&amp;#252;cke; B&amp;#246;ller-Pr&amp;#228;vention am UKB f&amp;#252;r Jugendliche.
+Der Bundesrat hat entschieden, dass eine Arbeitsgruppe ein AfD-Verbotsverfahren pr&amp;#252;fen soll. Auch Berlin und Brandenburg haben daf&amp;#252;r gestimmt. Au&amp;#223;erdem: AfD Brandenburg will Staatsvertr&amp;#228;ge k&amp;#252;ndigen; 10 Jahre Anschlag Breitscheidplatz - Stimmung Weihnachtsmarkt; Friedhofsgeb&amp;#252;hren steigen deutlich.
 &amp;#160;
 &quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
-      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/25/ae/25ae8d01-e20c-47fb-a571-df81115086b1/25ae8d01-e20c-47fb-a571-df81115086b1_mp3-256kd.mp3" length="30596126" type="audio/x-mpeg"/>
+      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/bf/8d/bf8d064e-a499-4ddb-a097-4b0cad06c60b/bf8d064e-a499-4ddb-a097-4b0cad06c60b_mp3-256kd.mp3" length="30585364" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Fri 08:10): Intelligence failures not to blame for Bondi Beach shootings</title>
-      <link>http://www.bbc.co.uk/programmes/p0ptxtrv</link>
-      <pubDate>Fri, 18 Dec 2026 13:28:26 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Fri 18:32): Japan to overhaul its defence and security</title>
+      <link>http://www.bbc.co.uk/programmes/p0pv15kl</link>
+      <pubDate>Fri, 18 Dec 2026 18:28:35 +0000</pubDate>
       <itunes:episode>8</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0ptxtrv</guid>
-      <description>Originally published Fri 18 Dec 2026 08:10 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0pv15kl</guid>
+      <description>Originally published Fri 18 Dec 2026 18:32 IST.
 
-&lt;p&gt;An Australian royal commission has concluded that extra counter-terrorism resources would not have prevented last year's mass shooting at Bondi Beach, in which fifteen people were killed at a Hanukkah celebration. The inquiry, led by a high court judge, made 74 recommendations. The prime minister, Anthony Albanese, described the report as an important blueprint for tackling antisemitism and making Jewish Australians feel safe.&lt;/p&gt;&lt;p&gt;Also: Both houses of the US Congress overturn President Trump's veto on the release of more documents relating to the late sex offender, Jeffrey Epstein. The US Commerce Secretary, Howard Lutnick rejects blame over the smuggling of AI chips into China during a combative Senate hearing. The legal team for the ousted former Venezuelan leader, Nicolas Maduro and his wife, tell a pre-trial hearing in New York that the charges against the pair should be scrapped as they have Head-of-State immunity.  Could the US see its population decline for the first time since annual records began ? Five countries hit by climate disasters receive money from a special UN fund.  Renowned British music promoter, Harvey Goldsmith, dies at the age of 80. And Azie Tesfai, the first actress of Ethiopian and Eritrean heritage to play a superhero on screen talks to the BBC about her journey to Hollywood.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;Japan has unveiled a sweeping overhaul of its security policy because of what it describes as &quot;a strong sense of crisis&quot;. The country's government said its strategy of acquiring long-range missile capabilities could no longer safeguard its national interests, and that it needed to boost the use of artificial intelligence and unmanned systems. Tokyo says the move is driven by Russia's deepening military ties with both China and North Korea.&lt;/p&gt;&lt;p&gt;Also: Rescuers in India are struggling to navigate the final stretch of passage into the West Bengal mine where workers are trapped after an explosion six days ago. The streaming service Netflix has bought the US broadcast rights for the next two FIFA men's world cup. Concern mounts over a powerful AI hacking tool called Artex. Amid election fever in Nigeria, millions of people displaced by violence face being shut out of the process. A BBC correspondent shares why he has had his eyes removed. And scientists have announced they've identified a new species of mammal - a tiny shrew that lives in the San Juan mountains of Colorado. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt; 
-Photo: Rabbi Yehoram Ulman and Australian Prime Minister Anthony Albanese arrive at a news conference following the final report on the December 2025 Bondi Beach shooting.
-Credit: Mick Tsikas/EPA/Shutterstock&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptxqvn.mp3" length="14728000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
+Photo: Japanese Prime Minister Sanae Takaichi speaking to reporters after her cabinet unveiled an overhaul of Japan's security policy.
+Credit: Rie Kikuchi, Reuters&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv13ml.mp3" length="13608000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
