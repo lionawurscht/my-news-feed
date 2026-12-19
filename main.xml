@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:01:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:50:45 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,53 +13,53 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 17:30): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3666884.html</link>
-      <pubDate>Sat, 19 Dec 2026 18:01:30 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 22:28): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3667172.html</link>
+      <pubDate>Sat, 19 Dec 2026 21:50:45 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">4c924b46-7c30-4492-a3b7-2222cd083a50</guid>
-      <description>Originally published Sat 19 Dec 2026 17:30 IST.
+      <guid isPermaLink="false">9c32d1c8-99c6-421e-b835-07ba60486870</guid>
+      <description>Originally published Sat 19 Dec 2026 22:28 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1219/AU-20261219-1630-1800.mp3" length="2047627" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1219/AU-20261219-2128-0700.mp3" length="2000011" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sat 19:09): 12pm ET, December 19 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sat 23:09): 4pm ET, December 19 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sat, 19 Dec 2026 18:00:30 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 21:49:45 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">f02d6161-0039-463e-b19c-22fb09da9294</guid>
-      <description>Originally published Sat 19 Dec 2026 19:09 IST.
+      <guid isPermaLink="false">0d7cb315-a448-4d9d-859b-56f58698e7b5</guid>
+      <description>Originally published Sat 19 Dec 2026 23:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/1ddf1e57-6dfc-415b-9ccc-974a62bec094/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=1ddf1e57-6dfc-415b-9ccc-974a62bec094&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261219-1200-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/9771d19d-4411-44ef-b869-5f41f042c009/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=9771d19d-4411-44ef-b869-5f41f042c009&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261219-1600-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Fri 21:00): tagesschau 20:00 Uhr, 18.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3665880.html</link>
-      <pubDate>Sat, 19 Dec 2026 17:59:30 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Sat 21:00): tagesschau 20:00 Uhr, 19.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3667142.html</link>
+      <pubDate>Sat, 19 Dec 2026 21:48:45 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">1407e927-201f-496d-aa74-18b882445b8f-SENDUNGSAUDIO</guid>
-      <description>Originally published Fri 18 Dec 2026 21:00 IST.
+      <guid isPermaLink="false">1fbb00d2-b4e6-459c-9981-e9dabb012c6d-SENDUNGSAUDIO</guid>
+      <description>Originally published Sat 19 Dec 2026 21:00 IST.
 
-Bundesrat will AfD-Verbotsverfahren prüfen, Bundestag beschließt präventive Speicherung von IP-Adressen durch Internetanbieter, Bundestag beschließt Reservistenreform, Die Linke nominiert Seda Basay-Yildiz für Bundespräsidentenwahl, DFB-Bundestag beschließt Reform der Regionalliga, Handball-EM der Frauen: Deutschland gewinnt im Halbfinale gegen Ungarn, Das Wetter Hinweis: Der Beitrag zum Thema „Handball-EM der Frauen: Deutschland gewinnt im Halbfinale gegen Ungarn“ darf aus rechtlichen Gründen nicht vollständig auf tagesschau.de gezeigt werden.</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1218/AU-20261218-2028-1300.mp3" length="15520673" type="audio/mpeg"/>
+Gedenken an Todesopfer am zehnten Jahrestag vom Anschlag auf Weihnachtsmarkt am Breitscheidplatz in Berlin, Festnahme eines Mannes aus der islamistischen Szene wegen Verstoß gegen Auflagen, Ukrainische Angriffe auf Ziele in Russland, Luigi Mangione wegen Erschießung eines US-Krankenversicherungschefs zu mehr als 35 Jahren Haft verurteilt, PKW kollidiert auf Bahnübergang in Brandenburg mit einem ICE, Niedrig gelegene Skiorte suchen wegen Schneemangel nach Alternativen, Ergebnisse des 14. Spieltags der Fußball-Bundesliga, Auto in Stuttgart aus Stadtbahntunnel geborgen, Das Wetter Hinweis: Die Beiträge zum Thema &quot;Fußball-Bundesliga&quot; dürfen aus rechtlichen Gründen nicht auf tagesschau.de gezeigt werden.</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1219/AU-20261219-2026-0200.mp3" length="14658598" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 19:00): Die Nachrichten vom 19.12.2026, 18:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48076.html</link>
-      <pubDate>Sat, 19 Dec 2026 17:58:30 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 23:00): Die Nachrichten vom 19.12.2026, 22:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48082.html</link>
+      <pubDate>Sat, 19 Dec 2026 21:47:45 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">7f652b19-7284-547c-a14c-a94efe4fd8b7</guid>
-      <description>Originally published Sat 19 Dec 2026 19:00 IST.
+      <guid isPermaLink="false">966b45b8-f504-5632-948a-fe736f706f4b</guid>
+      <description>Originally published Sat 19 Dec 2026 23:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/19/nachrichten_dlf_20261219_1800_883efff5.mp3?refId=nachrichten-108" length="9851486" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/19/nachrichten_dlf_20261219_2200_c51abbce.mp3?refId=nachrichten-108" length="5045373" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Ö1 Journal um acht (Sat 14:20): Mittagsjournal (19.12.2026)</title>
       <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-19122026</link>
-      <pubDate>Sat, 19 Dec 2026 17:57:30 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 21:46:45 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">di_oe1_journale_da1_46196dbed92c4ca589e475c3ffe8e092</guid>
       <description>Originally published Sat 19 Dec 2026 14:20 IST.</description>
@@ -68,7 +68,7 @@ Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktual
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Sat 14:00): The Happy Pod: The gingerbread man that ran away</title>
       <link>http://www.bbc.co.uk/programmes/p0pv1dyr</link>
-      <pubDate>Sat, 19 Dec 2026 17:56:30 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 21:45:45 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pv1dyr</guid>
       <description>Originally published Sat 19 Dec 2026 14:00 IST.
