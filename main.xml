@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:51:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:22:31 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 02:41): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3666038.html</link>
-      <pubDate>Sat, 19 Dec 2026 01:51:05 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 06:02): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3666114.html</link>
+      <pubDate>Sat, 19 Dec 2026 07:22:31 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">66dc8327-2194-492c-ab12-1129af994eaa</guid>
-      <description>Originally published Sat 19 Dec 2026 02:41 IST.
+      <guid isPermaLink="false">a8d7f858-795a-4caf-9146-638ef652fe9e</guid>
+      <description>Originally published Sat 19 Dec 2026 06:02 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1219/AU-20261219-0141-3500.mp3" length="2014219" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1219/AU-20261219-0502-4700.mp3" length="2048011" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sat 03:09): 8pm ET, December 18 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sat 09:09): 2am ET, December 19 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sat, 19 Dec 2026 01:50:05 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 07:21:31 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">ea7056d2-8510-47fd-81fc-9833f1ae686d</guid>
-      <description>Originally published Sat 19 Dec 2026 03:09 IST.
+      <guid isPermaLink="false">9cb97612-62c3-428f-bccb-2a7232430bc3</guid>
+      <description>Originally published Sat 19 Dec 2026 09:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/26127160-f6cc-4687-8527-e6a5c25738cb/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=26127160-f6cc-4687-8527-e6a5c25738cb&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261218-2000-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/36ed097c-e176-419f-95fb-0b3bdb5ff3f0/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=36ed097c-e176-419f-95fb-0b3bdb5ff3f0&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261219-0200-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Fri 21:00): tagesschau 20:00 Uhr, 18.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3665880.html</link>
-      <pubDate>Sat, 19 Dec 2026 01:49:05 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 07:20:31 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">1407e927-201f-496d-aa74-18b882445b8f-SENDUNGSAUDIO</guid>
       <description>Originally published Fri 18 Dec 2026 21:00 IST.
@@ -46,29 +46,29 @@ Bundesrat will AfD-Verbotsverfahren prüfen, Bundestag beschließt präventive S
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1218/AU-20261218-2028-1300.mp3" length="15520673" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 03:00): Die Nachrichten vom 19.12.2026, 02:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48036.html</link>
-      <pubDate>Sat, 19 Dec 2026 01:48:05 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 09:00): Die Nachrichten vom 19.12.2026, 08:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48052.html</link>
+      <pubDate>Sat, 19 Dec 2026 07:19:31 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">8222bdcc-ff97-5068-a37c-795a35977077</guid>
-      <description>Originally published Sat 19 Dec 2026 03:00 IST.
+      <guid isPermaLink="false">63849a6b-c890-5e54-9d5b-7cba95c27b5c</guid>
+      <description>Originally published Sat 19 Dec 2026 09:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/19/nachrichten_dlf_20261219_0200_f4d01807.mp3?refId=nachrichten-108" length="4996472" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/19/nachrichten_dlf_20261219_0800_6819aec7.mp3?refId=nachrichten-108" length="9782522" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Fri 19:37): Abendjournal um 18 (18.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-18122026</link>
-      <pubDate>Sat, 19 Dec 2026 01:47:05 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Sat 08:45): Morgenjournal um 7 (19.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-7-19122026</link>
+      <pubDate>Sat, 19 Dec 2026 07:18:31 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_fc5878f3e854409ead2829459cbc44c5</guid>
-      <description>Originally published Fri 18 Dec 2026 19:37 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_fc5878f3e854409ead2829459cbc44c5.mp3?etag=0e66293a06ea7a3953a5df36c823cbd9" length="36341726" type="audio/mpeg"/>
+      <guid isPermaLink="false">di_oe1_journale_da1_032cc1364b9f4b5d9c232f8fff758659</guid>
+      <description>Originally published Sat 19 Dec 2026 08:45 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_032cc1364b9f4b5d9c232f8fff758659.mp3?etag=486c1dc2c1c1b50b7fb1c1519f714726" length="48178831" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Local] BR24 Thema des Tages (Bayern) (Fri 19:20): Regionalligareform - Was sich für den Fußball in Bayern änder</title>
       <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/regionalligareform-was-sich-fuer-den-fussball-in-bayern-aender/2125306</link>
-      <pubDate>Sat, 19 Dec 2026 01:46:05 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 07:17:31 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">63878776-7aaa-42c4-b6ac-7f47937047a3</guid>
       <description>Originally published Fri 18 Dec 2026 19:20 IST.
@@ -79,7 +79,7 @@ Jahrelang wurde debattiert, jetzt hat der DFB-Bundestag eine Regionalligareform 
     <item>
       <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Fri 19:17): Bundesrats-Beschluss | Rundfunkstaatsverträge | 10 Jahre Breitscheidplatz</title>
       <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/bundesrats-beschluss-rundfunkstaatsvertraege-10-jahre-breitscheidplatz.html</link>
-      <pubDate>Sat, 19 Dec 2026 01:45:05 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 07:16:31 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
       <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/bf/8d/bf8d064e-a499-4ddb-a097-4b0cad06c60b/bf8d064e-a499-4ddb-a097-4b0cad06c60b_mp3-256kd.mp3</guid>
       <description>Originally published Fri 18 Dec 2026 19:17 IST.
@@ -90,19 +90,19 @@ Der Bundesrat hat entschieden, dass eine Arbeitsgruppe ein AfD-Verbotsverfahren 
       <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/bf/8d/bf8d064e-a499-4ddb-a097-4b0cad06c60b/bf8d064e-a499-4ddb-a097-4b0cad06c60b_mp3-256kd.mp3" length="30585364" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Fri 18:32): Japan to overhaul its defence and security</title>
-      <link>http://www.bbc.co.uk/programmes/p0pv15kl</link>
-      <pubDate>Sat, 19 Dec 2026 01:44:05 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Sat 05:52): Luigi Mangione sentenced to 35 years</title>
+      <link>http://www.bbc.co.uk/programmes/p0pv3k5v</link>
+      <pubDate>Sat, 19 Dec 2026 07:15:31 +0000</pubDate>
       <itunes:episode>8</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pv15kl</guid>
-      <description>Originally published Fri 18 Dec 2026 18:32 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0pv3k5v</guid>
+      <description>Originally published Sat 19 Dec 2026 05:52 IST.
 
-&lt;p&gt;Japan has unveiled a sweeping overhaul of its security policy because of what it describes as &quot;a strong sense of crisis&quot;. The country's government said its strategy of acquiring long-range missile capabilities could no longer safeguard its national interests, and that it needed to boost the use of artificial intelligence and unmanned systems. Tokyo says the move is driven by Russia's deepening military ties with both China and North Korea.&lt;/p&gt;&lt;p&gt;Also: Rescuers in India are struggling to navigate the final stretch of passage into the West Bengal mine where workers are trapped after an explosion six days ago. The streaming service Netflix has bought the US broadcast rights for the next two FIFA men's world cup. Concern mounts over a powerful AI hacking tool called Artex. Amid election fever in Nigeria, millions of people displaced by violence face being shut out of the process. A BBC correspondent shares why he has had his eyes removed. And scientists have announced they've identified a new species of mammal - a tiny shrew that lives in the San Juan mountains of Colorado. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;Luigi Mangione - who admitted to stalking and killing the American healthcare CEO Brian Thompson - has been sentenced to more than 35 years in prison. The federal judge said it was a &quot;story of so much suffering&quot;. We get the latest from our correspondent at court in New York. Also: Germany's parliament considers banning the right wing AfD party. We find out why seven Chilean firefighters became arsonists. Venice offers tax incentives to landlords who prioritise locals. Fender frets over Stratocaster guitar dupes. And a frustrated resident asks Italy to fix an ancient Roman road....in Spain.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
 Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
-Photo: Japanese Prime Minister Sanae Takaichi speaking to reporters after her cabinet unveiled an overhaul of Japan's security policy.
-Credit: Rie Kikuchi, Reuters&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv13ml.mp3" length="13608000" type="audio/mpeg"/>
+Photo: Luigi Mangione appears in court in New York, December 10, 2026.
+Credit: Steven Hirsch, Reuters&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv3k43.mp3" length="13056000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
