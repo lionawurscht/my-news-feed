@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Fri, 18 Dec 2026 22:35:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:51:05 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Fri 22:56): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3665916.html</link>
-      <pubDate>Fri, 18 Dec 2026 22:35:55 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 02:41): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3666038.html</link>
+      <pubDate>Sat, 19 Dec 2026 01:51:05 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">72d7f01b-ba27-44f9-a22a-ce6f46e2d745</guid>
-      <description>Originally published Fri 18 Dec 2026 22:56 IST.
+      <guid isPermaLink="false">66dc8327-2194-492c-ab12-1129af994eaa</guid>
+      <description>Originally published Sat 19 Dec 2026 02:41 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1218/AU-20261218-2156-4700.mp3" length="1976971" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1219/AU-20261219-0141-3500.mp3" length="2014219" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sat 00:09): 5pm ET, December 18 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sat 03:09): 8pm ET, December 18 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Fri, 18 Dec 2026 22:34:55 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 01:50:05 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">0a4e92c5-4906-4084-8c32-a782712ba6a3</guid>
-      <description>Originally published Sat 19 Dec 2026 00:09 IST.
+      <guid isPermaLink="false">ea7056d2-8510-47fd-81fc-9833f1ae686d</guid>
+      <description>Originally published Sat 19 Dec 2026 03:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/bf9067bb-9188-45c5-9379-87179f1af5ec/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=bf9067bb-9188-45c5-9379-87179f1af5ec&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261218-1700-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/26127160-f6cc-4687-8527-e6a5c25738cb/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=26127160-f6cc-4687-8527-e6a5c25738cb&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261218-2000-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Fri 21:00): tagesschau 20:00 Uhr, 18.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3665880.html</link>
-      <pubDate>Fri, 18 Dec 2026 22:33:55 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 01:49:05 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">1407e927-201f-496d-aa74-18b882445b8f-SENDUNGSAUDIO</guid>
       <description>Originally published Fri 18 Dec 2026 21:00 IST.
@@ -46,20 +46,20 @@ Bundesrat will AfD-Verbotsverfahren prüfen, Bundestag beschließt präventive S
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1218/AU-20261218-2028-1300.mp3" length="15520673" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Fri 23:00): Die Nachrichten vom 18.12.2026, 22:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48030.html</link>
-      <pubDate>Fri, 18 Dec 2026 22:32:55 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 03:00): Die Nachrichten vom 19.12.2026, 02:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48036.html</link>
+      <pubDate>Sat, 19 Dec 2026 01:48:05 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">9401cddb-425f-59d4-81d3-ae5e20313a3e</guid>
-      <description>Originally published Fri 18 Dec 2026 23:00 IST.
+      <guid isPermaLink="false">8222bdcc-ff97-5068-a37c-795a35977077</guid>
+      <description>Originally published Sat 19 Dec 2026 03:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/18/nachrichten_dlf_20261218_2200_b4f4633f.mp3?refId=nachrichten-108" length="5096364" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/19/nachrichten_dlf_20261219_0200_f4d01807.mp3?refId=nachrichten-108" length="4996472" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Ö1 Journal um acht (Fri 19:37): Abendjournal um 18 (18.12.2026)</title>
       <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-18122026</link>
-      <pubDate>Fri, 18 Dec 2026 22:31:55 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 01:47:05 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">di_oe1_journale_da1_fc5878f3e854409ead2829459cbc44c5</guid>
       <description>Originally published Fri 18 Dec 2026 19:37 IST.</description>
@@ -68,7 +68,7 @@ Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktual
     <item>
       <title>[DE|Local] BR24 Thema des Tages (Bayern) (Fri 19:20): Regionalligareform - Was sich für den Fußball in Bayern änder</title>
       <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/regionalligareform-was-sich-fuer-den-fussball-in-bayern-aender/2125306</link>
-      <pubDate>Fri, 18 Dec 2026 22:30:55 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 01:46:05 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">63878776-7aaa-42c4-b6ac-7f47937047a3</guid>
       <description>Originally published Fri 18 Dec 2026 19:20 IST.
@@ -79,7 +79,7 @@ Jahrelang wurde debattiert, jetzt hat der DFB-Bundestag eine Regionalligareform 
     <item>
       <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Fri 19:17): Bundesrats-Beschluss | Rundfunkstaatsverträge | 10 Jahre Breitscheidplatz</title>
       <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/bundesrats-beschluss-rundfunkstaatsvertraege-10-jahre-breitscheidplatz.html</link>
-      <pubDate>Fri, 18 Dec 2026 22:29:55 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 01:45:05 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
       <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/bf/8d/bf8d064e-a499-4ddb-a097-4b0cad06c60b/bf8d064e-a499-4ddb-a097-4b0cad06c60b_mp3-256kd.mp3</guid>
       <description>Originally published Fri 18 Dec 2026 19:17 IST.
@@ -92,7 +92,7 @@ Der Bundesrat hat entschieden, dass eine Arbeitsgruppe ein AfD-Verbotsverfahren 
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Fri 18:32): Japan to overhaul its defence and security</title>
       <link>http://www.bbc.co.uk/programmes/p0pv15kl</link>
-      <pubDate>Fri, 18 Dec 2026 22:28:55 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 01:44:05 +0000</pubDate>
       <itunes:episode>8</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pv15kl</guid>
       <description>Originally published Fri 18 Dec 2026 18:32 IST.
