@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:51:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:32:08 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 06:02): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3667354.html</link>
-      <pubDate>Sun, 20 Dec 2026 05:51:18 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 10:24): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3667590.html</link>
+      <pubDate>Sun, 20 Dec 2026 11:32:08 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">5941da99-5717-4d94-8079-e168d428a42b</guid>
-      <description>Originally published Sun 20 Dec 2026 06:02 IST.
+      <guid isPermaLink="false">54195cf9-5d78-4974-8c32-7abc4354e7be</guid>
+      <description>Originally published Sun 20 Dec 2026 10:24 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1220/AU-20261220-0502-1100.mp3" length="2499211" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1220/AU-20261220-0924-3500.mp3" length="1978891" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sun 07:09): 12am ET, December 20 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sun 13:09): 6am ET, December 20 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sun, 20 Dec 2026 05:50:18 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 11:31:08 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">bbb38f48-b1cf-4b44-9ef9-04f1a350a319</guid>
-      <description>Originally published Sun 20 Dec 2026 07:09 IST.
+      <guid isPermaLink="false">3363a54e-5c26-4c0b-b0e4-7e5ec723a559</guid>
+      <description>Originally published Sun 20 Dec 2026 13:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/eea08361-6d67-4b54-9221-901dda31b200/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=eea08361-6d67-4b54-9221-901dda31b200&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261220-0000-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/f4bb9520-bc93-40ae-937e-88776fe9199b/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=f4bb9520-bc93-40ae-937e-88776fe9199b&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261220-0600-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Sat 21:00): tagesschau 20:00 Uhr, 19.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3667142.html</link>
-      <pubDate>Sun, 20 Dec 2026 05:49:18 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 11:30:08 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">1fbb00d2-b4e6-459c-9981-e9dabb012c6d-SENDUNGSAUDIO</guid>
       <description>Originally published Sat 19 Dec 2026 21:00 IST.
@@ -46,29 +46,29 @@ Gedenken an Todesopfer am zehnten Jahrestag vom Anschlag auf Weihnachtsmarkt am 
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1219/AU-20261219-2026-0200.mp3" length="14658598" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 07:00): Die Nachrichten vom 20.12.2026, 06:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48096.html</link>
-      <pubDate>Sun, 20 Dec 2026 05:48:18 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 13:00): Die Nachrichten vom 20.12.2026, 12:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48112.html</link>
+      <pubDate>Sun, 20 Dec 2026 11:29:08 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">1d524341-cab3-5420-8398-fd0c7dadca46</guid>
-      <description>Originally published Sun 20 Dec 2026 07:00 IST.
+      <guid isPermaLink="false">6db15045-463b-543f-8051-73158a65ca97</guid>
+      <description>Originally published Sun 20 Dec 2026 13:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/20/nachrichten_dlf_20261220_0600_afd2312e.mp3?refId=nachrichten-108" length="5022385" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/20/nachrichten_dlf_20261220_1200_4b1bc738.mp3?refId=nachrichten-108" length="9791717" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Sat 14:20): Mittagsjournal (19.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-19122026</link>
-      <pubDate>Sun, 20 Dec 2026 05:47:18 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Sun 09:16): Morgenjournal um 8 (20.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-20122026</link>
+      <pubDate>Sun, 20 Dec 2026 11:28:08 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_46196dbed92c4ca589e475c3ffe8e092</guid>
-      <description>Originally published Sat 19 Dec 2026 14:20 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_46196dbed92c4ca589e475c3ffe8e092.mp3?etag=f61d54dbcf58b121b4773f02384b94cd" length="81206253" type="audio/mpeg"/>
+      <guid isPermaLink="false">di_oe1_journale_da1_0d9d872b11634d49a7468bec46b4782e</guid>
+      <description>Originally published Sun 20 Dec 2026 09:16 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_0d9d872b11634d49a7468bec46b4782e.mp3?etag=587340ea88a6d157421b0c1a1f4a5491" length="15035513" type="audio/mpeg"/>
     </item>
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Sun 06:30): Violent anti-government protests in Israel</title>
       <link>http://www.bbc.co.uk/programmes/p0pv76lx</link>
-      <pubDate>Sun, 20 Dec 2026 05:46:18 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 11:27:08 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pv76lx</guid>
       <description>Originally published Sun 20 Dec 2026 06:30 IST.
