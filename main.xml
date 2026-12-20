@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:50:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:24:19 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -15,7 +15,7 @@
     <item>
       <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 22:28): tagesschau in 100 Sekunden</title>
       <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3667172.html</link>
-      <pubDate>Sat, 19 Dec 2026 21:50:45 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 00:24:19 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
       <guid isPermaLink="false">9c32d1c8-99c6-421e-b835-07ba60486870</guid>
       <description>Originally published Sat 19 Dec 2026 22:28 IST.
@@ -24,20 +24,20 @@ tagesschau in 100 Sekunden</description>
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1219/AU-20261219-2128-0700.mp3" length="2000011" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sat 23:09): 4pm ET, December 19 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sun 02:09): 7pm ET, December 19 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sat, 19 Dec 2026 21:49:45 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 00:23:19 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">0d7cb315-a448-4d9d-859b-56f58698e7b5</guid>
-      <description>Originally published Sat 19 Dec 2026 23:09 IST.
+      <guid isPermaLink="false">ee07c11f-930e-410f-9e25-6c6df0e66988</guid>
+      <description>Originally published Sun 20 Dec 2026 02:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/9771d19d-4411-44ef-b869-5f41f042c009/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=9771d19d-4411-44ef-b869-5f41f042c009&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261219-1600-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/e1445883-1ac2-4111-a296-39b31e628bb3/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=e1445883-1ac2-4111-a296-39b31e628bb3&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261219-1900-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Sat 21:00): tagesschau 20:00 Uhr, 19.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3667142.html</link>
-      <pubDate>Sat, 19 Dec 2026 21:48:45 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 00:22:19 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">1fbb00d2-b4e6-459c-9981-e9dabb012c6d-SENDUNGSAUDIO</guid>
       <description>Originally published Sat 19 Dec 2026 21:00 IST.
@@ -46,20 +46,20 @@ Gedenken an Todesopfer am zehnten Jahrestag vom Anschlag auf Weihnachtsmarkt am 
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1219/AU-20261219-2026-0200.mp3" length="14658598" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 23:00): Die Nachrichten vom 19.12.2026, 22:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48082.html</link>
-      <pubDate>Sat, 19 Dec 2026 21:47:45 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 02:00): Die Nachrichten vom 20.12.2026, 01:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48088.html</link>
+      <pubDate>Sun, 20 Dec 2026 00:21:19 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">966b45b8-f504-5632-948a-fe736f706f4b</guid>
-      <description>Originally published Sat 19 Dec 2026 23:00 IST.
+      <guid isPermaLink="false">31006aa0-a70a-5ac1-a921-4c60595f2d03</guid>
+      <description>Originally published Sun 20 Dec 2026 02:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/19/nachrichten_dlf_20261219_2200_c51abbce.mp3?refId=nachrichten-108" length="5045373" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/20/nachrichten_dlf_20261220_0100_e2bf8411.mp3?refId=nachrichten-108" length="5010264" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Ö1 Journal um acht (Sat 14:20): Mittagsjournal (19.12.2026)</title>
       <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-19122026</link>
-      <pubDate>Sat, 19 Dec 2026 21:46:45 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 00:20:19 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">di_oe1_journale_da1_46196dbed92c4ca589e475c3ffe8e092</guid>
       <description>Originally published Sat 19 Dec 2026 14:20 IST.</description>
@@ -68,7 +68,7 @@ Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktual
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Sat 14:00): The Happy Pod: The gingerbread man that ran away</title>
       <link>http://www.bbc.co.uk/programmes/p0pv1dyr</link>
-      <pubDate>Sat, 19 Dec 2026 21:45:45 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 00:19:19 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pv1dyr</guid>
       <description>Originally published Sat 19 Dec 2026 14:00 IST.
