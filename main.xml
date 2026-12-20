@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:24:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:51:18 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 22:28): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3667172.html</link>
-      <pubDate>Sun, 20 Dec 2026 00:24:19 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 06:02): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3667354.html</link>
+      <pubDate>Sun, 20 Dec 2026 05:51:18 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">9c32d1c8-99c6-421e-b835-07ba60486870</guid>
-      <description>Originally published Sat 19 Dec 2026 22:28 IST.
+      <guid isPermaLink="false">5941da99-5717-4d94-8079-e168d428a42b</guid>
+      <description>Originally published Sun 20 Dec 2026 06:02 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1219/AU-20261219-2128-0700.mp3" length="2000011" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1220/AU-20261220-0502-1100.mp3" length="2499211" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sun 02:09): 7pm ET, December 19 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sun 07:09): 12am ET, December 20 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sun, 20 Dec 2026 00:23:19 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 05:50:18 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">ee07c11f-930e-410f-9e25-6c6df0e66988</guid>
-      <description>Originally published Sun 20 Dec 2026 02:09 IST.
+      <guid isPermaLink="false">bbb38f48-b1cf-4b44-9ef9-04f1a350a319</guid>
+      <description>Originally published Sun 20 Dec 2026 07:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/e1445883-1ac2-4111-a296-39b31e628bb3/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=e1445883-1ac2-4111-a296-39b31e628bb3&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261219-1900-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/eea08361-6d67-4b54-9221-901dda31b200/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=eea08361-6d67-4b54-9221-901dda31b200&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261220-0000-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Sat 21:00): tagesschau 20:00 Uhr, 19.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3667142.html</link>
-      <pubDate>Sun, 20 Dec 2026 00:22:19 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 05:49:18 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">1fbb00d2-b4e6-459c-9981-e9dabb012c6d-SENDUNGSAUDIO</guid>
       <description>Originally published Sat 19 Dec 2026 21:00 IST.
@@ -46,36 +46,38 @@ Gedenken an Todesopfer am zehnten Jahrestag vom Anschlag auf Weihnachtsmarkt am 
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1219/AU-20261219-2026-0200.mp3" length="14658598" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 02:00): Die Nachrichten vom 20.12.2026, 01:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48088.html</link>
-      <pubDate>Sun, 20 Dec 2026 00:21:19 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 07:00): Die Nachrichten vom 20.12.2026, 06:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48096.html</link>
+      <pubDate>Sun, 20 Dec 2026 05:48:18 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">31006aa0-a70a-5ac1-a921-4c60595f2d03</guid>
-      <description>Originally published Sun 20 Dec 2026 02:00 IST.
+      <guid isPermaLink="false">1d524341-cab3-5420-8398-fd0c7dadca46</guid>
+      <description>Originally published Sun 20 Dec 2026 07:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/20/nachrichten_dlf_20261220_0100_e2bf8411.mp3?refId=nachrichten-108" length="5010264" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/20/nachrichten_dlf_20261220_0600_afd2312e.mp3?refId=nachrichten-108" length="5022385" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Ö1 Journal um acht (Sat 14:20): Mittagsjournal (19.12.2026)</title>
       <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-19122026</link>
-      <pubDate>Sun, 20 Dec 2026 00:20:19 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 05:47:18 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">di_oe1_journale_da1_46196dbed92c4ca589e475c3ffe8e092</guid>
       <description>Originally published Sat 19 Dec 2026 14:20 IST.</description>
       <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_46196dbed92c4ca589e475c3ffe8e092.mp3?etag=f61d54dbcf58b121b4773f02384b94cd" length="81206253" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Sat 14:00): The Happy Pod: The gingerbread man that ran away</title>
-      <link>http://www.bbc.co.uk/programmes/p0pv1dyr</link>
-      <pubDate>Sun, 20 Dec 2026 00:19:19 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Sun 06:30): Violent anti-government protests in Israel</title>
+      <link>http://www.bbc.co.uk/programmes/p0pv76lx</link>
+      <pubDate>Sun, 20 Dec 2026 05:46:18 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pv1dyr</guid>
-      <description>Originally published Sat 19 Dec 2026 14:00 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0pv76lx</guid>
+      <description>Originally published Sun 20 Dec 2026 06:30 IST.
 
-&lt;p&gt;Messages from around the world arrive at the school in Missouri from where Jerry the gingerbread man went missing after being put in the oven. He left the children a note. We speak to three of them, plus their teacher.
-Also: the experimental vaccine that has shrunk a woman's lung cancer by more than 90%; Coby the Labrador whose job is to sniff out snakes to protect their habitat; why the Dutch are taking part in a competition to dig up paving stones; and the footballer Danny Namaso and his support for a youth tournament which he hopes will help end a deadly conflict in Cameroon.&lt;/p&gt;&lt;p&gt;Our weekly collection of inspiring, uplifting and happy news from around the world.&lt;/p&gt;&lt;p&gt;Picture: Stock image of a gingerbread man. Credit: Getty Images. &lt;/p&gt;&lt;p&gt;Presenter:  Holly Gibbs. Music composed by Iona Hampson&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv1b2s.mp3" length="12712000" type="audio/mpeg"/>
+&lt;p&gt;Demonstrators in Tel Aviv lit fires and threw stones on a major highway after former Israeli prime minister, Benjamin Netanyahu, urged protestors to bring down the government. Dozens of police were injured and there were many arrests. Also: Romania says it has shot down another suspected Russian drone over its territorial waters in the Black Sea - close to the border with Ukraine. At least six people died in Bangladesh as supporters of the ousted prime minister, Sheikh Hasina, clashed with security forces. A week on from the devastating explosions at a munitions factory in Serbia, the government there is asking for international assistance to help with the investigation. And, the &quot;rags to riches&quot; story of an Afghan refugee who went from working as a child labourer in a fast fashion factory in Pakistan to exhibiting his own clothing line at Paris Fashion Week. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Israeli right-wing protesters rally against the government in Tel Aviv.
+Credit: EPA/Shutterstock&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv76jl.mp3" length="13720000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
