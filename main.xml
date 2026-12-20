@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sun, 20 Dec 2026 16:43:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:24:42 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,71 +13,79 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 17:31): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3668092.html</link>
-      <pubDate>Sun, 20 Dec 2026 16:43:48 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 22:04): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3668322.html</link>
+      <pubDate>Sun, 20 Dec 2026 20:24:42 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">01fc6a08-ad65-4e28-b643-45a06d52e105</guid>
-      <description>Originally published Sun 20 Dec 2026 17:31 IST.
+      <guid isPermaLink="false">42fdaa53-8637-42d0-b42e-b33a1498ac02</guid>
+      <description>Originally published Sun 20 Dec 2026 22:04 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1220/AU-20261220-1631-2000.mp3" length="1941259" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1220/AU-20261220-2103-5900.mp3" length="1693579" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sun 18:09): 11am ET, December 20 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sun 22:09): 3pm ET, December 20 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sun, 20 Dec 2026 16:42:48 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 20:23:42 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">1efaa844-9817-4a13-96a1-2cc56c8b06f6</guid>
-      <description>Originally published Sun 20 Dec 2026 18:09 IST.
+      <guid isPermaLink="false">1c54c542-3d79-48b4-9f20-df5cbe421b4b</guid>
+      <description>Originally published Sun 20 Dec 2026 22:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/78c0bb84-f793-4c81-96f7-4dc6d0aa8de7/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=78c0bb84-f793-4c81-96f7-4dc6d0aa8de7&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261220-1100-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/af67b7d2-fa34-47c1-98e8-a1dc28bd7d85/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=af67b7d2-fa34-47c1-98e8-a1dc28bd7d85&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261220-1500-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Sat 21:00): tagesschau 20:00 Uhr, 19.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3667142.html</link>
-      <pubDate>Sun, 20 Dec 2026 16:41:48 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Sun 21:00): tagesschau 20:00 Uhr, 20.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3668308.html</link>
+      <pubDate>Sun, 20 Dec 2026 20:22:42 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">1fbb00d2-b4e6-459c-9981-e9dabb012c6d-SENDUNGSAUDIO</guid>
-      <description>Originally published Sat 19 Dec 2026 21:00 IST.
+      <guid isPermaLink="false">c7feade6-455c-4b24-9bba-e19ae5bcd638-SENDUNGSAUDIO</guid>
+      <description>Originally published Sun 20 Dec 2026 21:00 IST.
 
-Gedenken an Todesopfer am zehnten Jahrestag vom Anschlag auf Weihnachtsmarkt am Breitscheidplatz in Berlin, Festnahme eines Mannes aus der islamistischen Szene wegen Verstoß gegen Auflagen, Ukrainische Angriffe auf Ziele in Russland, Luigi Mangione wegen Erschießung eines US-Krankenversicherungschefs zu mehr als 35 Jahren Haft verurteilt, PKW kollidiert auf Bahnübergang in Brandenburg mit einem ICE, Niedrig gelegene Skiorte suchen wegen Schneemangel nach Alternativen, Ergebnisse des 14. Spieltags der Fußball-Bundesliga, Auto in Stuttgart aus Stadtbahntunnel geborgen, Das Wetter Hinweis: Die Beiträge zum Thema &quot;Fußball-Bundesliga&quot; dürfen aus rechtlichen Gründen nicht auf tagesschau.de gezeigt werden.</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1219/AU-20261219-2026-0200.mp3" length="14658598" type="audio/mpeg"/>
+Magdeburg gedenkt der Opfer des Weihnachtsmarkt-Anschlags von 2024, US-Geheimdienst vermutet Russland hinter Explosion in serbischer Sprengstofffabrik, Erneut gegenseitige Angriffe zwischen Russland und der Ukraine, Massive Ausschreitungen in Israel gegen neue Regierung von Premierminister Eisenkot, Hunderttausende Anhänger der radikal-islamischen Terrormiliz Hisbollah protestieren in libanesischer Hauptstadt Beirut gegen geplante Entwaffnungen, Handball-EM der Frauen: Deutschland verliert mit 18:28 gegen Frankreich, Ergebnisse des 14. Spieltags der Fußball-Bundesliga, Italienische Kathedrale von L'Aquila 17 Jahren nach Erdbeben wiedereröffnet, Das Wetter Hinweis: Die Berichte zur Handball-EM der Frauen und der Fußball-Bundesliga dürfen aus rechtlichen Gründen nicht auf tagesschau.de gezeigt werden.</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1220/AU-20261220-2027-5100.mp3" length="14854040" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Sun 18:14): Journal um 5 (20.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/journal-um-5-20122026</link>
-      <pubDate>Sun, 20 Dec 2026 16:40:48 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 22:00): Die Nachrichten vom 20.12.2026, 21:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48130.html</link>
+      <pubDate>Sun, 20 Dec 2026 20:21:42 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_fe4781b151f64f388f4e2c40d96cf61a</guid>
-      <description>Originally published Sun 20 Dec 2026 18:14 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_fe4781b151f64f388f4e2c40d96cf61a.mp3?etag=fc51ac749baafb83a2b2ae965e0bad6e" length="13470103" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 18:00): Die Nachrichten vom 20.12.2026, 17:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48122.html</link>
-      <pubDate>Sun, 20 Dec 2026 16:39:48 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">15d2668f-ea76-5c5b-b2f2-93f0c5383770</guid>
-      <description>Originally published Sun 20 Dec 2026 18:00 IST.
+      <guid isPermaLink="false">e3d13aaf-e460-5741-aeca-9709331a258c</guid>
+      <description>Originally published Sun 20 Dec 2026 22:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/20/nachrichten_dlf_20261220_1700_022e6d14.mp3?refId=nachrichten-108" length="4951750" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/20/nachrichten_dlf_20261220_2100_bd0a27a8.mp3?refId=nachrichten-108" length="5005667" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Sun 06:30): Violent anti-government protests in Israel</title>
-      <link>http://www.bbc.co.uk/programmes/p0pv76lx</link>
-      <pubDate>Sun, 20 Dec 2026 16:38:48 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Sun 19:21): Abendjournal um 18 (20.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-20122026</link>
+      <pubDate>Sun, 20 Dec 2026 20:20:42 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">di_oe1_journale_da1_4f0d0a43fdf24f2c9d805f539f565ef3</guid>
+      <description>Originally published Sun 20 Dec 2026 19:21 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_4f0d0a43fdf24f2c9d805f539f565ef3.mp3?etag=dea574cb93d7309b85fe9539c637d7ec" length="22127974" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Sun 19:40): Das wichtigste am Sonntagabend</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/das-wichtigste-am-sonntagabend-7/2125336</link>
+      <pubDate>Sun, 20 Dec 2026 20:19:42 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pv76lx</guid>
-      <description>Originally published Sun 20 Dec 2026 06:30 IST.
+      <guid isPermaLink="false">6ac93df1-db53-4663-8828-036a576c2c69</guid>
+      <description>Originally published Sun 20 Dec 2026 19:40 IST.
 
-&lt;p&gt;Demonstrators in Tel Aviv lit fires and threw stones on a major highway after former Israeli prime minister, Benjamin Netanyahu, urged protestors to bring down the government. Dozens of police were injured and there were many arrests. Also: Romania says it has shot down another suspected Russian drone over its territorial waters in the Black Sea - close to the border with Ukraine. At least six people died in Bangladesh as supporters of the ousted prime minister, Sheikh Hasina, clashed with security forces. A week on from the devastating explosions at a munitions factory in Serbia, the government there is asking for international assistance to help with the investigation. And, the &quot;rags to riches&quot; story of an Afghan refugee who went from working as a child labourer in a fast fashion factory in Pakistan to exhibiting his own clothing line at Paris Fashion Week. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
-Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Israeli right-wing protesters rally against the government in Tel Aviv.
-Credit: EPA/Shutterstock&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv76jl.mp3" length="13720000" type="audio/mpeg"/>
+Bundesverkehrsminister Bilger will Ticketschranken an Bahnhöfen testen. Außerdem reagiert die serbische Regierung verhalten nach einem US-Bericht, wonach die verheerende Explosionsserie vor einer Woche von Russland angezettelt wurde.</description>
+      <enclosure url="https://media.neuland.br.de/file/2125336/c/feed/das-wichtigste-am-sonntagabend-7.mp3" length="14502957" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[EN|In-Depth] BBC Global News Podcast (Sun 22:00): The Global Story: Why the US is betting on a controversial cancer test</title>
+      <link>http://www.bbc.co.uk/programmes/p0ptys9j</link>
+      <pubDate>Sun, 20 Dec 2026 20:18:42 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
+      <guid isPermaLink="false">urn:bbc:podcast:p0ptys9j</guid>
+      <description>Originally published Sun 20 Dec 2026 22:00 IST.
+
+&lt;p&gt;Imagine being able to detect dozens of types of cancer with a single blood test, potentially before you even have symptoms. That is the promise of Galleri, a test developed by the American company Grail. This week, it received approval from US regulators, a decision that could pave the way for wider use and insurance coverage. But there’s a catch - a major clinical trial in England, involving more than 100,000 people, failed to meet its primary goal. So why has the US given Galleri the green light when the National Health Service remains unconvinced? We hear from British medical journalist Dr Deborah Cohen, who reported on the NHS trial for the BBC, and Wall Street Journal biotech reporter Xavier Martinez. Asma also speaks with Sir Harpal Kumar, a senior executive at Grail, who argues that the test could help detect cancers for which there are currently no routine screening options. But with a price tag of nearly $800, questions remain about its accuracy, its potential costs to the healthcare system and whether it can ultimately save lives. (Photo: The Galleri blood test was approved by the Food and Drug Administration in the US this week. The company behind the test, US-based Grail, says the test can detect 100 types of cancer. The Global Story brings clarity to politics, business and foreign policy in a time of connection and disruption. For more episodes, just search 'The Global Story' wherever you get your BBC Podcasts.&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptyrtw.mp3" length="13408000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
