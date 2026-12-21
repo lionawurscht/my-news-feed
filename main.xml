@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:47:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:33:01 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,54 +13,32 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Mon 06:00): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3668536.html</link>
-      <pubDate>Mon, 21 Dec 2026 06:47:14 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Mon 15:37): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3669748.html</link>
+      <pubDate>Mon, 21 Dec 2026 16:33:01 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">a4a1e566-c397-4aca-9a3e-53468fcc1ebb</guid>
-      <description>Originally published Mon 21 Dec 2026 06:00 IST.
+      <guid isPermaLink="false">3d9782a8-b401-44ab-9bb3-e411173d4846</guid>
+      <description>Originally published Mon 21 Dec 2026 15:37 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1221/AU-20261221-0500-2100.mp3" length="2290722" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1221/AU-20261221-1437-1400.mp3" length="2387467" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Mon 08:11): 1am ET, December 21 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Mon 18:09): 11am ET, December 21 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Mon, 21 Dec 2026 06:46:14 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 16:32:01 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">825a45a2-652a-4f6a-8903-825fdda45ef0</guid>
-      <description>Originally published Mon 21 Dec 2026 08:11 IST.
+      <guid isPermaLink="false">1223f0f4-4793-4ff9-9395-1c6756e785d6</guid>
+      <description>Originally published Mon 21 Dec 2026 18:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/325d0551-a2fa-4850-8e37-e230d9a105b2/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=325d0551-a2fa-4850-8e37-e230d9a105b2&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261221-0100-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[HE|Overview] חדשון בעברית קלה (Mon 07:00): חדשון בעברית קלה (21/12/2026)</title>
-      <link>https://hadshon.education.gov.il/</link>
-      <pubDate>Mon, 21 Dec 2026 06:45:14 +0000</pubDate>
-      <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">https://tum-files.education.gov.il/hadshon/2026/12/21-12-26.m4a</guid>
-      <description>Originally published Mon 21 Dec 2026 07:00 IST.
-
-• דלג ל
-• משרד החינוך
-• רה&quot;מ אַיזנקוֹט יָטוּס הלַילָה לארה&quot;ב לִקרַאת פְּגִישָתוֹ הרִאשוֹנָה עִם הנשׂיא טראמפּ בּפְלוֹרִידָה, ולאַחַר מִכֵּן יַחזוֹר לישׂראל
-• לִקרַאת הנְסִיעָה נִפגַש אַיזנקוֹט אֶמש עִם הנשׂיא הרצוֹג ועִדכֵּן אותו בּנוֹשׂאִים מְדִינִיִים ובִיטחוֹנִיִים
-• שַׂר הבִּיטָחוֹן אֲבִיגדוֹר לִיבֶּרמַן אָמר לרָאשֵי מוֹעֶצֶת השָלוֹם כי יֵש לפָרֵק את חַמאס מִנִשקוֹ תוך שְלוֹשָה חוֹדָשים, ואִם הדָבר לא יַצלִיחַ – ישׂראל תִפעַל בּכָל האֶמצָעִים שֶיֵש לה
-• עִימוּתִים אַלימים אֶמֶש בֵּין פַלסטִינים למִתנַחֲלים בּאֵזוֹר שְכֶם
-• ליַד בֵּיתוֹ של השַׂר לבִיטחוֹן פְּנים יָאיר גוֹלן בּרֹאש העַיִן שָׂרפוּ אֶמֶש מַפגִינים אַלִימים עֵץ דֶקֶל, וגם חָסמוּ נַהַג אוֹטוֹבּוּס עַרבי שֶעָבַר בּאֵזוֹר וקִילְלוּ אוֹתוֹ
-• בּעִקבוֹת האַלִימוּת נֶגֶד נַהָגִים בּתַחבּוּרָה הצִיבּוּרִית: המְאַבטְחִים יוּחְזרוּ לאוֹטוֹבּוּסים
-• אִיריס חַיִים: &quot;חַמאס רוֹאֶה את הפִּילוּג בָּעָם ומְתַכנֵן את 7/10 הַבָּא&quot;
-• התַחֲזית: עלִייה קַלה נוֹסֶפֶת בּטמפּרטוּרוֹת
-• אִם יש לכם תְגוּבוֹת, הֶעָרוֹת והַצָעוֹת לחַדשוֹן - נִשׂמַח לִשמוֹעַ מִכֶּם!
-• צבא ובטחון</description>
-      <enclosure url="https://tum-files.education.gov.il/hadshon/2026/12/21-12-26.m4a" length="1513816" type="audio/mp4"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/14d44323-13c4-4bf6-926a-f75372743592/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=14d44323-13c4-4bf6-926a-f75372743592&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261221-1100-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Sun 21:00): tagesschau 20:00 Uhr, 20.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3668308.html</link>
-      <pubDate>Mon, 21 Dec 2026 06:44:14 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
+      <pubDate>Mon, 21 Dec 2026 16:31:01 +0000</pubDate>
+      <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">c7feade6-455c-4b24-9bba-e19ae5bcd638-SENDUNGSAUDIO</guid>
       <description>Originally published Sun 20 Dec 2026 21:00 IST.
 
@@ -68,30 +46,30 @@ Magdeburg gedenkt der Opfer des Weihnachtsmarkt-Anschlags von 2024, US-Geheimdie
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1220/AU-20261220-2027-5100.mp3" length="14854040" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Mon 08:44): Morgenjournal um 7 (21.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-7-21122026</link>
-      <pubDate>Mon, 21 Dec 2026 06:43:14 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_e9979056df5347549daa988129c5e18c</guid>
-      <description>Originally published Mon 21 Dec 2026 08:44 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_e9979056df5347549daa988129c5e18c.mp3?etag=a347472e87f8c48c7cb32a882d200ff3" length="48129822" type="audio/mpeg"/>
+      <title>[DE|Primary] Ö1 Journal um acht (Mon 18:15): Journal um 5 (21.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/journal-um-5-21122026</link>
+      <pubDate>Mon, 21 Dec 2026 16:30:01 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
+      <guid isPermaLink="false">di_oe1_journale_da1_4df6f5c989e64a66a63aae39443ed67d</guid>
+      <description>Originally published Mon 21 Dec 2026 18:15 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_4df6f5c989e64a66a63aae39443ed67d.mp3?etag=e49affde0b67bb834e0fabbb8d382ddf" length="13370932" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Mon 08:30): Die Nachrichten vom 21.12.2026, 07:30 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48148.html</link>
-      <pubDate>Mon, 21 Dec 2026 06:42:14 +0000</pubDate>
-      <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">e8a36bf1-f331-5eef-88ce-e549dc363a32</guid>
-      <description>Originally published Mon 21 Dec 2026 08:30 IST.
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Mon 18:00): Die Nachrichten vom 21.12.2026, 17:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48174.html</link>
+      <pubDate>Mon, 21 Dec 2026 16:29:01 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">c07a3a8a-69bf-56a5-9a33-6eacac77efd9</guid>
+      <description>Originally published Mon 21 Dec 2026 18:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/21/nachrichten_dlf_20261221_0730_d74aee7f.mp3?refId=nachrichten-108" length="4925837" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/21/nachrichten_dlf_20261221_1700_ba54f9a4.mp3?refId=nachrichten-108" length="9524641" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Local] BR24 Thema des Tages (Bayern) (Sun 19:40): Das wichtigste am Sonntagabend</title>
       <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/das-wichtigste-am-sonntagabend-7/2125336</link>
-      <pubDate>Mon, 21 Dec 2026 06:41:14 +0000</pubDate>
-      <itunes:episode>7</itunes:episode>
+      <pubDate>Mon, 21 Dec 2026 16:28:01 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">6ac93df1-db53-4663-8828-036a576c2c69</guid>
       <description>Originally published Sun 20 Dec 2026 19:40 IST.
 
@@ -101,8 +79,8 @@ Bundesverkehrsminister Bilger will Ticketschranken an Bahnhöfen testen. Außerd
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Mon 07:22): Lebanon's PM pleads for unity after Hezbollah rally</title>
       <link>http://www.bbc.co.uk/programmes/p0pvbfqg</link>
-      <pubDate>Mon, 21 Dec 2026 06:40:14 +0000</pubDate>
-      <itunes:episode>8</itunes:episode>
+      <pubDate>Mon, 21 Dec 2026 16:27:01 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pvbfqg</guid>
       <description>Originally published Mon 21 Dec 2026 07:22 IST.
 
