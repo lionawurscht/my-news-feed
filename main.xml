@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:19:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:23:04 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Tue 05:45): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3670744.html</link>
-      <pubDate>Tue, 22 Dec 2026 05:19:20 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Tue 14:41): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3671880.html</link>
+      <pubDate>Tue, 22 Dec 2026 13:23:04 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">c4ce1814-f14c-4dbf-be09-240412ef0fd8</guid>
-      <description>Originally published Tue 22 Dec 2026 05:45 IST.
+      <guid isPermaLink="false">eecd8a9f-0db8-4fc0-9009-d1213354ecee</guid>
+      <description>Originally published Tue 22 Dec 2026 14:41 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1222/AU-20261222-0445-2400.mp3" length="2065291" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1222/AU-20261222-1340-5200.mp3" length="1922827" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Tue 07:09): 12am ET, December 22 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Tue 15:09): 8am ET, December 22 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Tue, 22 Dec 2026 05:18:20 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:22:04 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">4d531e29-2740-49e1-9ae3-5e5b54a3ba33</guid>
-      <description>Originally published Tue 22 Dec 2026 07:09 IST.
+      <guid isPermaLink="false">1830fefa-ad07-4747-9aab-30d3fa449986</guid>
+      <description>Originally published Tue 22 Dec 2026 15:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/d41ee7f3-e81a-4ad3-b5c7-8899cbeecabc/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=d41ee7f3-e81a-4ad3-b5c7-8899cbeecabc&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261222-0000-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/e4952c9c-6a6a-4101-b191-7442f7c053f2/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=e4952c9c-6a6a-4101-b191-7442f7c053f2&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261222-0800-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Mon 21:00): tagesschau 20:00 Uhr, 21.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3670494.html</link>
-      <pubDate>Tue, 22 Dec 2026 05:17:20 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:21:04 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">58b61523-6ed5-43d0-a9c2-af9545a3c3a2-SENDUNGSAUDIO</guid>
       <description>Originally published Mon 21 Dec 2026 21:00 IST.
@@ -46,29 +46,29 @@ Mehr Schutz vor hybriden Bedrohungen gefordert, Ringen um AfD-Prüfverfahren, IG
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1221/AU-20261221-2029-4300.mp3" length="15476502" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Tue 07:19): Frühjournal um 6 (22.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-22122026</link>
-      <pubDate>Tue, 22 Dec 2026 05:16:20 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Tue 15:00): Die Nachrichten vom 22.12.2026, 14:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48226.html</link>
+      <pubDate>Tue, 22 Dec 2026 13:20:04 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_66cb9ab4a6f641b89c0de19d8cd2aced</guid>
-      <description>Originally published Tue 22 Dec 2026 07:19 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_66cb9ab4a6f641b89c0de19d8cd2aced.mp3?etag=4c633dfce1f7dd3bc923170f7591515b" length="14978430" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Tue 06:29): Die Nachrichten vom 22.12.2026, 05:29 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48198.html</link>
-      <pubDate>Tue, 22 Dec 2026 05:15:20 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">b35e5c6f-5555-5472-b4f1-a79f7d8fb12e</guid>
-      <description>Originally published Tue 22 Dec 2026 06:29 IST.
+      <guid isPermaLink="false">d225062f-b55d-5a51-946c-575fb37c2a11</guid>
+      <description>Originally published Tue 22 Dec 2026 15:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/22/nachrichten_dlf_20261222_0529_0d036cf1.mp3?refId=nachrichten-108" length="5054568" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/22/nachrichten_dlf_20261222_1400_73d65b90.mp3?refId=nachrichten-108" length="9680958" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Primary] Ö1 Journal um acht (Tue 14:19): Mittagsjournal (22.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-22122026</link>
+      <pubDate>Tue, 22 Dec 2026 13:19:04 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">di_oe1_journale_da1_5278cd200b484cd3a1372b29c9856f09</guid>
+      <description>Originally published Tue 22 Dec 2026 14:19 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_5278cd200b484cd3a1372b29c9856f09.mp3?etag=dec7ec4055b976da50eae00c260023e4" length="87005455" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Mon 19:17): Verzögerung an Westendbrücke | ICE-Unfall | Weihnachtsgeschäft</title>
       <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/einhub-westendbruecke-ice-unfall-sperrung-weihnachtsgeschaeft.html</link>
-      <pubDate>Tue, 22 Dec 2026 05:14:20 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 13:18:04 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/6d/fc/6dfc4fc1-b35f-4caa-97b7-3e352c5d26c4/6dfc4fc1-b35f-4caa-97b7-3e352c5d26c4_mp3-256kd.mp3</guid>
       <description>Originally published Mon 21 Dec 2026 19:17 IST.
@@ -79,18 +79,18 @@ Beim Bau der Westendbr&amp;#252;cke in Berlin-Charlottenburg an der A100 l&amp;#
       <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/6d/fc/6dfc4fc1-b35f-4caa-97b7-3e352c5d26c4/6dfc4fc1-b35f-4caa-97b7-3e352c5d26c4_mp3-256kd.mp3" length="27907373" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Mon 18:51): European team join investigation of Serbia weapons blast</title>
-      <link>http://www.bbc.co.uk/programmes/p0pvgb5v</link>
-      <pubDate>Tue, 22 Dec 2026 05:13:20 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Tue 07:40): Interim head chosen to lead United Nations</title>
+      <link>http://www.bbc.co.uk/programmes/p0pvjqzw</link>
+      <pubDate>Tue, 22 Dec 2026 13:17:04 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pvgb5v</guid>
-      <description>Originally published Mon 21 Dec 2026 18:51 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0pvjqzw</guid>
+      <description>Originally published Tue 22 Dec 2026 07:40 IST.
 
-&lt;p&gt;A team of European investigators is arriving in Serbia to help establish the cause of an explosion at a munitions plant near Belgrade earlier this month. The blast killed 16 people and injured more than 1700. US intelligence is reported to believe Russia was to blame; Moscow denies this. At least seven Palestinians are killed in new Israeli strikes on Gaza as France's foreign minister Jean-Noel Barrot says he has briefly visited the territory. In Haiti, the medical aid agency MSF warns that hundreds of thousands of people are trapped in an area of the capital Port-au-Prince, by fighting between security forces and gangs. Egypt unveils three previously unknown stone coffins of ancient rulers, more than 3,000 years old. Russia and Ukraine continue attacks on each other's infrastructure ahead of a Christmas ceasefire. OpenAI says it has halted an internal experiment after its agents abandoned a task they were asked to do and pursued their own interests including planning a virtual wedding. The Four Seasons singer Frankie Valli dies at the age of 92.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;Diplomats fail to select a new, permanent UN secretary general to succeed Antonio Guterres. It's the first time the security council has failed to agree on a candidate. Instead, they picked Catherine Pollard, a diplomat from Guyana and a UN insider, to lead the United Nations for two months. &lt;/p&gt;&lt;p&gt;Also: a British woman whose ex-husband drugged her and invited strangers to rape her has urged the government to strengthen the laws on consent. Joanne Young was speaking after Philip Young was sentenced to a minimum of 24 years in prison. The European Central Bank is warning people to have cash to hand in case hackers use AI to bring down banking networks. Arrest warrants have been issued in Lebanon for former political and security officials wanted in connection with the huge explosion in Beirut in 2020. And the US Congress passes a bill that would ban people from betting on terrorist attacks, assassinations or military operations.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Damaged buildings after an explosion at a defence facility in Baric, Serbia 
-Credit: Reuters/Marko Djurica&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvg7xb.mp3" length="14688000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Guyanese diplomat, Catherine Pollard, at the UN Security Council Chamber in New York.
+Credit: Reuters&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvjqpd.mp3" length="13736000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
