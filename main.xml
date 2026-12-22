@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:24:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:19:20 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Mon 22:08): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3670512.html</link>
-      <pubDate>Mon, 21 Dec 2026 23:24:59 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Tue 05:45): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3670744.html</link>
+      <pubDate>Tue, 22 Dec 2026 05:19:20 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">2f1d0ca9-df56-4b41-a4f0-a02183f8cffc</guid>
-      <description>Originally published Mon 21 Dec 2026 22:08 IST.
+      <guid isPermaLink="false">c4ce1814-f14c-4dbf-be09-240412ef0fd8</guid>
+      <description>Originally published Tue 22 Dec 2026 05:45 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1221/AU-20261221-2108-0700.mp3" length="2135947" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1222/AU-20261222-0445-2400.mp3" length="2065291" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Tue 01:09): 6pm ET, December 21 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Tue 07:09): 12am ET, December 22 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Mon, 21 Dec 2026 23:23:59 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 05:18:20 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">4f7b2abc-db55-4955-8683-519c77a743c2</guid>
-      <description>Originally published Tue 22 Dec 2026 01:09 IST.
+      <guid isPermaLink="false">4d531e29-2740-49e1-9ae3-5e5b54a3ba33</guid>
+      <description>Originally published Tue 22 Dec 2026 07:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/8a2342ec-9c7f-4988-8a8f-31457ccc5d59/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=8a2342ec-9c7f-4988-8a8f-31457ccc5d59&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261221-1800-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/d41ee7f3-e81a-4ad3-b5c7-8899cbeecabc/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=d41ee7f3-e81a-4ad3-b5c7-8899cbeecabc&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261222-0000-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Mon 21:00): tagesschau 20:00 Uhr, 21.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3670494.html</link>
-      <pubDate>Mon, 21 Dec 2026 23:22:59 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 05:17:20 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">58b61523-6ed5-43d0-a9c2-af9545a3c3a2-SENDUNGSAUDIO</guid>
       <description>Originally published Mon 21 Dec 2026 21:00 IST.
@@ -46,29 +46,29 @@ Mehr Schutz vor hybriden Bedrohungen gefordert, Ringen um AfD-Prüfverfahren, IG
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1221/AU-20261221-2029-4300.mp3" length="15476502" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Tue 01:00): Die Nachrichten vom 22.12.2026, 00:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48186.html</link>
-      <pubDate>Mon, 21 Dec 2026 23:21:59 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Tue 07:19): Frühjournal um 6 (22.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-22122026</link>
+      <pubDate>Tue, 22 Dec 2026 05:16:20 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">d098c918-7338-5bb0-9205-48f2d595f67c</guid>
-      <description>Originally published Tue 22 Dec 2026 01:00 IST.
-
-Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/22/nachrichten_dlf_20261222_0000_f4d550ea.mp3?refId=nachrichten-108" length="5002323" type="audio/mpeg"/>
+      <guid isPermaLink="false">di_oe1_journale_da1_66cb9ab4a6f641b89c0de19d8cd2aced</guid>
+      <description>Originally published Tue 22 Dec 2026 07:19 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_66cb9ab4a6f641b89c0de19d8cd2aced.mp3?etag=4c633dfce1f7dd3bc923170f7591515b" length="14978430" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Mon 19:33): Abendjournal um 18 (21.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-21122026</link>
-      <pubDate>Mon, 21 Dec 2026 23:20:59 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Tue 06:29): Die Nachrichten vom 22.12.2026, 05:29 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48198.html</link>
+      <pubDate>Tue, 22 Dec 2026 05:15:20 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_9a80fd0659c1401788cbcac7407379b5</guid>
-      <description>Originally published Mon 21 Dec 2026 19:33 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_9a80fd0659c1401788cbcac7407379b5.mp3?etag=d885d2ede9fae493d6f6535e276641f0" length="36438014" type="audio/mpeg"/>
+      <guid isPermaLink="false">b35e5c6f-5555-5472-b4f1-a79f7d8fb12e</guid>
+      <description>Originally published Tue 22 Dec 2026 06:29 IST.
+
+Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/22/nachrichten_dlf_20261222_0529_0d036cf1.mp3?refId=nachrichten-108" length="5054568" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Mon 19:17): Verzögerung an Westendbrücke | ICE-Unfall | Weihnachtsgeschäft</title>
       <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/einhub-westendbruecke-ice-unfall-sperrung-weihnachtsgeschaeft.html</link>
-      <pubDate>Mon, 21 Dec 2026 23:19:59 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 05:14:20 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/6d/fc/6dfc4fc1-b35f-4caa-97b7-3e352c5d26c4/6dfc4fc1-b35f-4caa-97b7-3e352c5d26c4_mp3-256kd.mp3</guid>
       <description>Originally published Mon 21 Dec 2026 19:17 IST.
@@ -81,7 +81,7 @@ Beim Bau der Westendbr&amp;#252;cke in Berlin-Charlottenburg an der A100 l&amp;#
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Mon 18:51): European team join investigation of Serbia weapons blast</title>
       <link>http://www.bbc.co.uk/programmes/p0pvgb5v</link>
-      <pubDate>Mon, 21 Dec 2026 23:18:59 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 05:13:20 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pvgb5v</guid>
       <description>Originally published Mon 21 Dec 2026 18:51 IST.
