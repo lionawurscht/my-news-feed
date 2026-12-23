@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:58:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:57:05 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,32 +13,54 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Tue 22:26): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3672896.html</link>
-      <pubDate>Wed, 23 Dec 2026 00:58:13 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Wed 06:01): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3673134.html</link>
+      <pubDate>Wed, 23 Dec 2026 06:57:05 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">53e9439b-9c9a-4c69-800b-4a70411877e6</guid>
-      <description>Originally published Tue 22 Dec 2026 22:26 IST.
+      <guid isPermaLink="false">32875f85-c740-401b-87cd-d1096db7055f</guid>
+      <description>Originally published Wed 23 Dec 2026 06:01 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1222/AU-20261222-2126-3700.mp3" length="2114827" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1223/AU-20261223-0500-5200.mp3" length="2309925" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Wed 02:10): 7pm ET, December 22 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Wed 08:10): 1am ET, December 23 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Wed, 23 Dec 2026 00:57:13 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 06:56:05 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">38eed56f-46c8-4964-a888-80660aefd22d</guid>
-      <description>Originally published Wed 23 Dec 2026 02:10 IST.
+      <guid isPermaLink="false">ee195447-877f-4a00-9c06-3fe07107e1b7</guid>
+      <description>Originally published Wed 23 Dec 2026 08:10 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/5da6650a-1734-4c3e-b48d-9e04c616c819/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=5da6650a-1734-4c3e-b48d-9e04c616c819&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261222-1900-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/ee788fab-d517-477a-bb08-5680fbaa7adc/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=ee788fab-d517-477a-bb08-5680fbaa7adc&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261223-0100-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[HE|Overview] חדשון בעברית קלה (Wed 07:00): חדשון בעברית קלה (23/12/2026)</title>
+      <link>https://hadshon.education.gov.il/</link>
+      <pubDate>Wed, 23 Dec 2026 06:55:05 +0000</pubDate>
+      <itunes:episode>3</itunes:episode>
+      <guid isPermaLink="false">https://tum-files.education.gov.il/hadshon/2026/12/23-12-26.m4a</guid>
+      <description>Originally published Wed 23 Dec 2026 07:00 IST.
+
+• דלג ל
+• משרד החינוך
+• רה&quot;מ אַיזנקוֹט ונשיא ארה&quot;ב טראמפּ נִפגְשוּ הלַילָה בּמַאר-א-לַאגוֹ בּפְלוֹרִידָה. הפְּגישָה נִמשְכָה כּשָעה וחֵצי, ואַחֲרֶיהָ הִמרִיא רה&quot;מ חֲזָרה לישׂראל
+• רה&quot;מ אַיזנקוֹט אמר אַחרֵי הפּגישה כי ישׂראל תִמנַע מאִירַאן לפַתֵחַ נֶשֶק לא-קוֹנוֶונצִיוֹנָלִי. הוא סִיכֵּם עִם הנשׂיא טראמפּ להָקִים צֶוֶות אֶסטְרָטֵגי משוּתָף בּנוֹשֵׂא אִיראן
+• ההוֹרָאָה של נתניהו לגַבֵּי תְקִיפָה בּאִירַאן: הרַמַטכַּ&quot;ל זָמיר אָמר לשַׂר הבִּיטָחון לִיבֶּרמן בּפגִישָתם הרִאשוֹנה (ב-11 בּדֶצמבּר) שֶהוּא אֵינוֹ מַמלִיץ על תְקִיפָה ישׂראֵלית בּאִירַאן, מִפּנֵי שֶאֵין לכָך אִישוּר של הקַבִּינֶט והאָמֵריקָנים אֵינָם שוּתָפים למַהֲלָך. ליבּרמן אמר לו להִתעַלֵם מההוֹרָאָה של נתניהו, אך לא עִדכֵּן בּכָך את רה&quot;מ אַיזנקוֹט
+• היוֹעֶצת המִשפָּטית למֶמשָלה גַלִי בַּהרַב-מִיארָה והנשׂיא יצחק הרצוֹג נִפגשוּ אתמול לָדוּן בּאֶפשרוּיוֹת לסִיוּם מִשפָּטוֹ של רה&quot;מ לשֶעָבַר בּנימין נתניהו. הפּגישה נֶעֶרכָה בּעִקבוֹת הַעֲרָכַת השוֹפטִים לִפנֵי כּחוֹדֶש שֶהסִיכּוּיִים להַרשָעָה בּמִשפָּט נְמוּכים. היוֹם תכַנֵס היוֹעַמ&quot;שית את צֶוֶות התוֹבעִים כּדֵי לגַבֵּש את העֶמדָה שֶתוּצַג לבֵית המִשפָּט
+• בּכּנֶסֶת הִתקַיֵים כֶּנֶס להֲקָמַת השְדוּלָה למַעַן פְּצוּעֵי צַה&quot;ל ונִפגעֵי הֶלֶם קְרָב, בּיוֹזמַת חָבֵר הכּנֶסת מֹשֶה פֵייגלֵין
+• השַׂחקָן והבַּמַאי זוֹכֵה האוֹסקַר קְלִינְט אִיסטְווּד הָלַך לעוֹלָמוֹ בּגִיל 96
+• מַה תִהיֶה מִילַת השָנה של האָקָדֵמיָה ללָשוֹן העִברִית? אתם מוּזמָנים להַצבִּיעַ!
+• התַחֲזית: הִתחַמְמוּת נוֹסֶפֶת
+• אִם יש לכם תְגוּבוֹת, הֶעָרוֹת והַצָעוֹת לחַדשוֹן - נִשׂמַח לִשמוֹעַ מִכֶּם!
+• צבא ובטחון</description>
+      <enclosure url="https://tum-files.education.gov.il/hadshon/2026/12/23-12-26.m4a" length="2201733" type="audio/mp4"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Tue 21:00): tagesschau 20:00 Uhr, 22.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3672846.html</link>
-      <pubDate>Wed, 23 Dec 2026 00:56:13 +0000</pubDate>
-      <itunes:episode>3</itunes:episode>
+      <pubDate>Wed, 23 Dec 2026 06:54:05 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
       <guid isPermaLink="false">9dac9752-85db-49f1-a899-a39de16f8122-SENDUNGSAUDIO</guid>
       <description>Originally published Tue 22 Dec 2026 21:00 IST.
 
@@ -46,30 +68,30 @@ Anschlag auf Rüstungsfirma in Südbaden vereitelt, Verfassungsgericht weist Bes
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1222/AU-20261222-2027-0900.mp3" length="15221142" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Wed 02:00): Die Nachrichten vom 23.12.2026, 01:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48246.html</link>
-      <pubDate>Wed, 23 Dec 2026 00:55:13 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">b5aa432d-587e-5789-84b3-9c3b83237ab2</guid>
-      <description>Originally published Wed 23 Dec 2026 02:00 IST.
-
-Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/23/nachrichten_dlf_20261223_0100_12329921.mp3?refId=nachrichten-108" length="4996472" type="audio/mpeg"/>
+      <title>[DE|Primary] Ö1 Journal um acht (Wed 08:44): Morgenjournal um 7 (23.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-7-23122026</link>
+      <pubDate>Wed, 23 Dec 2026 06:53:05 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">di_oe1_journale_da1_6db246866000402cb06589f358fb2f2c</guid>
+      <description>Originally published Wed 23 Dec 2026 08:44 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_6db246866000402cb06589f358fb2f2c.mp3?etag=15d9d6fb44d9c5c32c223889cfdc5749" length="48189209" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Tue 19:34): Abendjournal um 18 (22.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-22122026</link>
-      <pubDate>Wed, 23 Dec 2026 00:54:13 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_032b4002579e466b83030f126c894526</guid>
-      <description>Originally published Tue 22 Dec 2026 19:34 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_032b4002579e466b83030f126c894526.mp3?etag=79a726cc67c0393e54cb94a595d9b5a4" length="36462807" type="audio/mpeg"/>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Wed 08:30): Die Nachrichten vom 23.12.2026, 07:30 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48264.html</link>
+      <pubDate>Wed, 23 Dec 2026 06:52:05 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
+      <guid isPermaLink="false">35cf22f7-14ef-5be1-9be1-e75f9629bc1b</guid>
+      <description>Originally published Wed 23 Dec 2026 08:30 IST.
+
+Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/23/nachrichten_dlf_20261223_0730_6797a7ab.mp3?refId=nachrichten-108" length="4974738" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Wed 19:17): Cybersicherheit | Städtebauförderung | Reiseverkehr</title>
       <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/reiseverkehr-cybersicherheit-staedtebaufoerderung-angriff-cottbu.html</link>
-      <pubDate>Wed, 23 Dec 2026 00:53:13 +0000</pubDate>
-      <itunes:episode>6</itunes:episode>
+      <pubDate>Wed, 23 Dec 2026 06:51:05 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
       <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/a0/e0/a0e0fb7e-deda-4a62-9ac5-5c08f4e18502/a0e0fb7e-deda-4a62-9ac5-5c08f4e18502_mp3-256kd.mp3</guid>
       <description>Originally published Wed 23 Dec 2026 19:17 IST.
 
@@ -78,19 +100,18 @@ Der Flughafen BER erwartet um die Weihnachtstage &amp;#252;ber 800.000 Passagier
       <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/a0/e0/a0e0fb7e-deda-4a62-9ac5-5c08f4e18502/a0e0fb7e-deda-4a62-9ac5-5c08f4e18502_mp3-256kd.mp3" length="30534665" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Tue 19:29): US Congress passes export controls on AI chips</title>
-      <link>http://www.bbc.co.uk/programmes/p0pvphsm</link>
-      <pubDate>Wed, 23 Dec 2026 00:52:13 +0000</pubDate>
-      <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pvphsm</guid>
-      <description>Originally published Tue 22 Dec 2026 19:29 IST.
+      <title>[EN|In-Depth] BBC Global News Podcast (Wed 08:07): Clint Eastwood dies aged 96</title>
+      <link>http://www.bbc.co.uk/programmes/p0pvrdtr</link>
+      <pubDate>Wed, 23 Dec 2026 06:50:05 +0000</pubDate>
+      <itunes:episode>8</itunes:episode>
+      <guid isPermaLink="false">urn:bbc:podcast:p0pvrdtr</guid>
+      <description>Originally published Wed 23 Dec 2026 08:07 IST.
 
-&lt;p&gt;The European Union, Japan and China have criticised US legislation that would impose new restrictions on the export of advanced AI chips -- including those made outside America. It is unclear whether Donald Trump will sign it into law. Gadi Eisenkot is on his way to meet Trump in the US despite big demonstrations at home by supporters of his predecessor - Benjamin Netanyahu. The BBC investigates Ukraine's conscription crisis, seizing any service-age men they can find. We have a special report on the Iranian regime's crackdown against protestors as men, women and children remain on death row. And archaeologists uncover a mosaic in Northern Greece that dates back to the fourth century BC.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;One of the greats of Hollywood, the actor and director Clint Eastwood, has died at the age of 96. In a statement, his representative said he'd died peacefully at his ranch at Carmel in California. He won four Oscars for his work behind the camera, directing and producing the films Unforgiven and Million Dollar Baby.&lt;/p&gt;&lt;p&gt;Also: Space X has completed a double catch of both the booster and upper stage of its giant Starship rocket - a big step towards a fully reusable spacecraft. Russia has launched a ferocious missile and drone attack on Ukraine hours before the first Christmas ceasefire comes into force. Six members of the medical team treating Diego Maradona have been found guilty of contributing to his death in 2020. And marine researchers say a killer whale that swallowed an Atlantic bluefin tuna has given them a new insight into its diet. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
-Photo: Semiconductor chips are seen on a circuit board of a computer
-Credit: REUTERS/Florence Lo&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvph43.mp3" length="14560000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Clint Eastwood at the New York premiere of Jersey Boys in 2014.
+Credit: Reuters/Andrew Kelly&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvr2y5.mp3" length="12784000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
