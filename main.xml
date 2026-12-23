@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:40:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:24:34 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,83 +13,84 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Wed 15:30): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3674546.html</link>
-      <pubDate>Wed, 23 Dec 2026 14:40:21 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Wed 19:43): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3675170.html</link>
+      <pubDate>Wed, 23 Dec 2026 20:24:34 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">9792ecd7-dd71-4332-861e-b148c50e833b</guid>
-      <description>Originally published Wed 23 Dec 2026 15:30 IST.
+      <guid isPermaLink="false">0b16a495-73c5-4dac-8807-bfb7fcd288ce</guid>
+      <description>Originally published Wed 23 Dec 2026 19:43 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1223/AU-20261223-1430-4500.mp3" length="2046859" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1223/AU-20261223-1842-5400.mp3" length="1836811" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Wed 16:11): 9am ET, December 23 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Wed 22:09): 3pm ET, December 23 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Wed, 23 Dec 2026 14:39:21 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:23:34 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">40e0ad2e-f92a-47c5-ac3b-ab3c479d6276</guid>
-      <description>Originally published Wed 23 Dec 2026 16:11 IST.
+      <guid isPermaLink="false">c2977f5a-3a21-418d-b64c-2779ffd1cedf</guid>
+      <description>Originally published Wed 23 Dec 2026 22:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/b62ce43e-22e9-4d7f-bba2-b80ee1c42a5c/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=b62ce43e-22e9-4d7f-bba2-b80ee1c42a5c&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261223-0900-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/dded52ae-e408-4d1d-bcab-07914c2abfeb/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=dded52ae-e408-4d1d-bcab-07914c2abfeb&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261223-1500-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Tue 21:00): tagesschau 20:00 Uhr, 22.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3672846.html</link>
-      <pubDate>Wed, 23 Dec 2026 14:38:21 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Wed 21:00): tagesschau 20:00 Uhr, 23.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3675296.html</link>
+      <pubDate>Wed, 23 Dec 2026 20:22:34 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">9dac9752-85db-49f1-a899-a39de16f8122-SENDUNGSAUDIO</guid>
-      <description>Originally published Tue 22 Dec 2026 21:00 IST.
+      <guid isPermaLink="false">f3ec4c70-c5b9-4f40-9d60-f18b32a7a2d1-SENDUNGSAUDIO</guid>
+      <description>Originally published Wed 23 Dec 2026 21:00 IST.
 
-Anschlag auf Rüstungsfirma in Südbaden vereitelt, Verfassungsgericht weist Beschwerde zu Pflegeheimkosten ab, Kanzler Merz spricht sich gegen Bund-Länder-Gruppe zur AfD-Prüfung aus, Lage der Menschen in Gaza, UNICEF Foto des Jahres, Diplomatin Pollard soll kommissarische UN-Generalsekretärin werden, Paketschwemme vor Weihnachten setzt Zusteller unter Druck, Weihnachtslotterie in Spanien, Das Wetter</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1222/AU-20261222-2027-0900.mp3" length="15221142" type="audio/mpeg"/>
+US-Präsident Trump empfängt erstmals neuen israelischen Ministerpräsidenten Eisenkot, Heftige russische Attacken auf die Ukraine vor der verabredeten Waffenruhe, Umstrittene Personalie in Sachsen-Anhalt: Verurteilter Straftäter soll Büro des AfD-Justizministers leiten, Warenhauskette Galeria-Kaufhof findet bei viertem Insolvenzverfahren möglichen Investor, Raumfahrtunternehmen SpaceX fängt bei &quot;Starship&quot;-Testflug beide Raketenstufen erfolgreich auf, Schauspieler und Regisseur Clint Eastwood im Alter von 96 Jahren gestorben, Ehrenamtliche bekochen zu Weihnachten einsame Menschen in Köln, ARD-Weihnachtssingen &quot;O du Fröhliche&quot; im Ersten, Das Wetter</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1223/AU-20261223-2027-0300.mp3" length="14944664" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Wed 16:00): Die Nachrichten vom 23.12.2026, 15:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48286.html</link>
-      <pubDate>Wed, 23 Dec 2026 14:37:21 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Wed 22:00): Die Nachrichten vom 23.12.2026, 21:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48296.html</link>
+      <pubDate>Wed, 23 Dec 2026 20:21:34 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">0f4029e3-bb63-5fb6-89a5-727d07325d84</guid>
-      <description>Originally published Wed 23 Dec 2026 16:00 IST.
+      <guid isPermaLink="false">f896b259-2a4c-5177-b248-c3e5e9b2f35a</guid>
+      <description>Originally published Wed 23 Dec 2026 22:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/23/nachrichten_dlf_20261223_1500_0c33a325.mp3?refId=nachrichten-108" length="9797987" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/23/nachrichten_dlf_20261223_2100_0c7d3a43.mp3?refId=nachrichten-108" length="5013190" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Ö1 Journal um acht (Wed 09:28): Morgenjournal um 8 (23.12.2026)</title>
       <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-23122026</link>
-      <pubDate>Wed, 23 Dec 2026 14:36:21 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 20:20:34 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">di_oe1_journale_da1_7448c0279ba8432fa9d29bfd678eea27</guid>
       <description>Originally published Wed 23 Dec 2026 09:28 IST.</description>
       <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_7448c0279ba8432fa9d29bfd678eea27.mp3?etag=64c08b715e3de9c51d268f202640b854" length="29293084" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Wed 19:17): Cybersicherheit | Städtebauförderung | Reiseverkehr</title>
-      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/reiseverkehr-cybersicherheit-staedtebaufoerderung-angriff-cottbu.html</link>
-      <pubDate>Wed, 23 Dec 2026 14:35:21 +0000</pubDate>
+      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Wed 19:17): Grenzkontrollen  |  Krankheitswelle  |  Erlebnisbad</title>
+      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/grenzkontrollen-krankheitswelle-erlebnisbad-senftenberg-fehlende.html</link>
+      <pubDate>Wed, 23 Dec 2026 20:19:34 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/a0/e0/a0e0fb7e-deda-4a62-9ac5-5c08f4e18502/a0e0fb7e-deda-4a62-9ac5-5c08f4e18502_mp3-256kd.mp3</guid>
+      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/96/dc/96dcb559-80f0-4f91-ab58-10e8f31a82fa/96dcb559-80f0-4f91-ab58-10e8f31a82fa_mp3-256kd.mp3</guid>
       <description>Originally published Wed 23 Dec 2026 19:17 IST.
 
-Der Flughafen BER erwartet um die Weihnachtstage &amp;#252;ber 800.000 Passagiere. Auch bie Bus und Bahn ist viel los. Au&amp;#223;erdem: Nach den Angriffen auf ein Wohnprojekt in Cottbus hat die Polizei Tatverd&amp;#228;chtige ermittelt. Und Brandenburg will seine Verwaltung besser vor Cyberangriffen sch&amp;#252;tzen und die St&amp;#228;dtebauf&amp;#246;rderung ausweiten.
+W&amp;#228;hrend sich viele Menschen auf Weihnachten vorbereiten, sind deutsche und polnische Grenzbeamte gemeinsam im Einsatz. Wir begleiten eine deutsch-polnische Streife kurz vor dem Fest. Au&amp;#223;erdem geht es um die aktuelle Krankheitswelle, die Baustelle im Erlebnisbad Senftenberg und fehlende Pfarrer in Beeskow.
 &quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
-      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/a0/e0/a0e0fb7e-deda-4a62-9ac5-5c08f4e18502/a0e0fb7e-deda-4a62-9ac5-5c08f4e18502_mp3-256kd.mp3" length="30534665" type="audio/x-mpeg"/>
+      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/96/dc/96dcb559-80f0-4f91-ab58-10e8f31a82fa/96dcb559-80f0-4f91-ab58-10e8f31a82fa_mp3-256kd.mp3" length="23601941" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Wed 08:07): Clint Eastwood dies aged 96</title>
-      <link>http://www.bbc.co.uk/programmes/p0pvrdtr</link>
-      <pubDate>Wed, 23 Dec 2026 14:34:21 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Wed 17:03): Hezbollah attempts to shut down Lebanon's capital</title>
+      <link>http://www.bbc.co.uk/programmes/p0pvtzzg</link>
+      <pubDate>Wed, 23 Dec 2026 20:18:34 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pvrdtr</guid>
-      <description>Originally published Wed 23 Dec 2026 08:07 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0pvtzzg</guid>
+      <description>Originally published Wed 23 Dec 2026 17:03 IST.
 
-&lt;p&gt;One of the greats of Hollywood, the actor and director Clint Eastwood, has died at the age of 96. In a statement, his representative said he'd died peacefully at his ranch at Carmel in California. He won four Oscars for his work behind the camera, directing and producing the films Unforgiven and Million Dollar Baby.&lt;/p&gt;&lt;p&gt;Also: Space X has completed a double catch of both the booster and upper stage of its giant Starship rocket - a big step towards a fully reusable spacecraft. Russia has launched a ferocious missile and drone attack on Ukraine hours before the first Christmas ceasefire comes into force. Six members of the medical team treating Diego Maradona have been found guilty of contributing to his death in 2020. And marine researchers say a killer whale that swallowed an Atlantic bluefin tuna has given them a new insight into its diet. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;Supporters of the Iranian-backed group Hezbollah have blocked roads across Beirut in continuing protests against efforts to disarm the group. Lebanon's prime minister has called for tougher action against Hezbollah.&lt;/p&gt;&lt;p&gt;Also: Kenya announces the country is free of Ebola, but conflict is fuelling the spread of the virus in the Democratic Republic Congo. Israel's new Prime Minister Gadi Eisenkot holds talks with President Trump on Iran and Syria. Will the meeting mark a reset in strained relations between the US and Israel? We hear from the German dubbing artists taking the streaming giant Netflix to court over attempts to replicate their voices with AI. Serbia's upcoming presidential election has been overshadowed by a massive explosion at a munitions plant earlier this month. And the European Mistletoe claims a world record, as researchers say the plant has the longest genome of any organism yet sequenced. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Clint Eastwood at the New York premiere of Jersey Boys in 2014.
-Credit: Reuters/Andrew Kelly&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvr2y5.mp3" length="12784000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
+Photo: Lebanese army soldiers stand guard during an anti-government protest by Hezbollah supporters in Beirut, Lebanon
+Credit: EPA/Shutterstock&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvtwz5.mp3" length="13360000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
