@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:24:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:05:59 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Wed 19:43): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3675170.html</link>
-      <pubDate>Wed, 23 Dec 2026 20:24:34 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Thu 02:52): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3675500.html</link>
+      <pubDate>Thu, 24 Dec 2026 01:05:59 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">0b16a495-73c5-4dac-8807-bfb7fcd288ce</guid>
-      <description>Originally published Wed 23 Dec 2026 19:43 IST.
+      <guid isPermaLink="false">b4b9a112-c106-44f3-b154-b5587ab48a02</guid>
+      <description>Originally published Thu 24 Dec 2026 02:52 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1223/AU-20261223-1842-5400.mp3" length="1836811" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1224/AU-20261224-0151-5800.mp3" length="2031499" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Wed 22:09): 3pm ET, December 23 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Thu 02:09): 7pm ET, December 23 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Wed, 23 Dec 2026 20:23:34 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 01:04:59 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">c2977f5a-3a21-418d-b64c-2779ffd1cedf</guid>
-      <description>Originally published Wed 23 Dec 2026 22:09 IST.
+      <guid isPermaLink="false">78786637-158a-4f31-8513-789bd2064491</guid>
+      <description>Originally published Thu 24 Dec 2026 02:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/dded52ae-e408-4d1d-bcab-07914c2abfeb/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=dded52ae-e408-4d1d-bcab-07914c2abfeb&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261223-1500-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/c243b76d-975d-4e98-92c6-bda08b0852f0/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=c243b76d-975d-4e98-92c6-bda08b0852f0&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261223-1900-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Wed 21:00): tagesschau 20:00 Uhr, 23.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3675296.html</link>
-      <pubDate>Wed, 23 Dec 2026 20:22:34 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 01:03:59 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">f3ec4c70-c5b9-4f40-9d60-f18b32a7a2d1-SENDUNGSAUDIO</guid>
       <description>Originally published Wed 23 Dec 2026 21:00 IST.
@@ -46,20 +46,20 @@ US-Präsident Trump empfängt erstmals neuen israelischen Ministerpräsidenten E
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1223/AU-20261223-2027-0300.mp3" length="14944664" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Wed 22:00): Die Nachrichten vom 23.12.2026, 21:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48296.html</link>
-      <pubDate>Wed, 23 Dec 2026 20:21:34 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Thu 02:00): Die Nachrichten vom 24.12.2026, 01:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48304.html</link>
+      <pubDate>Thu, 24 Dec 2026 01:02:59 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">f896b259-2a4c-5177-b248-c3e5e9b2f35a</guid>
-      <description>Originally published Wed 23 Dec 2026 22:00 IST.
+      <guid isPermaLink="false">df31ebfd-df80-5a24-943c-6a061bc54ae7</guid>
+      <description>Originally published Thu 24 Dec 2026 02:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/23/nachrichten_dlf_20261223_2100_0c7d3a43.mp3?refId=nachrichten-108" length="5013190" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/24/nachrichten_dlf_20261224_0100_eb58f4c9.mp3?refId=nachrichten-108" length="4993128" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Ö1 Journal um acht (Wed 09:28): Morgenjournal um 8 (23.12.2026)</title>
       <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-23122026</link>
-      <pubDate>Wed, 23 Dec 2026 20:20:34 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 01:01:59 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">di_oe1_journale_da1_7448c0279ba8432fa9d29bfd678eea27</guid>
       <description>Originally published Wed 23 Dec 2026 09:28 IST.</description>
@@ -68,7 +68,7 @@ Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktual
     <item>
       <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Wed 19:17): Grenzkontrollen  |  Krankheitswelle  |  Erlebnisbad</title>
       <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/grenzkontrollen-krankheitswelle-erlebnisbad-senftenberg-fehlende.html</link>
-      <pubDate>Wed, 23 Dec 2026 20:19:34 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 01:00:59 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/96/dc/96dcb559-80f0-4f91-ab58-10e8f31a82fa/96dcb559-80f0-4f91-ab58-10e8f31a82fa_mp3-256kd.mp3</guid>
       <description>Originally published Wed 23 Dec 2026 19:17 IST.
@@ -80,7 +80,7 @@ W&amp;#228;hrend sich viele Menschen auf Weihnachten vorbereiten, sind deutsche 
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Wed 17:03): Hezbollah attempts to shut down Lebanon's capital</title>
       <link>http://www.bbc.co.uk/programmes/p0pvtzzg</link>
-      <pubDate>Wed, 23 Dec 2026 20:18:34 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:59:59 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pvtzzg</guid>
       <description>Originally published Wed 23 Dec 2026 17:03 IST.
