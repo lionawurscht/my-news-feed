@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:05:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:12:56 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,32 +13,54 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Thu 02:52): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3675500.html</link>
-      <pubDate>Thu, 24 Dec 2026 01:05:59 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Thu 06:00): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3675568.html</link>
+      <pubDate>Thu, 24 Dec 2026 08:12:56 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">b4b9a112-c106-44f3-b154-b5587ab48a02</guid>
-      <description>Originally published Thu 24 Dec 2026 02:52 IST.
+      <guid isPermaLink="false">3abfd54c-e876-4372-93ad-ad15edce04ac</guid>
+      <description>Originally published Thu 24 Dec 2026 06:00 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1224/AU-20261224-0151-5800.mp3" length="2031499" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1224/AU-20261224-0500-3600.mp3" length="2302987" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Thu 02:09): 7pm ET, December 23 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Thu 10:09): 3am ET, December 24 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Thu, 24 Dec 2026 01:04:59 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 08:11:56 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">78786637-158a-4f31-8513-789bd2064491</guid>
-      <description>Originally published Thu 24 Dec 2026 02:09 IST.
+      <guid isPermaLink="false">7afb6e37-1d52-47bd-8f1e-9f4180b3cab4</guid>
+      <description>Originally published Thu 24 Dec 2026 10:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/c243b76d-975d-4e98-92c6-bda08b0852f0/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=c243b76d-975d-4e98-92c6-bda08b0852f0&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261223-1900-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/65610788-b17d-4e5d-b0e5-add1d7d21429/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=65610788-b17d-4e5d-b0e5-add1d7d21429&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261224-0300-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[HE|Overview] חדשון בעברית קלה (Thu 07:00): חדשון בעברית קלה (24/12/2026)</title>
+      <link>https://hadshon.education.gov.il/</link>
+      <pubDate>Thu, 24 Dec 2026 08:10:56 +0000</pubDate>
+      <itunes:episode>3</itunes:episode>
+      <guid isPermaLink="false">https://tum-files.education.gov.il/hadshon/2026/12/24-12-26.m4a</guid>
+      <description>Originally published Thu 24 Dec 2026 07:00 IST.
+
+• דלג ל
+• משרד החינוך
+• הכּנֶסֶת אִישרָה אֶמֶש את המִינוּי של ח&quot;כ אַחמד טִיבִּי ליו&quot;ר וַעֲדַת הבְּריאוּת, אַחרֵי דִיוּן סוֹעֵר. בּעִקבוֹת בִּיקוֹרֶת קשָה, בּקוֹאָלִיציָה שוֹקלִים להָקִים וַעֲדָה נִפרֶדֶת לשִיקוּם פְּצוּעֵי צַה&quot;ל, כּדֵי שֶטִיבּי לא יִהיֶה אַחרַאי על הנוֹשֵׂא הזה
+• אֶמֶש היוּ הַפגָנוֹת נֶגד המֶמשָלה בּמקוֹמוֹת שונים בָּארץ. בּאוֹפָקים נִפצְעָה שוֹטֶרֶת קַל מזְרִיקַת אֲבָנים, ו-14 קְטִינים נֶעֶצרוּ. הַפגָנוֹת היו גם בּכּנִיסָה לירוּשלים, בּנַהֲרִייָה, בּבאֵר שֶבַע ועוד
+• המִשטָרה תַצִיב 2,000 שוֹטרים כּדֵי לִשמוֹר על הסֵדֶר בּהַפגָנה המְתוּכנֶנֶת בּמוֹצָאֵי שבּת בּתֵל אביב – כָּפוּל ממִספַּר השוֹטרים בּשבּת שֶעָברָה
+• נשׂיא בֵּית המִשפָּט העֶליוֹן השוֹפֵט יִצחָק עָמִית גִינָה אתמול את מַעֲשֵׂי האַלימוּת כּלַפֵּי עַרבים
+• אַחרֵי שלוש שְנוֹת לְחִימָה, צַה״ל ישַנֶה בּקָרוֹב את פְּריסַת הכּוֹחוֹת בּרצוּעַת עַזה, כּדֵי להַפחִית את העוֹמֶס על מְשָרתֵי המִילוּאים
+• רה&quot;מ אַיזנקוֹט הֶעֱנִיק לנשׂיא טראמפּ פִּסלוֹן מחֶלקֵי רָקֵטוֹת שֶבּבְסִיסוֹ אֶבֶן מגֶ'בַּאליָה, שֶבָּה נָפַל בּנוֹ גַל
+• השֵירוּת המֵטֵאוֹרוֹלוגִי: היוֹם צְפוּיִים להִישָבֵר שִׂיאֵי חוֹם לסוֹף דֶצֶמבּר בּמֶרכַּז האָרץ
+• התַחֲזית: חַם מהרָגיל בּעוֹנָה. בּסוֹף השָבוּעַ – הִתקָרְרוּת
+• אִם יש לכם תְגוּבוֹת, הֶעָרוֹת והַצָעוֹת לחַדשוֹן - נִשׂמַח לִשמוֹעַ מִכֶּם!
+• צבא ובטחון</description>
+      <enclosure url="https://tum-files.education.gov.il/hadshon/2026/12/24-12-26.m4a" length="1938251" type="audio/mp4"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Wed 21:00): tagesschau 20:00 Uhr, 23.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3675296.html</link>
-      <pubDate>Thu, 24 Dec 2026 01:03:59 +0000</pubDate>
-      <itunes:episode>3</itunes:episode>
+      <pubDate>Thu, 24 Dec 2026 08:09:56 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
       <guid isPermaLink="false">f3ec4c70-c5b9-4f40-9d60-f18b32a7a2d1-SENDUNGSAUDIO</guid>
       <description>Originally published Wed 23 Dec 2026 21:00 IST.
 
@@ -46,29 +68,20 @@ US-Präsident Trump empfängt erstmals neuen israelischen Ministerpräsidenten E
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1223/AU-20261223-2027-0300.mp3" length="14944664" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Thu 02:00): Die Nachrichten vom 24.12.2026, 01:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48304.html</link>
-      <pubDate>Thu, 24 Dec 2026 01:02:59 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">df31ebfd-df80-5a24-943c-6a061bc54ae7</guid>
-      <description>Originally published Thu 24 Dec 2026 02:00 IST.
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Thu 09:30): Die Nachrichten vom 24.12.2026, 08:30 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48326.html</link>
+      <pubDate>Thu, 24 Dec 2026 08:08:56 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">63448b0e-57f9-54fa-b6cc-474b8c7799c8</guid>
+      <description>Originally published Thu 24 Dec 2026 09:30 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/24/nachrichten_dlf_20261224_0100_eb58f4c9.mp3?refId=nachrichten-108" length="4993128" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Wed 09:28): Morgenjournal um 8 (23.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-23122026</link>
-      <pubDate>Thu, 24 Dec 2026 01:01:59 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_7448c0279ba8432fa9d29bfd678eea27</guid>
-      <description>Originally published Wed 23 Dec 2026 09:28 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_7448c0279ba8432fa9d29bfd678eea27.mp3?etag=64c08b715e3de9c51d268f202640b854" length="29293084" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/24/nachrichten_dlf_20261224_0830_76f4f23b.mp3?refId=nachrichten-108" length="4772028" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Wed 19:17): Grenzkontrollen  |  Krankheitswelle  |  Erlebnisbad</title>
       <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/grenzkontrollen-krankheitswelle-erlebnisbad-senftenberg-fehlende.html</link>
-      <pubDate>Thu, 24 Dec 2026 01:00:59 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 08:07:56 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/96/dc/96dcb559-80f0-4f91-ab58-10e8f31a82fa/96dcb559-80f0-4f91-ab58-10e8f31a82fa_mp3-256kd.mp3</guid>
       <description>Originally published Wed 23 Dec 2026 19:17 IST.
@@ -78,19 +91,18 @@ W&amp;#228;hrend sich viele Menschen auf Weihnachten vorbereiten, sind deutsche 
       <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/96/dc/96dcb559-80f0-4f91-ab58-10e8f31a82fa/96dcb559-80f0-4f91-ab58-10e8f31a82fa_mp3-256kd.mp3" length="23601941" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Wed 17:03): Hezbollah attempts to shut down Lebanon's capital</title>
-      <link>http://www.bbc.co.uk/programmes/p0pvtzzg</link>
-      <pubDate>Thu, 24 Dec 2026 00:59:59 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Thu 07:43): Ukraine-Russia Christmas ceasefire begins</title>
+      <link>http://www.bbc.co.uk/programmes/p0pvxkjz</link>
+      <pubDate>Thu, 24 Dec 2026 08:06:56 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pvtzzg</guid>
-      <description>Originally published Wed 23 Dec 2026 17:03 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0pvxkjz</guid>
+      <description>Originally published Thu 24 Dec 2026 07:43 IST.
 
-&lt;p&gt;Supporters of the Iranian-backed group Hezbollah have blocked roads across Beirut in continuing protests against efforts to disarm the group. Lebanon's prime minister has called for tougher action against Hezbollah.&lt;/p&gt;&lt;p&gt;Also: Kenya announces the country is free of Ebola, but conflict is fuelling the spread of the virus in the Democratic Republic Congo. Israel's new Prime Minister Gadi Eisenkot holds talks with President Trump on Iran and Syria. Will the meeting mark a reset in strained relations between the US and Israel? We hear from the German dubbing artists taking the streaming giant Netflix to court over attempts to replicate their voices with AI. Serbia's upcoming presidential election has been overshadowed by a massive explosion at a munitions plant earlier this month. And the European Mistletoe claims a world record, as researchers say the plant has the longest genome of any organism yet sequenced. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;A two-day Christmas truce has begun between Russia and Ukraine, following a wave of attacks on Ukrainian cities including Zaporizhzhia and Dnipro. This is the first of three scheduled ceasefires over the holiday period. &lt;/p&gt;&lt;p&gt;Also: Catherine Pollard becomes the UN's first female interim leader. We hear more about an indigenous tribe that emerged from the Amazon rainforest in Brazil, seeking food. A BBC interview with the boxer who calls herself the Beyoncé of Somalia. The final and biggest supermoon of 2026. And 'tis the season for charity vending machines.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
-Photo: Lebanese army soldiers stand guard during an anti-government protest by Hezbollah supporters in Beirut, Lebanon
-Credit: EPA/Shutterstock&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvtwz5.mp3" length="13360000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: A man waits to cross a street at night, ahead of a Christmas ceasefire agreed between Ukraine and Russia, in Kyiv, Ukraine, December 23. 
+Credit: Reuters/Thomas Peter&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvxjk0.mp3" length="13776000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
