@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:04:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:47:30 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,54 +13,53 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[EN|Overview] NPR News Now (Thu 17:09): 10am ET, December 24 | The latest headlines from NPR</title>
-      <link/>
-      <pubDate>Thu, 24 Dec 2026 16:04:53 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Thu 21:49): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3676708.html</link>
+      <pubDate>Thu, 24 Dec 2026 21:47:30 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">471f8aa7-b0e0-4b82-bd64-61015ab88cb5</guid>
-      <description>Originally published Thu 24 Dec 2026 17:09 IST.
+      <guid isPermaLink="false">f91d970e-8d81-499a-8e1b-647db555047e</guid>
+      <description>Originally published Thu 24 Dec 2026 21:49 IST.
+
+tagesschau in 100 Sekunden</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1224/AU-20261224-2049-2300.mp3" length="1976971" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[EN|Overview] NPR News Now (Thu 23:09): 4pm ET, December 24 | The latest headlines from NPR</title>
+      <link/>
+      <pubDate>Thu, 24 Dec 2026 21:46:30 +0000</pubDate>
+      <itunes:episode>2</itunes:episode>
+      <guid isPermaLink="false">a737a92f-5030-4686-acc5-0c92148904bf</guid>
+      <description>Originally published Thu 24 Dec 2026 23:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/ab39c9be-c958-4f3d-9035-9c931e9874a6/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=ab39c9be-c958-4f3d-9035-9c931e9874a6&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261224-1000-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/3b4d613f-1717-415e-b295-5c17a73f2559/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=3b4d613f-1717-415e-b295-5c17a73f2559&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261224-1600-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Wed 21:00): tagesschau 20:00 Uhr, 23.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3675296.html</link>
-      <pubDate>Thu, 24 Dec 2026 16:03:53 +0000</pubDate>
-      <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">f3ec4c70-c5b9-4f40-9d60-f18b32a7a2d1-SENDUNGSAUDIO</guid>
-      <description>Originally published Wed 23 Dec 2026 21:00 IST.
-
-US-Präsident Trump empfängt erstmals neuen israelischen Ministerpräsidenten Eisenkot, Heftige russische Attacken auf die Ukraine vor der verabredeten Waffenruhe, Umstrittene Personalie in Sachsen-Anhalt: Verurteilter Straftäter soll Büro des AfD-Justizministers leiten, Warenhauskette Galeria-Kaufhof findet bei viertem Insolvenzverfahren möglichen Investor, Raumfahrtunternehmen SpaceX fängt bei &quot;Starship&quot;-Testflug beide Raketenstufen erfolgreich auf, Schauspieler und Regisseur Clint Eastwood im Alter von 96 Jahren gestorben, Ehrenamtliche bekochen zu Weihnachten einsame Menschen in Köln, ARD-Weihnachtssingen &quot;O du Fröhliche&quot; im Ersten, Das Wetter</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1223/AU-20261223-2027-0300.mp3" length="14944664" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Thu 17:00): Die Nachrichten vom 24.12.2026, 16:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48344.html</link>
-      <pubDate>Thu, 24 Dec 2026 16:02:53 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Thu 21:00): tagesschau 20:00 Uhr, 24.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3676704.html</link>
+      <pubDate>Thu, 24 Dec 2026 21:45:30 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">51e4407b-b0fa-5f39-9d40-bf29ca9c4e87</guid>
-      <description>Originally published Thu 24 Dec 2026 17:00 IST.
+      <guid isPermaLink="false">642f8d7d-8ab6-4688-81c5-7c9491904151-SENDUNGSAUDIO</guid>
+      <description>Originally published Thu 24 Dec 2026 21:00 IST.
+
+Waffenruhe im russischen Angriffskrieg gegen die Ukraine scheint weitgehend zu halten, Schleppendes Weihnachtsgeschäft für den Einzelhandel, Starkregen und Überflutungen in mehreren Ländern Südamerikas, In Bethlehem wird wieder Weihnachten gefeiert, Bundespräsident Steinmeier hält Weihnachtsansprache, Etwa 600 Wohnungslose feiern Weihnacht im Münchner Hofbräuhaus, Weihnachten erleben mit dem Thomanerchor aus Leipzig, &quot;Gruß an Bord&quot; vom NDR erreicht Seeleute an Weihnachten auf der ganzen Welt, Seltener Supermond erhellt Heiligabend, Das Wetter</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1224/AU-20261224-2026-4800.mp3" length="15325603" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Thu 23:00): Die Nachrichten vom 24.12.2026, 22:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48356.html</link>
+      <pubDate>Thu, 24 Dec 2026 21:44:30 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
+      <guid isPermaLink="false">0be0caf0-f642-557c-99a0-84028436ef1d</guid>
+      <description>Originally published Thu 24 Dec 2026 23:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/24/nachrichten_dlf_20261224_1600_0090efe6.mp3?refId=nachrichten-108" length="4978081" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Wed 19:17): Grenzkontrollen  |  Krankheitswelle  |  Erlebnisbad</title>
-      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/grenzkontrollen-krankheitswelle-erlebnisbad-senftenberg-fehlende.html</link>
-      <pubDate>Thu, 24 Dec 2026 16:01:53 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/96/dc/96dcb559-80f0-4f91-ab58-10e8f31a82fa/96dcb559-80f0-4f91-ab58-10e8f31a82fa_mp3-256kd.mp3</guid>
-      <description>Originally published Wed 23 Dec 2026 19:17 IST.
-
-W&amp;#228;hrend sich viele Menschen auf Weihnachten vorbereiten, sind deutsche und polnische Grenzbeamte gemeinsam im Einsatz. Wir begleiten eine deutsch-polnische Streife kurz vor dem Fest. Au&amp;#223;erdem geht es um die aktuelle Krankheitswelle, die Baustelle im Erlebnisbad Senftenberg und fehlende Pfarrer in Beeskow.
-&quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
-      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/96/dc/96dcb559-80f0-4f91-ab58-10e8f31a82fa/96dcb559-80f0-4f91-ab58-10e8f31a82fa_mp3-256kd.mp3" length="23601941" type="audio/x-mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/24/nachrichten_dlf_20261224_2200_dcda85e2.mp3?refId=nachrichten-108" length="4509549" type="audio/mpeg"/>
     </item>
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Thu 17:40): Ukraine and Russia accuse each other of ceasefire violations</title>
       <link>http://www.bbc.co.uk/programmes/p0pw06ky</link>
-      <pubDate>Thu, 24 Dec 2026 16:00:53 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 21:43:30 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pw06ky</guid>
       <description>Originally published Thu 24 Dec 2026 17:40 IST.
