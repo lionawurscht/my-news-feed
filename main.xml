@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Fri, 25 Dec 2026 17:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:54:39 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,63 +13,59 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Fri 17:44): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3677500.html</link>
-      <pubDate>Fri, 25 Dec 2026 17:00:00 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Fri 20:48): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3677632.html</link>
+      <pubDate>Fri, 25 Dec 2026 21:54:39 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">92c7dbdd-9189-4cc4-a990-2a1ae22e7701</guid>
-      <description>Originally published Fri 25 Dec 2026 17:44 IST.
+      <guid isPermaLink="false">6a157b18-f0a4-40b3-833f-c0468bac3377</guid>
+      <description>Originally published Fri 25 Dec 2026 20:48 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1225/AU-20261225-1644-0000.mp3" length="2462731" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1225/AU-20261225-1947-5900.mp3" length="2407819" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Fri 18:09): 11am ET, December 25 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Fri 23:09): 4pm ET, December 25 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Fri, 25 Dec 2026 16:59:00 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 21:53:39 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">c23ec9fd-034a-47f9-a14a-d5b38f01f5cd</guid>
-      <description>Originally published Fri 25 Dec 2026 18:09 IST.
+      <guid isPermaLink="false">a3461c5d-9d7b-4414-b585-0e76bbad1580</guid>
+      <description>Originally published Fri 25 Dec 2026 23:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/644b077a-2b55-4e36-ac24-9a5a7a41f162/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=644b077a-2b55-4e36-ac24-9a5a7a41f162&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261225-1100-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/5e313ff4-816d-42cc-8151-5c599065cfb2/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=5e313ff4-816d-42cc-8151-5c599065cfb2&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261225-1600-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Thu 21:00): tagesschau 20:00 Uhr, 24.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3676704.html</link>
-      <pubDate>Fri, 25 Dec 2026 16:58:00 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Fri 21:00): tagesschau 20:00 Uhr, 25.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3677654.html</link>
+      <pubDate>Fri, 25 Dec 2026 21:52:39 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">642f8d7d-8ab6-4688-81c5-7c9491904151-SENDUNGSAUDIO</guid>
-      <description>Originally published Thu 24 Dec 2026 21:00 IST.
+      <guid isPermaLink="false">20f28753-376e-4615-9ffa-8e9ee5d70829-SENDUNGSAUDIO</guid>
+      <description>Originally published Fri 25 Dec 2026 21:00 IST.
 
-Waffenruhe im russischen Angriffskrieg gegen die Ukraine scheint weitgehend zu halten, Schleppendes Weihnachtsgeschäft für den Einzelhandel, Starkregen und Überflutungen in mehreren Ländern Südamerikas, In Bethlehem wird wieder Weihnachten gefeiert, Bundespräsident Steinmeier hält Weihnachtsansprache, Etwa 600 Wohnungslose feiern Weihnacht im Münchner Hofbräuhaus, Weihnachten erleben mit dem Thomanerchor aus Leipzig, &quot;Gruß an Bord&quot; vom NDR erreicht Seeleute an Weihnachten auf der ganzen Welt, Seltener Supermond erhellt Heiligabend, Das Wetter</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1224/AU-20261224-2026-4800.mp3" length="15325603" type="audio/mpeg"/>
+Waffenruhe zwischen Ukraine und Russland weitgehend eingehalten, Finnland wirft Russland Luftraumverletzung vor, Papst Leo XIV. ruft in seiner Weihnachtsbotschaft zu mehr Menschlichkeit auf, Mindestens 115 Tote durch Überschwemmungen und Erdrutsche in der Demokratischen Republik Kongo, Bilanz der Weihnachtsmärkte fällt gemischt aus, Das Wetter</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1225/AU-20261225-2015-4700.mp3" length="8529572" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Fri 17:00): Die Nachrichten vom 25.12.2026, 16:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48394.html</link>
-      <pubDate>Fri, 25 Dec 2026 16:57:00 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Fri 23:00): Die Nachrichten vom 25.12.2026, 22:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48404.html</link>
+      <pubDate>Fri, 25 Dec 2026 21:51:39 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">a0ec1baa-faf1-5ac4-a62f-cdf54573fd29</guid>
-      <description>Originally published Fri 25 Dec 2026 17:00 IST.
+      <guid isPermaLink="false">fbf4aa83-96bc-53a7-bbf5-f0ed01d08a8a</guid>
+      <description>Originally published Fri 25 Dec 2026 23:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/25/nachrichten_dlf_20261225_1600_d9b74c05.mp3?refId=nachrichten-108" length="7874957" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/25/nachrichten_dlf_20261225_2200_5b00e1c4.mp3?refId=nachrichten-108" length="4993128" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Fri 07:42): Netherlands bans Meta smart glasses</title>
-      <link>http://www.bbc.co.uk/programmes/p0pw246q</link>
-      <pubDate>Fri, 25 Dec 2026 16:56:00 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Fri 20:00): The Happy Pod: The best stories of 2026</title>
+      <link>http://www.bbc.co.uk/programmes/p0pvm25h</link>
+      <pubDate>Fri, 25 Dec 2026 21:50:39 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pw246q</guid>
-      <description>Originally published Fri 25 Dec 2026 07:42 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0pvm25h</guid>
+      <description>Originally published Fri 25 Dec 2026 20:00 IST.
 
-&lt;p&gt;A Dutch court has banned the sale of Meta's AI-powered smart glasses in the Netherlands over privacy concerns. The tech giant says it will appeal. Also: Donald Trump says he'll decide &quot;in the next couple of weeks&quot; whether to launch a US military operation in Cuba. A suicide bombing at a funeral kills more than 20 people in Pakistan's Khyber Pakhtunkhwa province. Britain's government urges women to have more children, as global birth rates continue to fall. And dreams of a white Christmas...in Australia. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
-Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
-Photo: Meta CEO Mark Zuckerberg presents the new line of smart glasses during the Meta Connect event at the company's headquarters in Menlo Park, California, US, September 23 2026. 
-Credit: Reuters/Carlos Barria&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw23z7.mp3" length="13272000" type="audio/mpeg"/>
+&lt;p&gt;The Happy Pod's happiest stories of 2026; including the man who's saving lives with the surgeon who saved his. Mesfin Dollar met Jim Kauten when he travelled from his home in Ethiopia to the United States for two heart surgeries. Now, they operate together with the charity Heart Attack Ethiopia. Also, meet the dads behind the viral sensation 'pints &amp;amp; ponytails'. The sessions include men learning how to do hair at the pub, but it's also trying to break the stigma surrounding mental health in fatherhood. Plus, the best friends who turned out to be sisters. The mother using a tattoo to talk to her son, Hunter, who is autistic and non-speaking. Jessica Fletcher says it's had a huge impact on her relationship with her son. We hear from the creator of 'A View from a Bridge' who leaves an old telephone for people to pick up and have a chat. Joe Bloom's videos have been viewed millions of times and, listen to the songs inspired by a toddler. Stephen Spencer writes songs out of the stories his three year old daughter tells him which have been a hit online.&lt;/p&gt;&lt;p&gt;(Photo: Mesfin Dollar, cardiovascular perfusionist (L) working with the man who saved his life, Dr Jim Kauten, cardiovascular surgeon (R). Credit Mesfin Dollar) &lt;/p&gt;&lt;p&gt;Our weekly collection of inspiring, uplifting and happy news from around the world.&lt;/p&gt;&lt;p&gt;Presenter:  Holly Gibbs. Music composed by Iona Hampson&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvlz7b.mp3" length="14528000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
