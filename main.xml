@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Fri, 25 Dec 2026 02:06:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:49:31 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Fri 03:13): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3676804.html</link>
-      <pubDate>Fri, 25 Dec 2026 02:06:12 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Fri 10:51): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3677076.html</link>
+      <pubDate>Fri, 25 Dec 2026 09:49:31 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">d738bab2-de4a-41c6-aa8b-acd3556b0b98</guid>
-      <description>Originally published Fri 25 Dec 2026 03:13 IST.
+      <guid isPermaLink="false">7fd113ec-045a-4d25-a72e-e11494a86ea0</guid>
+      <description>Originally published Fri 25 Dec 2026 10:51 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1225/AU-20261225-0213-1800.mp3" length="2289931" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1225/AU-20261225-0951-4600.mp3" length="2900491" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Fri 03:09): 8pm ET, December 24 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Fri 11:09): 4am ET, December 25 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Fri, 25 Dec 2026 02:05:12 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 09:48:31 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">eb9f34e8-f415-4d55-a298-967f4db407f3</guid>
-      <description>Originally published Fri 25 Dec 2026 03:09 IST.
+      <guid isPermaLink="false">13fcecd3-89f5-401c-b8dd-dd4c3971f2d6</guid>
+      <description>Originally published Fri 25 Dec 2026 11:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/4391c216-eeec-4804-849c-47aa97a7d1b1/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=4391c216-eeec-4804-849c-47aa97a7d1b1&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261224-2000-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/483775b6-240c-40b1-9041-17cee9f33811/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=483775b6-240c-40b1-9041-17cee9f33811&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261225-0400-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Thu 21:00): tagesschau 20:00 Uhr, 24.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3676704.html</link>
-      <pubDate>Fri, 25 Dec 2026 02:04:12 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 09:47:31 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">642f8d7d-8ab6-4688-81c5-7c9491904151-SENDUNGSAUDIO</guid>
       <description>Originally published Thu 24 Dec 2026 21:00 IST.
@@ -46,30 +46,30 @@ Waffenruhe im russischen Angriffskrieg gegen die Ukraine scheint weitgehend zu h
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1224/AU-20261224-2026-4800.mp3" length="15325603" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Fri 03:00): Die Nachrichten vom 25.12.2026, 02:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48364.html</link>
-      <pubDate>Fri, 25 Dec 2026 02:03:12 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Fri 11:00): Die Nachrichten vom 25.12.2026, 10:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48384.html</link>
+      <pubDate>Fri, 25 Dec 2026 09:46:31 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">e056ec62-7df9-5e23-b9d5-7ae4a2a91c78</guid>
-      <description>Originally published Fri 25 Dec 2026 03:00 IST.
+      <guid isPermaLink="false">54bd77b8-3b95-54c0-93d8-68c9b8d6bfee</guid>
+      <description>Originally published Fri 25 Dec 2026 11:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/25/nachrichten_dlf_20261225_0200_fbb642d7.mp3?refId=nachrichten-108" length="4982679" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/25/nachrichten_dlf_20261225_1000_716db85d.mp3?refId=nachrichten-108" length="5019459" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Thu 17:40): Ukraine and Russia accuse each other of ceasefire violations</title>
-      <link>http://www.bbc.co.uk/programmes/p0pw06ky</link>
-      <pubDate>Fri, 25 Dec 2026 02:02:12 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Fri 07:42): Netherlands bans Meta smart glasses</title>
+      <link>http://www.bbc.co.uk/programmes/p0pw246q</link>
+      <pubDate>Fri, 25 Dec 2026 09:45:31 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pw06ky</guid>
-      <description>Originally published Thu 24 Dec 2026 17:40 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0pw246q</guid>
+      <description>Originally published Fri 25 Dec 2026 07:42 IST.
 
-&lt;p&gt;Ukraine and Russia accuse each other of violating a Christmas ceasefire. Russia says there were 300 breaches by Ukraine. Kyiv accuses Moscow of drone and artillery attacks. Earlier President Zelensky of Ukraine called for an extension of the 48-hour ceasefire to a full two weeks. Also: A court in Bangkok sentences 3 former student activists to prison over speeches they gave calling for a review of the Thai monarchy. South Korea's appeals court has sentenced the leader of the Unification Church to two years and four months in prison. The world's two economic superpowers -- the US and China -- agree to extend their trade truce until July next year. And concern is on the rise about the existential threat of AI, but are important questions being ignored? &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;A Dutch court has banned the sale of Meta's AI-powered smart glasses in the Netherlands over privacy concerns. The tech giant says it will appeal. Also: Donald Trump says he'll decide &quot;in the next couple of weeks&quot; whether to launch a US military operation in Cuba. A suicide bombing at a funeral kills more than 20 people in Pakistan's Khyber Pakhtunkhwa province. Britain's government urges women to have more children, as global birth rates continue to fall. And dreams of a white Christmas...in Australia. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
 Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
-Photo: Christmas tree covered by anti-drone netting in Zaporizhzhia, Ukraine.
-Credit: REUTERS&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw05dk.mp3" length="12632000" type="audio/mpeg"/>
+Photo: Meta CEO Mark Zuckerberg presents the new line of smart glasses during the Meta Connect event at the company's headquarters in Menlo Park, California, US, September 23 2026. 
+Credit: Reuters/Carlos Barria&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw23z7.mp3" length="13272000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
