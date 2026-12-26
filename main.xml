@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:29:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:29:30 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,32 +13,21 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 05:53): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3677814.html</link>
-      <pubDate>Sat, 26 Dec 2026 08:29:33 +0000</pubDate>
-      <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">c48f9ec2-2e58-4b9d-9e51-dfadb31270b7</guid>
-      <description>Originally published Sat 26 Dec 2026 05:53 IST.
-
-tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1226/AU-20261226-0453-3800.mp3" length="2101387" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[EN|Overview] NPR News Now (Sat 10:09): 3am ET, December 26 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sat 17:09): 10am ET, December 26 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sat, 26 Dec 2026 08:28:33 +0000</pubDate>
-      <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">a23e4f63-3168-4966-af87-575ffac3fca3</guid>
-      <description>Originally published Sat 26 Dec 2026 10:09 IST.
+      <pubDate>Sat, 26 Dec 2026 15:29:30 +0000</pubDate>
+      <itunes:episode>1</itunes:episode>
+      <guid isPermaLink="false">f9a9073d-cf2d-4182-adbd-1d99c9dd0240</guid>
+      <description>Originally published Sat 26 Dec 2026 17:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/8ac07910-4cf9-4e53-8ff2-9253a215ecee/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=8ac07910-4cf9-4e53-8ff2-9253a215ecee&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261226-0300-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/bd7e8bde-0419-474b-a9d2-224d77875ad0/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=bd7e8bde-0419-474b-a9d2-224d77875ad0&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261226-1000-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Fri 21:00): tagesschau 20:00 Uhr, 25.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3677654.html</link>
-      <pubDate>Sat, 26 Dec 2026 08:27:33 +0000</pubDate>
-      <itunes:episode>3</itunes:episode>
+      <pubDate>Sat, 26 Dec 2026 15:28:30 +0000</pubDate>
+      <itunes:episode>2</itunes:episode>
       <guid isPermaLink="false">20f28753-376e-4615-9ffa-8e9ee5d70829-SENDUNGSAUDIO</guid>
       <description>Originally published Fri 25 Dec 2026 21:00 IST.
 
@@ -46,21 +35,21 @@ Waffenruhe zwischen Ukraine und Russland weitgehend eingehalten, Finnland wirft 
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1225/AU-20261225-2015-4700.mp3" length="8529572" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 10:00): Die Nachrichten vom 26.12.2026, 09:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48430.html</link>
-      <pubDate>Sat, 26 Dec 2026 08:26:33 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">a5ba0ccc-5cc6-57e5-b5c7-399fa8aceb7c</guid>
-      <description>Originally published Sat 26 Dec 2026 10:00 IST.
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 16:00): Die Nachrichten vom 26.12.2026, 15:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48442.html</link>
+      <pubDate>Sat, 26 Dec 2026 15:27:30 +0000</pubDate>
+      <itunes:episode>3</itunes:episode>
+      <guid isPermaLink="false">a9bdd22d-f904-547c-aae7-8fc5fddb3129</guid>
+      <description>Originally published Sat 26 Dec 2026 16:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/26/nachrichten_dlf_20261226_0900_885d2374.mp3?refId=nachrichten-108" length="4922493" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/26/nachrichten_dlf_20261226_1500_e0a6ba71.mp3?refId=nachrichten-108" length="5010264" type="audio/mpeg"/>
     </item>
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Sat 06:27): Explosions in Kyiv as ceasefire ends</title>
       <link>http://www.bbc.co.uk/programmes/p0pw4rbc</link>
-      <pubDate>Sat, 26 Dec 2026 08:25:33 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
+      <pubDate>Sat, 26 Dec 2026 15:26:30 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pw4rbc</guid>
       <description>Originally published Sat 26 Dec 2026 06:27 IST.
 
