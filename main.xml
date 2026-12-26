@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:54:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:59:49 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Fri 20:48): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3677632.html</link>
-      <pubDate>Fri, 25 Dec 2026 21:54:39 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 03:39): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3677776.html</link>
+      <pubDate>Sat, 26 Dec 2026 01:59:49 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">6a157b18-f0a4-40b3-833f-c0468bac3377</guid>
-      <description>Originally published Fri 25 Dec 2026 20:48 IST.
+      <guid isPermaLink="false">6ad71ad7-19fd-47a0-a2b0-ba384cb6ce71</guid>
+      <description>Originally published Sat 26 Dec 2026 03:39 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1225/AU-20261225-1947-5900.mp3" length="2407819" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1226/AU-20261226-0239-2600.mp3" length="2071819" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Fri 23:09): 4pm ET, December 25 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sat 03:09): 8pm ET, December 25 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Fri, 25 Dec 2026 21:53:39 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:58:49 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">a3461c5d-9d7b-4414-b585-0e76bbad1580</guid>
-      <description>Originally published Fri 25 Dec 2026 23:09 IST.
+      <guid isPermaLink="false">2ba2b80e-bbf9-473a-8af9-49c89b315c3e</guid>
+      <description>Originally published Sat 26 Dec 2026 03:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/5e313ff4-816d-42cc-8151-5c599065cfb2/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=5e313ff4-816d-42cc-8151-5c599065cfb2&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261225-1600-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/b01c849c-5d22-498d-9380-60ffabb8d28e/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=b01c849c-5d22-498d-9380-60ffabb8d28e&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261225-2000-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Fri 21:00): tagesschau 20:00 Uhr, 25.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3677654.html</link>
-      <pubDate>Fri, 25 Dec 2026 21:52:39 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:57:49 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">20f28753-376e-4615-9ffa-8e9ee5d70829-SENDUNGSAUDIO</guid>
       <description>Originally published Fri 25 Dec 2026 21:00 IST.
@@ -46,20 +46,20 @@ Waffenruhe zwischen Ukraine und Russland weitgehend eingehalten, Finnland wirft 
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1225/AU-20261225-2015-4700.mp3" length="8529572" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Fri 23:00): Die Nachrichten vom 25.12.2026, 22:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48404.html</link>
-      <pubDate>Fri, 25 Dec 2026 21:51:39 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 03:00): Die Nachrichten vom 26.12.2026, 02:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48412.html</link>
+      <pubDate>Sat, 26 Dec 2026 01:56:49 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">fbf4aa83-96bc-53a7-bbf5-f0ed01d08a8a</guid>
-      <description>Originally published Fri 25 Dec 2026 23:00 IST.
+      <guid isPermaLink="false">cf3ad97d-d77b-5f76-b8a2-2da2de279914</guid>
+      <description>Originally published Sat 26 Dec 2026 03:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/25/nachrichten_dlf_20261225_2200_5b00e1c4.mp3?refId=nachrichten-108" length="4993128" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/26/nachrichten_dlf_20261226_0200_0bdc9ef0.mp3?refId=nachrichten-108" length="5011518" type="audio/mpeg"/>
     </item>
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Fri 20:00): The Happy Pod: The best stories of 2026</title>
       <link>http://www.bbc.co.uk/programmes/p0pvm25h</link>
-      <pubDate>Fri, 25 Dec 2026 21:50:39 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 01:55:49 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pvm25h</guid>
       <description>Originally published Fri 25 Dec 2026 20:00 IST.
