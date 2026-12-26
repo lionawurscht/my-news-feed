@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sat, 26 Dec 2026 01:59:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:29:33 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 03:39): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3677776.html</link>
-      <pubDate>Sat, 26 Dec 2026 01:59:49 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 05:53): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3677814.html</link>
+      <pubDate>Sat, 26 Dec 2026 08:29:33 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">6ad71ad7-19fd-47a0-a2b0-ba384cb6ce71</guid>
-      <description>Originally published Sat 26 Dec 2026 03:39 IST.
+      <guid isPermaLink="false">c48f9ec2-2e58-4b9d-9e51-dfadb31270b7</guid>
+      <description>Originally published Sat 26 Dec 2026 05:53 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1226/AU-20261226-0239-2600.mp3" length="2071819" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1226/AU-20261226-0453-3800.mp3" length="2101387" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sat 03:09): 8pm ET, December 25 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sat 10:09): 3am ET, December 26 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sat, 26 Dec 2026 01:58:49 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 08:28:33 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">2ba2b80e-bbf9-473a-8af9-49c89b315c3e</guid>
-      <description>Originally published Sat 26 Dec 2026 03:09 IST.
+      <guid isPermaLink="false">a23e4f63-3168-4966-af87-575ffac3fca3</guid>
+      <description>Originally published Sat 26 Dec 2026 10:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/b01c849c-5d22-498d-9380-60ffabb8d28e/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=b01c849c-5d22-498d-9380-60ffabb8d28e&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261225-2000-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/8ac07910-4cf9-4e53-8ff2-9253a215ecee/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=8ac07910-4cf9-4e53-8ff2-9253a215ecee&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261226-0300-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Fri 21:00): tagesschau 20:00 Uhr, 25.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3677654.html</link>
-      <pubDate>Sat, 26 Dec 2026 01:57:49 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 08:27:33 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">20f28753-376e-4615-9ffa-8e9ee5d70829-SENDUNGSAUDIO</guid>
       <description>Originally published Fri 25 Dec 2026 21:00 IST.
@@ -46,26 +46,30 @@ Waffenruhe zwischen Ukraine und Russland weitgehend eingehalten, Finnland wirft 
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1225/AU-20261225-2015-4700.mp3" length="8529572" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 03:00): Die Nachrichten vom 26.12.2026, 02:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48412.html</link>
-      <pubDate>Sat, 26 Dec 2026 01:56:49 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 10:00): Die Nachrichten vom 26.12.2026, 09:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48430.html</link>
+      <pubDate>Sat, 26 Dec 2026 08:26:33 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">cf3ad97d-d77b-5f76-b8a2-2da2de279914</guid>
-      <description>Originally published Sat 26 Dec 2026 03:00 IST.
+      <guid isPermaLink="false">a5ba0ccc-5cc6-57e5-b5c7-399fa8aceb7c</guid>
+      <description>Originally published Sat 26 Dec 2026 10:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/26/nachrichten_dlf_20261226_0200_0bdc9ef0.mp3?refId=nachrichten-108" length="5011518" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/26/nachrichten_dlf_20261226_0900_885d2374.mp3?refId=nachrichten-108" length="4922493" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Fri 20:00): The Happy Pod: The best stories of 2026</title>
-      <link>http://www.bbc.co.uk/programmes/p0pvm25h</link>
-      <pubDate>Sat, 26 Dec 2026 01:55:49 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Sat 06:27): Explosions in Kyiv as ceasefire ends</title>
+      <link>http://www.bbc.co.uk/programmes/p0pw4rbc</link>
+      <pubDate>Sat, 26 Dec 2026 08:25:33 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pvm25h</guid>
-      <description>Originally published Fri 25 Dec 2026 20:00 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0pw4rbc</guid>
+      <description>Originally published Sat 26 Dec 2026 06:27 IST.
 
-&lt;p&gt;The Happy Pod's happiest stories of 2026; including the man who's saving lives with the surgeon who saved his. Mesfin Dollar met Jim Kauten when he travelled from his home in Ethiopia to the United States for two heart surgeries. Now, they operate together with the charity Heart Attack Ethiopia. Also, meet the dads behind the viral sensation 'pints &amp;amp; ponytails'. The sessions include men learning how to do hair at the pub, but it's also trying to break the stigma surrounding mental health in fatherhood. Plus, the best friends who turned out to be sisters. The mother using a tattoo to talk to her son, Hunter, who is autistic and non-speaking. Jessica Fletcher says it's had a huge impact on her relationship with her son. We hear from the creator of 'A View from a Bridge' who leaves an old telephone for people to pick up and have a chat. Joe Bloom's videos have been viewed millions of times and, listen to the songs inspired by a toddler. Stephen Spencer writes songs out of the stories his three year old daughter tells him which have been a hit online.&lt;/p&gt;&lt;p&gt;(Photo: Mesfin Dollar, cardiovascular perfusionist (L) working with the man who saved his life, Dr Jim Kauten, cardiovascular surgeon (R). Credit Mesfin Dollar) &lt;/p&gt;&lt;p&gt;Our weekly collection of inspiring, uplifting and happy news from around the world.&lt;/p&gt;&lt;p&gt;Presenter:  Holly Gibbs. Music composed by Iona Hampson&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvlz7b.mp3" length="14528000" type="audio/mpeg"/>
+&lt;p&gt;There have been explosions in Kyiv, shortly after a Christmas truce between Ukraine and Russia expired. There are two more ceasefires scheduled over the holiday period. Also: Finland says it's shot down a Russian missile in its airspace. 19 people are killed in a crush in southern Nigeria. Pakistan closes down Al Jazeera's news bureau in Islamabad. US and China battle over export controls on AI microchips. And Harry Potter returns to Hogwarts - but can a TV reboot recreate the magic? &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
+Photo:  Aftermath of a Russian drone attack in Kyiv, Ukraine, 23 December 2026
+Credit:  REUTERS/Valentyn Ogirenko&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw4r8c.mp3" length="13488000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
