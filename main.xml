@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:02:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:44:15 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 10:51): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3679230.html</link>
-      <pubDate>Sun, 27 Dec 2026 11:02:58 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 18:12): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3679736.html</link>
+      <pubDate>Sun, 27 Dec 2026 17:44:15 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">0d03ceaf-e335-4a83-91d7-fc0ceadfa745</guid>
-      <description>Originally published Sun 27 Dec 2026 10:51 IST.
+      <guid isPermaLink="false">d6715b74-94c9-4f0d-90cf-f3e54362079e</guid>
+      <description>Originally published Sun 27 Dec 2026 18:12 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1227/AU-20261227-0951-0300.mp3" length="2018059" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1227/AU-20261227-1712-0700.mp3" length="1890187" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sun 12:09): 5am ET, December 27 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sun 19:09): 12pm ET, December 27 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sun, 27 Dec 2026 11:01:58 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 17:43:15 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">ec4a493d-c2a3-493e-b36d-16b15dd4c159</guid>
-      <description>Originally published Sun 27 Dec 2026 12:09 IST.
+      <guid isPermaLink="false">6c0ba1eb-1831-4ff7-9df3-0b5958c8a895</guid>
+      <description>Originally published Sun 27 Dec 2026 19:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/aac10c89-6648-4c8c-a968-9787e933d960/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=aac10c89-6648-4c8c-a968-9787e933d960&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261227-0500-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/263ebf72-b64f-4e31-bedb-a54504de0620/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=263ebf72-b64f-4e31-bedb-a54504de0620&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261227-1200-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Sat 21:00): tagesschau 20:00 Uhr, 26.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3678782.html</link>
-      <pubDate>Sun, 27 Dec 2026 11:00:58 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 17:42:15 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">275b841f-4330-426f-9414-a6f78e2d19c2-SENDUNGSAUDIO</guid>
       <description>Originally published Sat 26 Dec 2026 21:00 IST.
@@ -46,21 +46,30 @@ Extremwetterereignisse in Südamerika durch Phänomen El Niño, Bilanz des Wette
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1226/AU-20261226-2024-3500.mp3" length="14055714" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 12:00): Die Nachrichten vom 27.12.2026, 11:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48480.html</link>
-      <pubDate>Sun, 27 Dec 2026 10:59:58 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Sun 19:22): Abendjournal um 18 (27.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-27122026</link>
+      <pubDate>Sun, 27 Dec 2026 17:41:15 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">17496594-a063-59ae-ad99-49e021fa6dc9</guid>
-      <description>Originally published Sun 27 Dec 2026 12:00 IST.
+      <guid isPermaLink="false">di_oe1_journale_da1_24845a5e7484469ba61ace1cbc358961</guid>
+      <description>Originally published Sun 27 Dec 2026 19:22 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_24845a5e7484469ba61ace1cbc358961.mp3?etag=e8ac98e99f89b625b739ed9107501ca6" length="22129127" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 19:00): Die Nachrichten vom 27.12.2026, 18:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48494.html</link>
+      <pubDate>Sun, 27 Dec 2026 17:40:15 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">814ebf5e-a647-574b-8500-509d1c782b88</guid>
+      <description>Originally published Sun 27 Dec 2026 19:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/27/nachrichten_dlf_20261227_1100_1ef15cb4.mp3?refId=nachrichten-108" length="4993128" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/27/nachrichten_dlf_20261227_1800_3171e234.mp3?refId=nachrichten-108" length="9868622" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Local] BR24 Thema des Tages (Bayern) (Sun 11:00): Das Wichtigste am Sonntagtmorgen</title>
       <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/das-wichtigste-am-sonntagtmorgen/2125541</link>
-      <pubDate>Sun, 27 Dec 2026 10:58:58 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
+      <pubDate>Sun, 27 Dec 2026 17:39:15 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">1511a76c-b806-491d-a419-8e6b0ae697fe</guid>
       <description>Originally published Sun 27 Dec 2026 11:00 IST.
 
@@ -70,8 +79,8 @@ In Israel haben den dritten Samstag in Folge Regierungsgegner von Premierministe
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Sun 06:56): Cuban president vows not to surrender to US aggression</title>
       <link>http://www.bbc.co.uk/programmes/p0pw8f8y</link>
-      <pubDate>Sun, 27 Dec 2026 10:57:58 +0000</pubDate>
-      <itunes:episode>6</itunes:episode>
+      <pubDate>Sun, 27 Dec 2026 17:38:15 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pw8f8y</guid>
       <description>Originally published Sun 27 Dec 2026 06:56 IST.
 
