@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sun, 27 Dec 2026 04:00:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:02:58 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 05:47): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3678976.html</link>
-      <pubDate>Sun, 27 Dec 2026 04:00:21 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 10:51): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3679230.html</link>
+      <pubDate>Sun, 27 Dec 2026 11:02:58 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">3d296076-ad29-41d1-bad0-7fcdc97f5d49</guid>
-      <description>Originally published Sun 27 Dec 2026 05:47 IST.
+      <guid isPermaLink="false">0d03ceaf-e335-4a83-91d7-fc0ceadfa745</guid>
+      <description>Originally published Sun 27 Dec 2026 10:51 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1227/AU-20261227-0447-3100.mp3" length="2314507" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1227/AU-20261227-0951-0300.mp3" length="2018059" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sun 05:09): 10pm ET, December 26 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sun 12:09): 5am ET, December 27 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sun, 27 Dec 2026 03:59:21 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 11:01:58 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">223afce1-adac-4ab1-a5ba-bc0b0e3f0f61</guid>
-      <description>Originally published Sun 27 Dec 2026 05:09 IST.
+      <guid isPermaLink="false">ec4a493d-c2a3-493e-b36d-16b15dd4c159</guid>
+      <description>Originally published Sun 27 Dec 2026 12:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/6e79a6d1-f9bb-47c1-9859-377c264f4b88/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=6e79a6d1-f9bb-47c1-9859-377c264f4b88&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261226-2200-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/aac10c89-6648-4c8c-a968-9787e933d960/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=aac10c89-6648-4c8c-a968-9787e933d960&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261227-0500-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Sat 21:00): tagesschau 20:00 Uhr, 26.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3678782.html</link>
-      <pubDate>Sun, 27 Dec 2026 03:58:21 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 11:00:58 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">275b841f-4330-426f-9414-a6f78e2d19c2-SENDUNGSAUDIO</guid>
       <description>Originally published Sat 26 Dec 2026 21:00 IST.
@@ -46,30 +46,39 @@ Extremwetterereignisse in Südamerika durch Phänomen El Niño, Bilanz des Wette
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1226/AU-20261226-2024-3500.mp3" length="14055714" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 04:00): Die Nachrichten vom 27.12.2026, 03:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48462.html</link>
-      <pubDate>Sun, 27 Dec 2026 03:57:21 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 12:00): Die Nachrichten vom 27.12.2026, 11:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48480.html</link>
+      <pubDate>Sun, 27 Dec 2026 10:59:58 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">8f424c37-0f41-5599-b3e7-a90b0b66cdc4</guid>
-      <description>Originally published Sun 27 Dec 2026 04:00 IST.
+      <guid isPermaLink="false">17496594-a063-59ae-ad99-49e021fa6dc9</guid>
+      <description>Originally published Sun 27 Dec 2026 12:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/27/nachrichten_dlf_20261227_0300_bf39ea28.mp3?refId=nachrichten-108" length="4987277" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/27/nachrichten_dlf_20261227_1100_1ef15cb4.mp3?refId=nachrichten-108" length="4993128" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Sat 06:27): Explosions in Kyiv as ceasefire ends</title>
-      <link>http://www.bbc.co.uk/programmes/p0pw4rbc</link>
-      <pubDate>Sun, 27 Dec 2026 03:56:21 +0000</pubDate>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Sun 11:00): Das Wichtigste am Sonntagtmorgen</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/das-wichtigste-am-sonntagtmorgen/2125541</link>
+      <pubDate>Sun, 27 Dec 2026 10:58:58 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pw4rbc</guid>
-      <description>Originally published Sat 26 Dec 2026 06:27 IST.
+      <guid isPermaLink="false">1511a76c-b806-491d-a419-8e6b0ae697fe</guid>
+      <description>Originally published Sun 27 Dec 2026 11:00 IST.
 
-&lt;p&gt;There have been explosions in Kyiv, shortly after a Christmas truce between Ukraine and Russia expired. There are two more ceasefires scheduled over the holiday period. Also: Finland says it's shot down a Russian missile in its airspace. 19 people are killed in a crush in southern Nigeria. Pakistan closes down Al Jazeera's news bureau in Islamabad. US and China battle over export controls on AI microchips. And Harry Potter returns to Hogwarts - but can a TV reboot recreate the magic? &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+In Israel haben den dritten Samstag in Folge Regierungsgegner von Premierminister Eisenkot demonstriert. Dabei kam es erneut zu Ausschreitungen und Zusammenstößen mit der Polizei. Es gab Verletzte und Dutzende Festnahmen.</description>
+      <enclosure url="https://media.neuland.br.de/file/2125541/c/feed/das-wichtigste-am-sonntagtmorgen.mp3" length="15176109" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[EN|In-Depth] BBC Global News Podcast (Sun 06:56): Cuban president vows not to surrender to US aggression</title>
+      <link>http://www.bbc.co.uk/programmes/p0pw8f8y</link>
+      <pubDate>Sun, 27 Dec 2026 10:57:58 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
+      <guid isPermaLink="false">urn:bbc:podcast:p0pw8f8y</guid>
+      <description>Originally published Sun 27 Dec 2026 06:56 IST.
+
+&lt;p&gt;President Miguel Díaz-Canel says Cuba will not surrender in the face of US aggression, as American military activity fuels fears of an attack similar to the operation that ousted the Maduro regime in Venezuela. Also: Israel kills Hezbollah's military chief of staff in an airstrike in Lebanon. Ukraine deploys robots to rescue civilians from the front line. El Niño batters South America with extreme weather. Korean food wins over the world but struggles at home. And would you like a pet brick?&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
-Photo:  Aftermath of a Russian drone attack in Kyiv, Ukraine, 23 December 2026
-Credit:  REUTERS/Valentyn Ogirenko&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw4r8c.mp3" length="13488000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Cuba's President Miguel Díaz-Canel and his wife Lis Cuesta attend an event in Havana, November 26 2026.&lt;/p&gt;&lt;p&gt;Credit: Reuters/Norlys Perez&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw8f4p.mp3" length="13560000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
