@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:16:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:34:57 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,103 +13,84 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Mon 10:51): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3680638.html</link>
-      <pubDate>Mon, 28 Dec 2026 09:16:04 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Mon 21:38): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3681896.html</link>
+      <pubDate>Mon, 28 Dec 2026 20:34:57 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">43ed8296-7fa3-4b9b-bc3b-371c8de86831</guid>
-      <description>Originally published Mon 28 Dec 2026 10:51 IST.
+      <guid isPermaLink="false">5d18dc8e-5e00-4b79-b2d0-8fee67b46f37</guid>
+      <description>Originally published Mon 28 Dec 2026 21:38 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1228/AU-20261228-0951-1500.mp3" length="2115979" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1228/AU-20261228-2038-3900.mp3" length="1745419" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Mon 11:09): 4am ET, December 28 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Mon 22:12): 3pm ET, December 28 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Mon, 28 Dec 2026 09:15:04 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 20:33:57 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">0971f8dd-c4ee-4871-98bb-06ff1b603a03</guid>
-      <description>Originally published Mon 28 Dec 2026 11:09 IST.
+      <guid isPermaLink="false">502adbb7-c5d1-4da1-9090-7bf600604001</guid>
+      <description>Originally published Mon 28 Dec 2026 22:12 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/b5f6b624-04d3-4d4a-85c4-1eeb2c9aa3c3/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=b5f6b624-04d3-4d4a-85c4-1eeb2c9aa3c3&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261228-0400-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/6afc1eec-dad4-4251-83d2-833630d30106/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=6afc1eec-dad4-4251-83d2-833630d30106&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261228-1500-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[HE|Overview] חדשון בעברית קלה (Mon 07:00): חדשון בעברית קלה (28/12/2026)</title>
-      <link>https://hadshon.education.gov.il/</link>
-      <pubDate>Mon, 28 Dec 2026 09:14:04 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Mon 21:00): tagesschau 20:00 Uhr, 28.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3681886.html</link>
+      <pubDate>Mon, 28 Dec 2026 20:32:57 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">https://tum-files.education.gov.il/hadshon/2026/12/28-12-26.m4a</guid>
-      <description>Originally published Mon 28 Dec 2026 07:00 IST.
+      <guid isPermaLink="false">018518a6-73d0-407e-9053-f19c33843d8a-SENDUNGSAUDIO</guid>
+      <description>Originally published Mon 28 Dec 2026 21:00 IST.
 
-• דלג ל
-• משרד החינוך
-• בּשׂרֵפָה הלַילָה בּקִיבּוּץ שַעַר העֲמָקִים שֶבּאֵזוֹר חֵיפָה נִספְּתָה אישה כּבַת 80, ובשׂרֵפה בּדִימוֹנָה נִפגְעָה אֲנוּשוֹת אישה כּבַת 60. נְצִיבוּת כִּיבּוּי והַצָלָה קוֹרֵאת לצִיבּוּר שוּב להַתקִין בּבָּתים גַלָאֵי עָשָן
-• קְצִין מִשטָרה וחַיָיל נִפצְעוּ קל הלַילָה אַחרֵי שֶעֶשׂרוֹת בּנֵי אָדם הִתפָּרעוּ ותָקפוּ אותם בּמוֹדִיעִין עִילִית, בּעִקבוֹת מַעֲצָר של שנֵי חֲשוּדים בּזְרִיקַת חֲפָצִים על אוֹטובּוּסים. שִבעָה אֲנָשִים נֶעֶצרוּ
-• רה&quot;מ אַיזנקוֹט הוֹרָה אֶמֶש להָקִים צֶוֶות בֵּין-מִשׂרָדִי לטִיפּוּל בּאַלִימוּת ובהֲסָתָה בּרָאשוּת סְגָנוֹ, השַׂר יוֹרם כֹּהֵן (רֹאש השַבַּ&quot;כּ לשֶעָבַר)
-• סֶקֶר ההִסתַדרוּת: 65% מנַהָגֵי האוֹטוֹבּוּסִים בָּאָרץ חָווּ אַלִימוּת; יו&quot;ר ההִסתַדרוּת מאַיֵים בּהַשבָּתָה כּלָלִית של התַחבּוּרָה הצִיבּוּרית
-• הנשׂיא טראמפּ בּרֵיאָיוֹן לרֶשֶת פוֹקְס נְיוּז: בּיקַשתי מרה&quot;מ אַיזנקוֹט בּפְגִישָתֵנוּ לנַרמֵל את היְחָסִים עִם סוּריָה
-• נְגִיד בַּנְק ישׂראל פּרופ' אָמיר יָרוֹן הוֹדִיעַ לרֹאש המֶמשָלה על הִתפַּטרוּתוֹ מתַפקִידוֹ
-• התַחֲזית: הִתקָרְרוּת נִיכֶּרֶת, גֶשם ורוּחוֹת חֲזָקוֹת
-• אִם יש לכם תְגוּבוֹת, הֶעָרוֹת והַצָעוֹת לחַדשוֹן - נִשׂמַח לִשמוֹעַ מִכֶּם!
-• צבא ובטחון
-• חג ומועד</description>
-      <enclosure url="https://tum-files.education.gov.il/hadshon/2026/12/28-12-26.m4a" length="1723489" type="audio/mp4"/>
+US-Präsident Trump wertet Angriffe seines Militärs auf Kuba als vollen Erfolg, Die Lage nach dem Angriff in Kuba, Internationale Kritik auf die US-Militärangriffe, Mindestens zwei Tote bei Hauseinsturz in Leverkusen, Mehrheit der Wirtschaftsverbände erwartet 2027 ein höheres Produktionsvolumen, Norwegerin Eirin Maria Kvandal holt Sieg bei Auftakt der ersten Vierschanzentournee der Frauen in Oberstdorf, Das Wetter</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1228/AU-20261228-2024-3600.mp3" length="14529571" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Sun 21:00): tagesschau 20:00 Uhr, 27.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3679900.html</link>
-      <pubDate>Mon, 28 Dec 2026 09:13:04 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Mon 22:00): Die Nachrichten vom 28.12.2026, 21:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48558.html</link>
+      <pubDate>Mon, 28 Dec 2026 20:31:57 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">a76b6836-7910-417b-88dd-de5f51daef21-SENDUNGSAUDIO</guid>
-      <description>Originally published Sun 27 Dec 2026 21:00 IST.
-
-Sorge vor möglichem US-Militäreinsatz in Kuba, Anhänger von ehemaligem Premier Netanjahu protestieren erneut gegen neue Regierung in Israel, Präsidentschaftswahlen in Serbien, Vor Inkrafttreten des Spritpreis-Deckels, Nepal nach der Flutkatastrophe, Außeneinsatz an der Internationalen Raumstation ISS, Das Wetter</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1227/AU-20261227-2025-3300.mp3" length="14760354" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Mon 10:30): Die Nachrichten vom 28.12.2026, 09:30 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48532.html</link>
-      <pubDate>Mon, 28 Dec 2026 09:12:04 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">44dbb5ee-2c9c-5c53-b3f7-a2868cfdd9eb</guid>
-      <description>Originally published Mon 28 Dec 2026 10:30 IST.
+      <guid isPermaLink="false">b9da1f44-6fde-590c-863a-eeb23fa02828</guid>
+      <description>Originally published Mon 28 Dec 2026 22:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/28/nachrichten_dlf_20261228_0930_c8c55184.mp3?refId=nachrichten-108" length="5025729" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/28/nachrichten_dlf_20261228_2100_5a3d06c5.mp3?refId=nachrichten-108" length="4937957" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Mon 09:28): Morgenjournal um 8 (28.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-28122026</link>
-      <pubDate>Mon, 28 Dec 2026 09:11:04 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Mon 19:33): Abendjournal um 18 (28.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-28122026</link>
+      <pubDate>Mon, 28 Dec 2026 20:30:57 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">di_oe1_journale_da1_4bbb20cbfa2445ec9b19b612fb500855</guid>
+      <description>Originally published Mon 28 Dec 2026 19:33 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_4bbb20cbfa2445ec9b19b612fb500855.mp3?etag=e2fe707ff578a40292421dfb79d24762" length="36342302" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Mon 19:17): Unklarheit um Rigaer 94 | Umgekippter Baum | Geschenkeumtausch</title>
+      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/rigaer-strasse-94-umgekippter-baum-wilmersdorf-geschenk-umtausch.html</link>
+      <pubDate>Mon, 28 Dec 2026 20:29:57 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_6876d117c74a4ca6aa708ba36a4087a5</guid>
-      <description>Originally published Mon 28 Dec 2026 09:28 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_6876d117c74a4ca6aa708ba36a4087a5.mp3?etag=bc83dd53298e4afb9c52937b1e72fcbe" length="29191030" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/8f/05/8f05e84c-826f-4efa-9c96-91f03b5f3353/8f05e84c-826f-4efa-9c96-91f03b5f3353_mp3-256kd.mp3</guid>
+      <description>Originally published Mon 28 Dec 2026 19:17 IST.
+
+Blockierte Wohnungen, anh&amp;#228;ngige R&amp;#228;umungsklagen, abgedrehter Strom: Auch &amp;#252;ber Weihnachten gab es weiter viel juristische Unklarheit und Chaos in dem ehemals besetzten Haus in Berlin-Friedrichshain an der Rigaer Stra&amp;#223;e 94. Unterst&amp;#252;tzer aus der linksautonomen Szene haben nun zu Krawallen zum Jahreswechsel aufgerufen. Weitere Themen: Mindestens zw&amp;#246;lf Meter hoher Baum in Berlin-Wilmersdorf umgekippt. Geschenkeumtausch in Cottbus nach Weihnachten. Berliner Feuerwehr bereitet sich auf Silvester vor.
+&amp;#160;
+&quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
+      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/8f/05/8f05e84c-826f-4efa-9c96-91f03b5f3353/8f05e84c-826f-4efa-9c96-91f03b5f3353_mp3-256kd.mp3" length="22386195" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Sun 19:53): Das Wichtigste am Sonntagabend</title>
-      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/das-wichtigste-am-sonntagabend-8/2125545</link>
-      <pubDate>Mon, 28 Dec 2026 09:10:04 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Mon 15:26): US attack on Cuba</title>
+      <link>http://www.bbc.co.uk/programmes/p0pwf3sx</link>
+      <pubDate>Mon, 28 Dec 2026 20:28:57 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">123f4fdd-a88e-4e69-a31b-b08321e66a45</guid>
-      <description>Originally published Sun 27 Dec 2026 19:53 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0pwf3sx</guid>
+      <description>Originally published Mon 28 Dec 2026 15:26 IST.
 
-Die Sorge vor einem US-Militäreinsatz in Kuba wächst, nachdem die USA binnen 24 Stunden mindestens 22 Tankflugzeuge nach Florida verlegt haben. Außerdem bekommt Serbien einen neuen Präsidenten, er wurde heute direkt vom Volk gewählt, die Wahlbeteiligung allerdings war niedrig.</description>
-      <enclosure url="https://media.neuland.br.de/file/2125545/c/feed/das-wichtigste-am-sonntagabend-8.mp3" length="14549037" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Mon 07:27): Trump won't sign, or veto, China AI chip bill</title>
-      <link>http://www.bbc.co.uk/programmes/p0pwc9wf</link>
-      <pubDate>Mon, 28 Dec 2026 09:09:04 +0000</pubDate>
-      <itunes:episode>8</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pwc9wf</guid>
-      <description>Originally published Mon 28 Dec 2026 07:27 IST.
-
-&lt;p&gt;President Trump says he won't sign the bill limiting AI chip exports because it would do &quot;serious damage&quot; to US China relations. However, he won't veto the bill either which means it will automatially become law after 10 days.&lt;/p&gt;&lt;p&gt;Also: US politicians from across the political spectrum have urged President Trump not to take military action against Cuba. We speak to our correspondent in Beijing about what might happen next. Security is being tightened on the border between Bangladesh and India which the exiled former leader Sheikh Hasina is expected to try to cross in the coming hours. Thousands attended the funeral of Hezbollah's military chief, Bilal Abu Issa, who was killed in an Israeli military strike on Saturday. Record snowfall and heavy rain have triggered deadly avalanches and landslides in the western Himalayas.  And a woman is reunited with a letter that was written to her 23 years ago.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;President Trump says a naval shipyard in the port of Havana, which could build and attack test drones capable of threatening the US, was targeted and destroyed in American air strikes. He said there would only be further action if Cuba tried to retaliate. Cuban Americans turned out in the early hours in Miami to welcome the US strikes. The Cuban president, Miguel Diaz-Canel, said Cuba had no offensive weapons intended to strike US territory but said its armed forces were ready to repel any aggression. Russia and China condemned the US attack, as did Brazil. But Colombia's president applauded the military action, saying the world's democracies should defend the freedom of the Cuban people.&lt;/p&gt;&lt;p&gt;Also: Bangladesh's exiled former leader, Sheikh Hasina, says the authorities have denied her entry to her country as she tried to cross the border from India. And do dolphins feel empathy?&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: US President Donald Trump on Christmas Eve at Mar-a-Lago in Florida.&lt;/p&gt;&lt;p&gt;Credit: REUTERS/Nathan Howard&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwc9hc.mp3" length="12960000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: A view of the port of Havana after the US launched strikes against Cuba
+Credit: Norlys Perez, Reuters&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwf3f3.mp3" length="8808000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
