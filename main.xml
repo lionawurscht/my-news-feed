@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:50:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:55:01 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,54 +13,43 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sun 21:27): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3679902.html</link>
-      <pubDate>Sun, 27 Dec 2026 21:50:17 +0000</pubDate>
-      <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">8a48023a-85f7-4296-a696-9c008bda1f69</guid>
-      <description>Originally published Sun 27 Dec 2026 21:27 IST.
-
-tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1227/AU-20261227-2027-1100.mp3" length="2056459" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[EN|Overview] NPR News Now (Sun 23:09): 4pm ET, December 27 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Mon 03:09): 8pm ET, December 27 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sun, 27 Dec 2026 21:49:17 +0000</pubDate>
-      <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">56aedfcd-a0b2-4fdf-9164-4bd6730df849</guid>
-      <description>Originally published Sun 27 Dec 2026 23:09 IST.
+      <pubDate>Mon, 28 Dec 2026 01:55:01 +0000</pubDate>
+      <itunes:episode>1</itunes:episode>
+      <guid isPermaLink="false">8ebf9e49-f7ee-4cda-b9b5-735b272f06e3</guid>
+      <description>Originally published Mon 28 Dec 2026 03:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/28519058-a3fd-4b4b-90b7-f54cb6d3d47f/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=28519058-a3fd-4b4b-90b7-f54cb6d3d47f&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261227-1600-long&amp;p=500005&amp;d=280&amp;size=4586728" length="4586728" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/82fac331-068b-4280-8c96-a605f55189ad/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=82fac331-068b-4280-8c96-a605f55189ad&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261227-2000-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Sun 21:00): tagesschau 20:00 Uhr, 27.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3679900.html</link>
-      <pubDate>Sun, 27 Dec 2026 21:48:17 +0000</pubDate>
-      <itunes:episode>3</itunes:episode>
+      <pubDate>Mon, 28 Dec 2026 01:54:01 +0000</pubDate>
+      <itunes:episode>2</itunes:episode>
       <guid isPermaLink="false">a76b6836-7910-417b-88dd-de5f51daef21-SENDUNGSAUDIO</guid>
       <description>Originally published Sun 27 Dec 2026 21:00 IST.
 
-Sorge vor möglichem US-Militäreinsatz in Kuba, Anhänger von ehemaligem Premier Netanjahu protestieren erneut gegen neue Regierung in Israel, Präsidentschaftswahlen in Serbien, Vor Inkrafttreten des Spritpreis-Deckels, Nepal sechs Monate nach Flutkatastrophe, Außeneinsatz an der Internationalen Raumstation ISS, Das Wetter</description>
+Sorge vor möglichem US-Militäreinsatz in Kuba, Anhänger von ehemaligem Premier Netanjahu protestieren erneut gegen neue Regierung in Israel, Präsidentschaftswahlen in Serbien, Vor Inkrafttreten des Spritpreis-Deckels, Nepal nach der Flutkatastrophe, Außeneinsatz an der Internationalen Raumstation ISS, Das Wetter</description>
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1227/AU-20261227-2025-3300.mp3" length="14760354" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sun 22:00): Die Nachrichten vom 27.12.2026, 21:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48500.html</link>
-      <pubDate>Sun, 27 Dec 2026 21:47:17 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">926e80da-ab1f-50f7-8506-65b27c9174f9</guid>
-      <description>Originally published Sun 27 Dec 2026 22:00 IST.
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Mon 03:00): Die Nachrichten vom 28.12.2026, 02:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48508.html</link>
+      <pubDate>Mon, 28 Dec 2026 01:53:01 +0000</pubDate>
+      <itunes:episode>3</itunes:episode>
+      <guid isPermaLink="false">8374e2fd-1f42-57f3-b750-41f0ca7faf74</guid>
+      <description>Originally published Mon 28 Dec 2026 03:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/27/nachrichten_dlf_20261227_2100_1216b0a5.mp3?refId=nachrichten-108" length="5010264" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/28/nachrichten_dlf_20261228_0200_e6295246.mp3?refId=nachrichten-108" length="5011518" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Ö1 Journal um acht (Sun 19:22): Abendjournal um 18 (27.12.2026)</title>
       <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-27122026</link>
-      <pubDate>Sun, 27 Dec 2026 21:46:17 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
+      <pubDate>Mon, 28 Dec 2026 01:52:01 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
       <guid isPermaLink="false">di_oe1_journale_da1_24845a5e7484469ba61ace1cbc358961</guid>
       <description>Originally published Sun 27 Dec 2026 19:22 IST.</description>
       <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_24845a5e7484469ba61ace1cbc358961.mp3?etag=e8ac98e99f89b625b739ed9107501ca6" length="22129127" type="audio/mpeg"/>
@@ -68,8 +57,8 @@ Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktual
     <item>
       <title>[DE|Local] BR24 Thema des Tages (Bayern) (Sun 19:53): Das Wichtigste am Sonntagabend</title>
       <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/das-wichtigste-am-sonntagabend-8/2125545</link>
-      <pubDate>Sun, 27 Dec 2026 21:45:17 +0000</pubDate>
-      <itunes:episode>6</itunes:episode>
+      <pubDate>Mon, 28 Dec 2026 01:51:01 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">123f4fdd-a88e-4e69-a31b-b08321e66a45</guid>
       <description>Originally published Sun 27 Dec 2026 19:53 IST.
 
@@ -79,8 +68,8 @@ Die Sorge vor einem US-Militäreinsatz in Kuba wächst, nachdem die USA binnen 2
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Sun 22:00): The Global Story: The politics of time</title>
       <link>http://www.bbc.co.uk/programmes/p0pvysvl</link>
-      <pubDate>Sun, 27 Dec 2026 21:44:17 +0000</pubDate>
-      <itunes:episode>7</itunes:episode>
+      <pubDate>Mon, 28 Dec 2026 01:50:01 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pvysvl</guid>
       <description>Originally published Sun 27 Dec 2026 22:00 IST.
 
