@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Tue, 29 Dec 2026 11:57:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 19:42:47 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,85 +13,84 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Tue 11:45): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3682810.html</link>
-      <pubDate>Tue, 29 Dec 2026 11:57:43 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Tue 20:22): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3683980.html</link>
+      <pubDate>Tue, 29 Dec 2026 19:42:47 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">0d3b74bb-9d9e-4c5d-91b3-045dbd2eb42a</guid>
-      <description>Originally published Tue 29 Dec 2026 11:45 IST.
+      <guid isPermaLink="false">3e8a0374-2070-4599-bbea-8a04ae7bb9da</guid>
+      <description>Originally published Tue 29 Dec 2026 20:22 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1229/AU-20261229-1045-2700.mp3" length="2691211" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1229/AU-20261229-1922-0500.mp3" length="1913227" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Tue 13:15): 6am ET, December 29 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Tue 21:14): 2pm ET, December 29 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Tue, 29 Dec 2026 11:56:43 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 19:41:47 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">674d2712-7bad-4a8c-9634-a6d189ffc29a</guid>
-      <description>Originally published Tue 29 Dec 2026 13:15 IST.
+      <guid isPermaLink="false">9cc3b002-34b0-442c-be87-9034d8d264d9</guid>
+      <description>Originally published Tue 29 Dec 2026 21:14 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/9ada593c-b39d-481c-9b99-182ac57ae5da/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=9ada593c-b39d-481c-9b99-182ac57ae5da&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261229-0600-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/b2630b06-3e31-4394-baa1-5e22beb4e8bd/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=b2630b06-3e31-4394-baa1-5e22beb4e8bd&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261229-1400-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Mon 21:00): tagesschau 20:00 Uhr, 28.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3681886.html</link>
-      <pubDate>Tue, 29 Dec 2026 11:55:43 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Tue 21:00): tagesschau 20:00 Uhr, 29.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3684056.html</link>
+      <pubDate>Tue, 29 Dec 2026 19:40:47 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">018518a6-73d0-407e-9053-f19c33843d8a-SENDUNGSAUDIO</guid>
-      <description>Originally published Mon 28 Dec 2026 21:00 IST.
+      <guid isPermaLink="false">af5c9884-7538-4c86-92a5-210450f32141-SENDUNGSAUDIO</guid>
+      <description>Originally published Tue 29 Dec 2026 21:00 IST.
 
-US-Präsident Trump wertet Angriffe seines Militärs auf Kuba als vollen Erfolg, Die Lage nach dem Angriff in Kuba, Internationale Kritik auf die US-Militärangriffe, Mindestens zwei Tote bei Hauseinsturz in Leverkusen, Mehrheit der Wirtschaftsverbände erwartet 2027 ein höheres Produktionsvolumen, Das Wetter</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1228/AU-20261228-2024-3600.mp3" length="14529571" type="audio/mpeg"/>
+Nach US-Angriff erhebliche Zweifel an Bedrohung der USA durch Kuba, Nach Einsturz eines Hauses in Leverkusen Ermittlungen gegen Hausbewohner, Erneut Diskussionen über ein mögliches Böllerverbot an Silvester, Mehr als 200 Millionen Kinder und Jugendliche werden laut UNICEF 2027 humanitäre Hilfe benötigen, Großer Andrang auf Tauschbörsen nach Weihnachten, Vierschanzentournee in Oberstdorf, Das Wetter</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1229/AU-20261229-2025-0900.mp3" length="15102115" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Tue 13:30): Die Nachrichten vom 29.12.2026, 12:30 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48600.html</link>
-      <pubDate>Tue, 29 Dec 2026 11:54:43 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Tue 19:33): Abendjournal um 18 (29.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-29122026</link>
+      <pubDate>Tue, 29 Dec 2026 19:39:47 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">b0133c21-42fe-57d2-8683-be7bbb90e525</guid>
-      <description>Originally published Tue 29 Dec 2026 13:30 IST.
+      <guid isPermaLink="false">di_oe1_journale_da1_a2355eee247a45f0bf6edc585c135cfc</guid>
+      <description>Originally published Tue 29 Dec 2026 19:33 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_a2355eee247a45f0bf6edc585c135cfc.mp3?etag=699121cdaa5beaec80f15c8f42f6cb08" length="36474338" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Tue 19:00): Die Nachrichten vom 29.12.2026, 18:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48612.html</link>
+      <pubDate>Tue, 29 Dec 2026 19:38:47 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">e8b09ed1-9060-50f9-8f88-93d0d5929739</guid>
+      <description>Originally published Tue 29 Dec 2026 19:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/29/nachrichten_dlf_20261229_1230_6790796f.mp3?refId=nachrichten-108" length="5051642" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/29/nachrichten_dlf_20261229_1800_47be984f.mp3?refId=nachrichten-108" length="9862353" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Tue 09:29): Morgenjournal um 8 (29.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-29122026</link>
-      <pubDate>Tue, 29 Dec 2026 11:53:43 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_ffe3d78b2c1741d89f3b3648a54ba8fd</guid>
-      <description>Originally published Tue 29 Dec 2026 09:29 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_ffe3d78b2c1741d89f3b3648a54ba8fd.mp3?etag=bac33546fc67c4e46d99dfc1f80cd52a" length="29170273" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Mon 19:17): Unklarheit um Rigaer 94 | Umgekippter Baum | Geschenkeumtausch</title>
-      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/rigaer-strasse-94-umgekippter-baum-wilmersdorf-geschenk-umtausch.html</link>
-      <pubDate>Tue, 29 Dec 2026 11:52:43 +0000</pubDate>
+      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Tue 19:17): Silvester-Vorbereitungen | Laienfahrausbildung | Müllbilanz</title>
+      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/silvester-vorbereitung-party-feuerwerk-fahrschule-muell.html</link>
+      <pubDate>Tue, 29 Dec 2026 19:37:47 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/8f/05/8f05e84c-826f-4efa-9c96-91f03b5f3353/8f05e84c-826f-4efa-9c96-91f03b5f3353_mp3-256kd.mp3</guid>
-      <description>Originally published Mon 28 Dec 2026 19:17 IST.
+      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/56/b7/56b73664-e876-4b7d-90e9-eab9c7187406/56b73664-e876-4b7d-90e9-eab9c7187406_mp3-256kd.mp3</guid>
+      <description>Originally published Tue 29 Dec 2026 19:17 IST.
 
-Blockierte Wohnungen, anh&amp;#228;ngige R&amp;#228;umungsklagen, abgedrehter Strom: Auch &amp;#252;ber Weihnachten gab es weiter viel juristische Unklarheit und Chaos in dem ehemals besetzten Haus in Berlin-Friedrichshain an der Rigaer Stra&amp;#223;e 94. Unterst&amp;#252;tzer aus der linksautonomen Szene haben nun zu Krawallen zum Jahreswechsel aufgerufen. Weitere Themen: Mindestens zw&amp;#246;lf Meter hoher Baum in Berlin-Wilmersdorf umgekippt. Geschenkeumtausch in Cottbus nach Weihnachten. Berliner Feuerwehr bereitet sich auf Silvester vor.
+Unter dem Motto &quot;YEAH 27&quot; wird am Brandenburger Tor in Berlin ins neue Jahr gefeiert. Unter anderem wird Techno-Legende Doktor Motte auflegen. Mit 25 000 Besuchern wird gerechnet. Das gro&amp;#223;e Feuerwerk wird auch im Fernsehen &amp;#252;bertragen. Es ist allerdings nicht die einzige Party auf der Stra&amp;#223;e des 17. Juni. Weitere Themen: Feuerwerksverkauf gestartet. Streit um Laienausbildung in der Fahrschule. Mehr illegale M&amp;#252;llentsorgung in Berlin.
 &amp;#160;
 &quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
-      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/8f/05/8f05e84c-826f-4efa-9c96-91f03b5f3353/8f05e84c-826f-4efa-9c96-91f03b5f3353_mp3-256kd.mp3" length="22386195" type="audio/x-mpeg"/>
+      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/56/b7/56b73664-e876-4b7d-90e9-eab9c7187406/56b73664-e876-4b7d-90e9-eab9c7187406_mp3-256kd.mp3" length="22785559" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Tue 07:53): What's next after US strikes on Cuba?</title>
-      <link>http://www.bbc.co.uk/programmes/p0pwh07v</link>
-      <pubDate>Tue, 29 Dec 2026 11:51:43 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Tue 17:30): International pressure on US rises after Cuba attack</title>
+      <link>http://www.bbc.co.uk/programmes/p0pwjz40</link>
+      <pubDate>Tue, 29 Dec 2026 19:36:47 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pwh07v</guid>
-      <description>Originally published Tue 29 Dec 2026 07:53 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0pwjz40</guid>
+      <description>Originally published Tue 29 Dec 2026 17:30 IST.
 
-&lt;p&gt;Cuba's president, Miguel Diaz-Canel, has accused the US of seeking to exterminate the Cuban people and insisted that nothing would force his country to make concessions. Donald Trump has said military action &quot;may go all the way&quot;, but his strikes have been met with strong criticism at home and abroad, and galvanised Democrats' attempts to curtail his powers. &lt;/p&gt;&lt;p&gt;Also: In a rare acknowledgement, President Putin has admitted that Russia was responsible for a cruise missile entering Finnish airspace last week, blaming a technical malfunction. The robot behind what could be a revolution in the treatment of bowel cancer. How a group of schoolchildren in Brazil solved a decades old problem for rural communities in the Amazon. NASA prepares a major test of the rocket system which could take humans back to the moon. And as the Hollywood awards season gets underway, we meet the star of The Odyssey, Samantha Morton.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;President Trump is facing mounting international criticism for his decision to attack a military base in the Cuban capital Havana. The President said he ordered the strike because Cuba's drone capabilities posed a “direct threat” to the United States. Senior Democrat lawmakers say a congressional intelligence briefing revealed no imminent threat to Washington that would warrant such action. China's Foreign Minister Wang Yi condemned what he called the &quot;arbitrary use of force''. Britain's Foreign Secretary Ed Miliband said the UK hadn't seen evidence to justify the US military action against Cuba. There have also been protests against the US intervention in a number of cities worldwide, including Seoul, Rome and Paris.&lt;/p&gt;&lt;p&gt;Also: The United Nations says it has received &quot;alarming&quot; reports of civilian casualties and people fleeing fighting in eastern Sudan on the border with Ethiopia. Bangladesh has accused India of involvement in the former Prime Minister Sheikh Hasina's failed attempt to return home from exile. The number of migrants coming to the UK in small boats fell by nearly 40% in 2026. And what did an EU study reveal about conspiracy theories?&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
-Photo: Cuba's President Miguel Diaz-Canel carries a Cuban flag during a rally in Havana, Cuba.
-Credit: Yamil Lage/REUTERS&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwgy6m.mp3" length="12768000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: An activist wearing a cutout mask depicting US President Donald Trump takes part in an anti-US rally to condemn US strikes against Cuba in front of the US Embassy in Seoul, South Korea, December 29, 2026.
+Credit: REUTERS/Kim Hong-Ji&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwjyk0.mp3" length="12616000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
