@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:56:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:49:22 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Wed 10:39): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3684858.html</link>
-      <pubDate>Wed, 30 Dec 2026 08:56:18 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Wed 17:55): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3685816.html</link>
+      <pubDate>Wed, 30 Dec 2026 16:49:22 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">1cb3189c-9a2e-4621-8c29-05c536303ad9</guid>
-      <description>Originally published Wed 30 Dec 2026 10:39 IST.
+      <guid isPermaLink="false">ec79f893-d1fa-4f4c-9095-9aa44dcd8ded</guid>
+      <description>Originally published Wed 30 Dec 2026 17:55 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1230/AU-20261230-0939-4300.mp3" length="1834895" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1230/AU-20261230-1655-3700.mp3" length="1879051" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Wed 10:12): 3am ET, December 30 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Wed 18:12): 11am ET, December 30 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Wed, 30 Dec 2026 08:55:18 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 16:48:22 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">25c10833-78da-4c3a-81f7-c94db62d6edc</guid>
-      <description>Originally published Wed 30 Dec 2026 10:12 IST.
+      <guid isPermaLink="false">c1df4dc4-1679-480e-b374-5d1ac42e6870</guid>
+      <description>Originally published Wed 30 Dec 2026 18:12 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/1dad26a8-35d4-485e-a1a1-97ede0ab9d75/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=1dad26a8-35d4-485e-a1a1-97ede0ab9d75&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261230-0300-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/0d8f2f4e-87f0-4a42-9de0-c26b997d3215/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=0d8f2f4e-87f0-4a42-9de0-c26b997d3215&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261230-1100-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Tue 21:00): tagesschau 20:00 Uhr, 29.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3684056.html</link>
-      <pubDate>Wed, 30 Dec 2026 08:54:18 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 16:47:22 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">af5c9884-7538-4c86-92a5-210450f32141-SENDUNGSAUDIO</guid>
       <description>Originally published Tue 29 Dec 2026 21:00 IST.
@@ -46,29 +46,29 @@ Nach US-Angriff erhebliche Zweifel an Bedrohung der USA durch Kuba, Nach Einstur
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1229/AU-20261229-2025-0900.mp3" length="15102115" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Wed 10:30): Die Nachrichten vom 30.12.2026, 09:30 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48646.html</link>
-      <pubDate>Wed, 30 Dec 2026 08:53:18 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Wed 18:30): Die Nachrichten vom 30.12.2026, 17:30 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48666.html</link>
+      <pubDate>Wed, 30 Dec 2026 16:46:22 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">465b2d06-5276-5a3b-a91d-e903d05b0196</guid>
-      <description>Originally published Wed 30 Dec 2026 10:30 IST.
+      <guid isPermaLink="false">c4396801-d4f3-5407-87ad-46b61192ccf2</guid>
+      <description>Originally published Wed 30 Dec 2026 18:30 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/30/nachrichten_dlf_20261230_0930_74120a6f.mp3?refId=nachrichten-108" length="4887384" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/30/nachrichten_dlf_20261230_1730_07c97fc7.mp3?refId=nachrichten-108" length="4912044" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Wed 09:27): Morgenjournal um 8 (30.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-30122026</link>
-      <pubDate>Wed, 30 Dec 2026 08:52:18 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Wed 18:19): Journal um 5 (30.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/journal-um-5-30122026</link>
+      <pubDate>Wed, 30 Dec 2026 16:45:22 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_5250c5b4dd3b415aa5c3d4aaffd2bcc4</guid>
-      <description>Originally published Wed 30 Dec 2026 09:27 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_5250c5b4dd3b415aa5c3d4aaffd2bcc4.mp3?etag=5b0f74e67cf22d3185be21dd9e921c45" length="29302309" type="audio/mpeg"/>
+      <guid isPermaLink="false">di_oe1_journale_da1_3ca1899a5461439b99cb7ac632d4d08c</guid>
+      <description>Originally published Wed 30 Dec 2026 18:19 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_3ca1899a5461439b99cb7ac632d4d08c.mp3?etag=9aa4febf4542777b9ddb3b618e09cf05" length="13334608" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Tue 19:17): Silvester-Vorbereitungen | Laienfahrausbildung | Müllbilanz</title>
       <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/silvester-vorbereitung-party-feuerwerk-fahrschule-muell.html</link>
-      <pubDate>Wed, 30 Dec 2026 08:51:18 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 16:44:22 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/56/b7/56b73664-e876-4b7d-90e9-eab9c7187406/56b73664-e876-4b7d-90e9-eab9c7187406_mp3-256kd.mp3</guid>
       <description>Originally published Tue 29 Dec 2026 19:17 IST.
@@ -79,18 +79,18 @@ Unter dem Motto &quot;YEAH 27&quot; wird am Brandenburger Tor in Berlin ins neue
       <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/56/b7/56b73664-e876-4b7d-90e9-eab9c7187406/56b73664-e876-4b7d-90e9-eab9c7187406_mp3-256kd.mp3" length="22785559" type="audio/x-mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Wed 07:15): US isolated at emergency UN meeting on Cuba</title>
-      <link>http://www.bbc.co.uk/programmes/p0pwlkyn</link>
-      <pubDate>Wed, 30 Dec 2026 08:50:18 +0000</pubDate>
+      <title>[EN|In-Depth] BBC Global News Podcast (Wed 17:35): Russia bombards Ukraine before New Year ceasefire</title>
+      <link>http://www.bbc.co.uk/programmes/p0pwp4hx</link>
+      <pubDate>Wed, 30 Dec 2026 16:43:22 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pwlkyn</guid>
-      <description>Originally published Wed 30 Dec 2026 07:15 IST.
+      <guid isPermaLink="false">urn:bbc:podcast:p0pwp4hx</guid>
+      <description>Originally published Wed 30 Dec 2026 17:35 IST.
 
-&lt;p&gt;UN Secretary General Antonio Guterres condemned the US attack on Cuba as a &quot;violation of international law.&quot; US Ambassador to the UN Mike Waltz defended the strikes calling Cuba a &quot;growing military threat.&quot; Cuba's UN representative Ernesto Soberón Guzmán said the US justification was &quot;slanderous and false.&quot;&lt;/p&gt;&lt;p&gt;Also: The FBI is reportedly investigating a cyber attack at Google, in which a hacker stole software code behind two of its most advanced AI models. An eleven-year-old boy has been enthroned as Mongolia's highest Buddhist spiritual leader. South Korea once had record numbers of foreign adoptions - but it now says it has none. How a behind-the-scenes video catches the cast of The Wire facing a police call. NASA's plans to put humans back on the moon for 2028. And how a short-sighted dog is able to compete in the world's largest dog show - with the aid of contact lenses.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;Russia strikes Ukrainian cities and energy plants with waves of missiles and drones ahead of a two-day New Year ceasefire. Moscow says some of its border areas have come under Ukrainian attack with 10 people killed in the Kursk region. Despite the continuing hostilities, an exchange of 700 prisoners is under way. Avalanches and landslides in the Himalayas, triggered by record snowfall and rain, are now reported to have killed at least 25 people. The value of shares in the parent company of Gucci fell sharply after the chief executive described wealthy customers as &quot;crazies&quot; and saying &quot;we milk them like cows&quot;. The Irish adoption rights campaigner, Philomena Lee, who inspired the 2013 Oscar-nominated film, 'Philomena', has died at the age of 93. President Trump suggests the Cuban drones targeted in US strikes on Havana might have come from Iran. The North Korean leader, Kim Jong Un, says he has &quot;good feelings&quot; towards Donald Trump, weeks after the US president said another summit between them would take place next year. A charity in Liberia in West Africa tackles child poverty with free school meals. More than a decade after the mysterious disappearance of Malaysia Airlines Flight MH370, the husband of an Indian woman on board speaks about the resumption of the search for the plane. &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Members of the UN Security Council meet to discuss the situation in Cuba in New York City, US.
-Credit: REUTERS/Eduardo Munoz&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwlksh.mp3" length="13848000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: Windows are blown out in an apartment building damaged by a Russian missile strike, amid Russia's attack on Ukraine, in Kyiv, Ukraine, December 30, 2026.
+Credit: Reuters&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwp438.mp3" length="13832000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
