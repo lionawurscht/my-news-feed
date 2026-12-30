@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Tue, 29 Dec 2026 19:42:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:08:51 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Tue 20:22): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3683980.html</link>
-      <pubDate>Tue, 29 Dec 2026 19:42:47 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Tue 22:28): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3684104.html</link>
+      <pubDate>Wed, 30 Dec 2026 01:08:51 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">3e8a0374-2070-4599-bbea-8a04ae7bb9da</guid>
-      <description>Originally published Tue 29 Dec 2026 20:22 IST.
+      <guid isPermaLink="false">9b8304ad-ce0e-4f33-83ac-780fa141d026</guid>
+      <description>Originally published Tue 29 Dec 2026 22:28 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1229/AU-20261229-1922-0500.mp3" length="1913227" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1229/AU-20261229-2128-2300.mp3" length="1937419" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Tue 21:14): 2pm ET, December 29 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Wed 02:13): 7pm ET, December 29 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Tue, 29 Dec 2026 19:41:47 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 01:07:51 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">9cc3b002-34b0-442c-be87-9034d8d264d9</guid>
-      <description>Originally published Tue 29 Dec 2026 21:14 IST.
+      <guid isPermaLink="false">d8fa1884-1f25-4af7-b07b-9a3c4faba61b</guid>
+      <description>Originally published Wed 30 Dec 2026 02:13 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/b2630b06-3e31-4394-baa1-5e22beb4e8bd/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=b2630b06-3e31-4394-baa1-5e22beb4e8bd&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261229-1400-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/d9acd1a2-ae70-49e1-9394-128a54bc355f/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=d9acd1a2-ae70-49e1-9394-128a54bc355f&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261229-1900-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Tue 21:00): tagesschau 20:00 Uhr, 29.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3684056.html</link>
-      <pubDate>Tue, 29 Dec 2026 19:40:47 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 01:06:51 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">af5c9884-7538-4c86-92a5-210450f32141-SENDUNGSAUDIO</guid>
       <description>Originally published Tue 29 Dec 2026 21:00 IST.
@@ -46,29 +46,29 @@ Nach US-Angriff erhebliche Zweifel an Bedrohung der USA durch Kuba, Nach Einstur
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1229/AU-20261229-2025-0900.mp3" length="15102115" type="audio/mpeg"/>
     </item>
     <item>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Wed 02:00): Die Nachrichten vom 30.12.2026, 01:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48622.html</link>
+      <pubDate>Wed, 30 Dec 2026 01:05:51 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
+      <guid isPermaLink="false">76c251b6-5b64-5baf-9fc9-88437a6d155e</guid>
+      <description>Originally published Wed 30 Dec 2026 02:00 IST.
+
+Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/30/nachrichten_dlf_20261230_0100_743f1fae.mp3?refId=nachrichten-108" length="5010264" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>[DE|Primary] Ö1 Journal um acht (Tue 19:33): Abendjournal um 18 (29.12.2026)</title>
       <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-29122026</link>
-      <pubDate>Tue, 29 Dec 2026 19:39:47 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
+      <pubDate>Wed, 30 Dec 2026 01:04:51 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">di_oe1_journale_da1_a2355eee247a45f0bf6edc585c135cfc</guid>
       <description>Originally published Tue 29 Dec 2026 19:33 IST.</description>
       <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_a2355eee247a45f0bf6edc585c135cfc.mp3?etag=699121cdaa5beaec80f15c8f42f6cb08" length="36474338" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Tue 19:00): Die Nachrichten vom 29.12.2026, 18:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48612.html</link>
-      <pubDate>Tue, 29 Dec 2026 19:38:47 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">e8b09ed1-9060-50f9-8f88-93d0d5929739</guid>
-      <description>Originally published Tue 29 Dec 2026 19:00 IST.
-
-Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/29/nachrichten_dlf_20261229_1800_47be984f.mp3?refId=nachrichten-108" length="9862353" type="audio/mpeg"/>
-    </item>
-    <item>
       <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Tue 19:17): Silvester-Vorbereitungen | Laienfahrausbildung | Müllbilanz</title>
       <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/silvester-vorbereitung-party-feuerwerk-fahrschule-muell.html</link>
-      <pubDate>Tue, 29 Dec 2026 19:37:47 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 01:03:51 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/56/b7/56b73664-e876-4b7d-90e9-eab9c7187406/56b73664-e876-4b7d-90e9-eab9c7187406_mp3-256kd.mp3</guid>
       <description>Originally published Tue 29 Dec 2026 19:17 IST.
@@ -81,7 +81,7 @@ Unter dem Motto &quot;YEAH 27&quot; wird am Brandenburger Tor in Berlin ins neue
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Tue 17:30): International pressure on US rises after Cuba attack</title>
       <link>http://www.bbc.co.uk/programmes/p0pwjz40</link>
-      <pubDate>Tue, 29 Dec 2026 19:36:47 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 01:02:51 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pwjz40</guid>
       <description>Originally published Tue 29 Dec 2026 17:30 IST.
