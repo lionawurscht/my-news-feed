@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:49:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:38:50 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,75 +13,75 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Wed 17:55): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3685816.html</link>
-      <pubDate>Wed, 30 Dec 2026 16:49:22 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Wed 21:27): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3686124.html</link>
+      <pubDate>Wed, 30 Dec 2026 22:38:50 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">ec79f893-d1fa-4f4c-9095-9aa44dcd8ded</guid>
-      <description>Originally published Wed 30 Dec 2026 17:55 IST.
+      <guid isPermaLink="false">ebe5509e-f9a1-4f4d-aa72-f2600aa114d4</guid>
+      <description>Originally published Wed 30 Dec 2026 21:27 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1230/AU-20261230-1655-3700.mp3" length="1879051" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1230/AU-20261230-2027-0400.mp3" length="1842187" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Wed 18:12): 11am ET, December 30 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Thu 00:12): 5pm ET, December 30 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Wed, 30 Dec 2026 16:48:22 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 22:37:50 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">c1df4dc4-1679-480e-b374-5d1ac42e6870</guid>
-      <description>Originally published Wed 30 Dec 2026 18:12 IST.
+      <guid isPermaLink="false">975f4bb1-eace-4ce7-a137-cb26cbf5c29a</guid>
+      <description>Originally published Thu 31 Dec 2026 00:12 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/0d8f2f4e-87f0-4a42-9de0-c26b997d3215/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=0d8f2f4e-87f0-4a42-9de0-c26b997d3215&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261230-1100-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/f96d60d0-7389-4643-94b7-3b10899c43e4/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=f96d60d0-7389-4643-94b7-3b10899c43e4&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261230-1700-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Tue 21:00): tagesschau 20:00 Uhr, 29.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3684056.html</link>
-      <pubDate>Wed, 30 Dec 2026 16:47:22 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Wed 21:00): tagesschau 20:00 Uhr, 30.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3686120.html</link>
+      <pubDate>Wed, 30 Dec 2026 22:36:50 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">af5c9884-7538-4c86-92a5-210450f32141-SENDUNGSAUDIO</guid>
-      <description>Originally published Tue 29 Dec 2026 21:00 IST.
+      <guid isPermaLink="false">9fffdf93-6f2f-436e-85b7-33225a115cd8-SENDUNGSAUDIO</guid>
+      <description>Originally published Wed 30 Dec 2026 21:00 IST.
 
-Nach US-Angriff erhebliche Zweifel an Bedrohung der USA durch Kuba, Nach Einsturz eines Hauses in Leverkusen Ermittlungen gegen Hausbewohner, Erneut Diskussionen über ein mögliches Böllerverbot an Silvester, Mehr als 200 Millionen Kinder und Jugendliche werden laut UNICEF 2027 humanitäre Hilfe benötigen, Großer Andrang auf Tauschbörsen nach Weihnachten, Vierschanzentournee in Oberstdorf, Das Wetter</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1229/AU-20261229-2025-0900.mp3" length="15102115" type="audio/mpeg"/>
+Rettungskräfte bergen insgesamt acht Tote nach Hauseinsturz in Leverkusen, Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba, Gefangenenaustausch und massive russische Angriffe auf die Ukraine unmittelbar vor Waffenstillstand, Bundesanwaltschaft vermutet hinter mutmaßlichen Anschlagsplänen auf Rüstungsfirma von zwei festgenommenen Letten Russland, Großer Ansturm auf Tankstellen vor Auslaufen des Tankrabatts zum Jahreswechsel, ARD setzt Vorgaben des Reformstaatsvertrages um und stellt Nachrichtenkanal tagesschau24 ein, Schauspielerin Gudrun Ritter im Alter von 90 Jahren gestorben, Martin Schindler scheidet als letzter Deutscher im Achtelfinale der Darts-WM aus, Das Wetter Hinweis: Der Beitrag zum Thema &quot;Darts&quot; darf aus rechtlichen Gründen nicht auf tagesschau.de gezeigt werden.</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1230/AU-20261230-2026-2900.mp3" length="15255714" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Wed 18:30): Die Nachrichten vom 30.12.2026, 17:30 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48666.html</link>
-      <pubDate>Wed, 30 Dec 2026 16:46:22 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Thu 00:00): Die Nachrichten vom 30.12.2026, 23:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48676.html</link>
+      <pubDate>Wed, 30 Dec 2026 22:35:50 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">c4396801-d4f3-5407-87ad-46b61192ccf2</guid>
-      <description>Originally published Wed 30 Dec 2026 18:30 IST.
+      <guid isPermaLink="false">090d37ff-e35c-502e-958c-fa5b924b7c8c</guid>
+      <description>Originally published Thu 31 Dec 2026 00:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/30/nachrichten_dlf_20261230_1730_07c97fc7.mp3?refId=nachrichten-108" length="4912044" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/30/nachrichten_dlf_20261230_2300_62f79dbc.mp3?refId=nachrichten-108" length="9816377" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Wed 18:19): Journal um 5 (30.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/journal-um-5-30122026</link>
-      <pubDate>Wed, 30 Dec 2026 16:45:22 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Wed 19:34): Abendjournal um 18 (30.12.2026)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-30122026</link>
+      <pubDate>Wed, 30 Dec 2026 22:34:50 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_3ca1899a5461439b99cb7ac632d4d08c</guid>
-      <description>Originally published Wed 30 Dec 2026 18:19 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_3ca1899a5461439b99cb7ac632d4d08c.mp3?etag=9aa4febf4542777b9ddb3b618e09cf05" length="13334608" type="audio/mpeg"/>
+      <guid isPermaLink="false">di_oe1_journale_da1_22ee2db65e2c4043a44f19403dafc644</guid>
+      <description>Originally published Wed 30 Dec 2026 19:34 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_22ee2db65e2c4043a44f19403dafc644.mp3?etag=4974c234510c1524635aea945f5b0f5e" length="36402266" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Tue 19:17): Silvester-Vorbereitungen | Laienfahrausbildung | Müllbilanz</title>
-      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/silvester-vorbereitung-party-feuerwerk-fahrschule-muell.html</link>
-      <pubDate>Wed, 30 Dec 2026 16:44:22 +0000</pubDate>
+      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Wed 19:17): Tierbesitzer an Silvester | Fünf-Seen-Verbund zieht Bilanz | Richtig saunieren</title>
+      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/tierbesitzer-silvester-5-seen-verbund-richtig-saunieren.html</link>
+      <pubDate>Wed, 30 Dec 2026 22:33:50 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/56/b7/56b73664-e876-4b7d-90e9-eab9c7187406/56b73664-e876-4b7d-90e9-eab9c7187406_mp3-256kd.mp3</guid>
-      <description>Originally published Tue 29 Dec 2026 19:17 IST.
+      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/26/81/26818aa0-2a28-4fe9-bfdd-e8131cc997a2/26818aa0-2a28-4fe9-bfdd-e8131cc997a2_mp3-256kd.mp3</guid>
+      <description>Originally published Wed 30 Dec 2026 19:17 IST.
 
-Unter dem Motto &quot;YEAH 27&quot; wird am Brandenburger Tor in Berlin ins neue Jahr gefeiert. Unter anderem wird Techno-Legende Doktor Motte auflegen. Mit 25 000 Besuchern wird gerechnet. Das gro&amp;#223;e Feuerwerk wird auch im Fernsehen &amp;#252;bertragen. Es ist allerdings nicht die einzige Party auf der Stra&amp;#223;e des 17. Juni. Weitere Themen: Feuerwerksverkauf gestartet. Streit um Laienausbildung in der Fahrschule. Mehr illegale M&amp;#252;llentsorgung in Berlin.
+Haustiere und Silvester sind keine gute Kombination. Viele Hunde, Katzen oder andere Tiere zeigen angesichts der B&amp;#246;llerei starke Angstsymptome - oder laufen vor lauter Schreck gar von ihren Besitzern davon. So ist die Stimmung bei Haltern. Au&amp;#223;erdem: Bilanz des F&amp;#252;nf-Seen-Verbunds. Richtig saunieren. Nach dem Aus f&amp;#252;r Wurstfabrik.
 &amp;#160;
 &quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
-      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/56/b7/56b73664-e876-4b7d-90e9-eab9c7187406/56b73664-e876-4b7d-90e9-eab9c7187406_mp3-256kd.mp3" length="22785559" type="audio/x-mpeg"/>
+      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/26/81/26818aa0-2a28-4fe9-bfdd-e8131cc997a2/26818aa0-2a28-4fe9-bfdd-e8131cc997a2_mp3-256kd.mp3" length="22118189" type="audio/x-mpeg"/>
     </item>
     <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Wed 17:35): Russia bombards Ukraine before New Year ceasefire</title>
       <link>http://www.bbc.co.uk/programmes/p0pwp4hx</link>
-      <pubDate>Wed, 30 Dec 2026 16:43:22 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 22:32:50 +0000</pubDate>
       <itunes:episode>7</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pwp4hx</guid>
       <description>Originally published Wed 30 Dec 2026 17:35 IST.
