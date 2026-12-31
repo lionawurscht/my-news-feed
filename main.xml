@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:52:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:26:58 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,86 +13,60 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Thu 10:31): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3686754.html</link>
-      <pubDate>Thu, 31 Dec 2026 11:52:52 +0000</pubDate>
-      <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">70faad79-37de-4fc7-9c7f-d3afe77f9bb6</guid>
-      <description>Originally published Thu 31 Dec 2026 10:31 IST.
-
-tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1231/AU-20261231-0931-3000.mp3" length="1847179" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[EN|Overview] NPR News Now (Thu 13:09): 6am ET, December 31 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Thu 21:09): 2pm ET, December 31 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Thu, 31 Dec 2026 11:51:52 +0000</pubDate>
-      <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">0daa1ce8-a8b6-4299-8f53-10eae17dc949</guid>
-      <description>Originally published Thu 31 Dec 2026 13:09 IST.
+      <pubDate>Thu, 31 Dec 2026 19:26:58 +0000</pubDate>
+      <itunes:episode>1</itunes:episode>
+      <guid isPermaLink="false">faf313ff-460f-4911-b53f-3a4072288da0</guid>
+      <description>Originally published Thu 31 Dec 2026 21:09 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/574da89e-3a91-45ed-adf9-874dc479bf55/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=574da89e-3a91-45ed-adf9-874dc479bf55&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261231-0600-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/cdd910ed-8c7e-4769-919d-6eabe7f11dac/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=cdd910ed-8c7e-4769-919d-6eabe7f11dac&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261231-1400-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Wed 21:00): tagesschau 20:00 Uhr, 30.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3686120.html</link>
-      <pubDate>Thu, 31 Dec 2026 11:50:52 +0000</pubDate>
-      <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">9fffdf93-6f2f-436e-85b7-33225a115cd8-SENDUNGSAUDIO</guid>
-      <description>Originally published Wed 30 Dec 2026 21:00 IST.
+      <title>[DE|Primary] Tagesschau 20 Uhr (Thu 21:00): tagesschau 20:00 Uhr, 31.12.2026</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3687610.html</link>
+      <pubDate>Thu, 31 Dec 2026 19:25:58 +0000</pubDate>
+      <itunes:episode>2</itunes:episode>
+      <guid isPermaLink="false">1ed1f419-c6aa-44bd-8c56-367c07cc3da7-SENDUNGSAUDIO</guid>
+      <description>Originally published Thu 31 Dec 2026 21:00 IST.
 
-Rettungskräfte bergen insgesamt acht Tote nach Hauseinsturz in Leverkusen, Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba, Gefangenenaustausch und massive russische Angriffe auf die Ukraine unmittelbar vor Waffenstillstand, Bundesanwaltschaft vermutet hinter mutmaßlichen Anschlagsplänen auf Rüstungsfirma von zwei festgenommenen Letten Russland, Großer Ansturm auf Tankstellen vor Auslaufen des Tankrabatts zum Jahreswechsel, ARD setzt Vorgaben des Reformstaatsvertrages um und stellt Nachrichtenkanal tagesschau24 ein, Schauspielerin Gudrun Ritter im Alter von 90 Jahren gestorben, Martin Schindler scheidet als letzter Deutscher im Achtelfinale der Darts-WM aus, Das Wetter Hinweis: Der Beitrag zum Thema &quot;Darts&quot; darf aus rechtlichen Gründen nicht auf tagesschau.de gezeigt werden.</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1230/AU-20261230-2026-2900.mp3" length="15255714" type="audio/mpeg"/>
+Tausende Menschen zur Silvesterfeier vor dem Brandenburger Tor erwartet, Gedenken an Opfer der Brandkatastrophe in Crans Montana vor einem Jahr, Gefangenenaustausch zwischen Russland und der Ukraine während erneuter Waffenruhe, Podestplatz für Anna-Frey Scharfenberg bei 4-Schanzentournee in Garmisch-Partenkirchen, Weltweite Feiern zum Jahreswechsel, Das Wetter</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1231/AU-20261231-2013-1700.mp3" length="7262371" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Thu 13:30): Die Nachrichten vom 31.12.2026, 12:30 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48710.html</link>
-      <pubDate>Thu, 31 Dec 2026 11:49:52 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">0d0d8dc1-beb4-5099-9891-7686c8a7f90b</guid>
-      <description>Originally published Thu 31 Dec 2026 13:30 IST.
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Thu 20:59): Die Nachrichten vom 31.12.2026, 19:59 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48726.html</link>
+      <pubDate>Thu, 31 Dec 2026 19:24:58 +0000</pubDate>
+      <itunes:episode>3</itunes:episode>
+      <guid isPermaLink="false">ef8338aa-9e21-5272-ba84-dafe478a3a16</guid>
+      <description>Originally published Thu 31 Dec 2026 20:59 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/31/nachrichten_dlf_20261231_1230_4bdd309f.mp3?refId=nachrichten-108" length="4824273" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2026/12/31/nachrichten_dlf_20261231_1959_7279291a.mp3?refId=nachrichten-108" length="5040775" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Ö1 Journal um acht (Thu 13:22): Mittagsjournal (31.12.2026)</title>
       <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-31122026</link>
-      <pubDate>Thu, 31 Dec 2026 11:48:52 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
+      <pubDate>Thu, 31 Dec 2026 19:23:58 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
       <guid isPermaLink="false">di_oe1_journale_da1_7f9207d475bd4ff9805a54d9445a011d</guid>
       <description>Originally published Thu 31 Dec 2026 13:22 IST.</description>
       <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_7f9207d475bd4ff9805a54d9445a011d.mp3?etag=cca201695dc4e2400b5fe54d014c8751" length="22106060" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Local] rbb24 Der Tag in Berlin und Brandenburg (Berlin) (Wed 19:17): Tierbesitzer an Silvester | Fünf-Seen-Verbund zieht Bilanz | Richtig saunieren</title>
-      <link>https://www.inforadio.de/rubriken/der-tag-in-berlin-und-brandenburg/2026/12/tierbesitzer-silvester-5-seen-verbund-richtig-saunieren.html</link>
-      <pubDate>Thu, 31 Dec 2026 11:47:52 +0000</pubDate>
-      <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">https://rbbmediapmdp-a.akamaihd.net/content/26/81/26818aa0-2a28-4fe9-bfdd-e8131cc997a2/26818aa0-2a28-4fe9-bfdd-e8131cc997a2_mp3-256kd.mp3</guid>
-      <description>Originally published Wed 30 Dec 2026 19:17 IST.
+      <title>[EN|In-Depth] BBC Global News Podcast (Thu 17:30): Dozens killed in Kashmir avalanche</title>
+      <link>http://www.bbc.co.uk/programmes/p0pwtl0w</link>
+      <pubDate>Thu, 31 Dec 2026 19:22:58 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">urn:bbc:podcast:p0pwtl0w</guid>
+      <description>Originally published Thu 31 Dec 2026 17:30 IST.
 
-Haustiere und Silvester sind keine gute Kombination. Viele Hunde, Katzen oder andere Tiere zeigen angesichts der B&amp;#246;llerei starke Angstsymptome - oder laufen vor lauter Schreck gar von ihren Besitzern davon. So ist die Stimmung bei Haltern. Au&amp;#223;erdem: Bilanz des F&amp;#252;nf-Seen-Verbunds. Richtig saunieren. Nach dem Aus f&amp;#252;r Wurstfabrik.
-&amp;#160;
-&quot;DER TAG in Berlin und Brandenburg&quot; &amp;#8211; kompakt und informativ mit dem Neuesten aus Ihrer Region. Abonnieren und h&amp;#246;ren k&amp;#246;nnen Sie den Podcast in ARD Sounds. &quot;DER TAG&quot; gibt es auch im Vorabendprogramm im rbb-Fernsehen, immer montags bis freitags 18 Uhr.</description>
-      <enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/26/81/26818aa0-2a28-4fe9-bfdd-e8131cc997a2/26818aa0-2a28-4fe9-bfdd-e8131cc997a2_mp3-256kd.mp3" length="22118189" type="audio/x-mpeg"/>
-    </item>
-    <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Thu 07:22): Second Ukraine Russia ceasefire underway</title>
-      <link>http://www.bbc.co.uk/programmes/p0pwqx28</link>
-      <pubDate>Thu, 31 Dec 2026 11:46:52 +0000</pubDate>
-      <itunes:episode>7</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pwqx28</guid>
-      <description>Originally published Thu 31 Dec 2026 07:22 IST.
-
-&lt;p&gt;A 48-hour truce between Moscow and Kyiv, due to remain in place until the evening of 1 January, has taken effect. It follows deadly strikes from both countries. Ahead of the pause, around three hundred and fifty prisoners of war were returned on both sides. 
-Also: President Diaz-Canel has stated that Cuba &quot;will not kneel before the empire&quot; following Monday's US airstrikes on Havana. President Trump has claimed the US is in constant communication with the Cuban government, without being precise over who the administration is talking to.  One of Israel's Arab parties has filed a formal complaint with football's world governing body, FIFA, over racist chants and incitement to violence by groups at some stadiums. The Corsican gang boss, Joseph Menconi, has been shot dead in Cannes; he spent much of his life in and out of prison following convictions for numerous offences, including armed robbery. The US National Security Agency has urged technology companies to accelerate efforts to upgrade their encryption, after publicly identifying a set of vulnerable algorithms. The outgoing UN Secretary-General, Antonio Guterres, has marked the end of his decade-long tenure with a wreath-laying ceremony in New York. And tributes are paid to Philomena Lee, the woman who epitomised the brutal treatment of many unmarried mothers in Ireland, who has died at 93.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;Rescue operations are under way in Indian-administered Kashmir, where more than 30 people have been killed and dozens more are missing after a massive avalanche. Snow and debris engulfed houses as they swept through a village in the Gurez Valley. Also, there's been an upsurge in tension between the United States and Iran, with more ships being hit in the Strait of Hormuz. The second of three 48-hour ceasefires between Russia and Ukraine over the Christmas and New Year holidays seems to be holding. President Trump has approved legislation banning Chinese electric cars from the US market for the next 15 years, and Japan, Australia, New Zealand, and many Pacific islands are among the places that have seen in the year 2027; a particularly spectacular fireworks display was shown in Sydney with hundreds of thousands attending.  &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
-Photo: Ukrainian prisoners of war are seen following a prisoner swap at an undisclosed location in Ukraine - 30th December 2026
-Credit: EPA/Shutterstock&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwqwz1.mp3" length="12280000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: A man removes snow from a rooftop following heavy snowfall in Dawar village in Gurez valley, Indian-administered Kashmir, December 31, 2026.
+Credit: REUTERS&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwtj0p.mp3" length="14768000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
