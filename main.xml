@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Fri, 01 Jan 2027 01:09:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:13:14 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,21 +13,32 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[EN|Overview] NPR News Now (Fri 02:11): 7pm ET, December 31 | The latest headlines from NPR</title>
-      <link/>
-      <pubDate>Fri, 01 Jan 2027 01:09:18 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Fri 10:28): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3688004.html</link>
+      <pubDate>Fri, 01 Jan 2027 09:13:14 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">55619b6e-894d-486a-9819-7127722e5815</guid>
-      <description>Originally published Fri 01 Jan 2027 02:11 IST.
+      <guid isPermaLink="false">5b2547e0-9c34-4e9d-8849-cb45a5612008</guid>
+      <description>Originally published Fri 01 Jan 2027 10:28 IST.
+
+tagesschau in 100 Sekunden</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2027/0101/AU-20270101-0928-0900.mp3" length="1984651" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[EN|Overview] NPR News Now (Fri 11:11): 4am ET, January 01 | The latest headlines from NPR</title>
+      <link/>
+      <pubDate>Fri, 01 Jan 2027 09:12:14 +0000</pubDate>
+      <itunes:episode>2</itunes:episode>
+      <guid isPermaLink="false">6e1d4f47-d4b1-44ad-8d6b-b10a1b16dcec</guid>
+      <description>Originally published Fri 01 Jan 2027 11:11 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/508ae0df-7352-494f-93e8-0184f0ce7d58/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=508ae0df-7352-494f-93e8-0184f0ce7d58&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20261231-1900-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/cf55ffef-3260-476c-9ff0-ad69fb4775b1/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=cf55ffef-3260-476c-9ff0-ad69fb4775b1&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20270101-0400-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Thu 21:00): tagesschau 20:00 Uhr, 31.12.2026</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3687610.html</link>
-      <pubDate>Fri, 01 Jan 2027 01:08:18 +0000</pubDate>
-      <itunes:episode>2</itunes:episode>
+      <pubDate>Fri, 01 Jan 2027 09:11:14 +0000</pubDate>
+      <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">1ed1f419-c6aa-44bd-8c56-367c07cc3da7-SENDUNGSAUDIO</guid>
       <description>Originally published Thu 31 Dec 2026 21:00 IST.
 
@@ -35,38 +46,38 @@ Tausende Menschen zur Silvesterfeier vor dem Brandenburger Tor erwartet, Gedenke
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1231/AU-20261231-2013-1700.mp3" length="7262371" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Fri 02:00): Die Nachrichten vom 01.01.2027, 01:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48734.html</link>
-      <pubDate>Fri, 01 Jan 2027 01:07:18 +0000</pubDate>
-      <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">ab0db70e-2472-50f3-8f4d-c446e128c510</guid>
-      <description>Originally published Fri 01 Jan 2027 02:00 IST.
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Fri 10:00): Die Nachrichten vom 01.01.2027, 09:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48754.html</link>
+      <pubDate>Fri, 01 Jan 2027 09:10:14 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
+      <guid isPermaLink="false">b99eaa1a-2c57-50c5-ac92-a35a957206f0</guid>
+      <description>Originally published Fri 01 Jan 2027 10:00 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2027/01/01/nachrichten_dlf_20270101_0100_218bdfac.mp3?refId=nachrichten-108" length="5026983" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2027/01/01/nachrichten_dlf_20270101_0900_b14348e5.mp3?refId=nachrichten-108" length="5006921" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Thu 13:22): Mittagsjournal (31.12.2026)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-31122026</link>
-      <pubDate>Fri, 01 Jan 2027 01:06:18 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_7f9207d475bd4ff9805a54d9445a011d</guid>
-      <description>Originally published Thu 31 Dec 2026 13:22 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_7f9207d475bd4ff9805a54d9445a011d.mp3?etag=cca201695dc4e2400b5fe54d014c8751" length="22106060" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Thu 17:30): Dozens killed in Kashmir avalanche</title>
-      <link>http://www.bbc.co.uk/programmes/p0pwtl0w</link>
-      <pubDate>Fri, 01 Jan 2027 01:05:18 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Fri 09:17): Morgenjournal um 8 (01.01.2027)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-01012027</link>
+      <pubDate>Fri, 01 Jan 2027 09:09:14 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pwtl0w</guid>
-      <description>Originally published Thu 31 Dec 2026 17:30 IST.
+      <guid isPermaLink="false">di_oe1_journale_da1_9038c11af8714decaa93f013f19b6dde</guid>
+      <description>Originally published Fri 01 Jan 2027 09:17 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_9038c11af8714decaa93f013f19b6dde.mp3?etag=3e84e3da3da267645914a7ba2244503a" length="15029170" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[EN|In-Depth] BBC Global News Podcast (Fri 07:44): Putin and Zelensky thank troops as brief ceasefire holds</title>
+      <link>http://www.bbc.co.uk/programmes/p0pwwpjg</link>
+      <pubDate>Fri, 01 Jan 2027 09:08:14 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
+      <guid isPermaLink="false">urn:bbc:podcast:p0pwwpjg</guid>
+      <description>Originally published Fri 01 Jan 2027 07:44 IST.
 
-&lt;p&gt;Rescue operations are under way in Indian-administered Kashmir, where more than 30 people have been killed and dozens more are missing after a massive avalanche. Snow and debris engulfed houses as they swept through a village in the Gurez Valley. Also, there's been an upsurge in tension between the United States and Iran, with more ships being hit in the Strait of Hormuz. The second of three 48-hour ceasefires between Russia and Ukraine over the Christmas and New Year holidays seems to be holding. President Trump has approved legislation banning Chinese electric cars from the US market for the next 15 years, and Japan, Australia, New Zealand, and many Pacific islands are among the places that have seen in the year 2027; a particularly spectacular fireworks display was shown in Sydney with hundreds of thousands attending.  &lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+&lt;p&gt;The Russian and Ukrainian leaders have marked the New Year with speeches praising the bravery of their militaries and the stoicism of their civilian populations. We ask what the future could hold for both sides. Also: what European countries can learn from Finland about preparing for the possibility of a war with Russia. Commemorations are held in a Swiss ski resort, a year after a blaze killed more than 40 young people during New Year celebrations. Havana calls for &quot;respectful&quot; dialogue with Washington after the US strike on Cuba. What have UN peacekeepers achieved in Lebanon since 1978? The departing UN Secretary General, Antonio Guterres, promises that the organisation will never give up pursuing peace and defending human rights. And we look at the growing popularity of &quot;listening bars&quot;.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
 Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
-Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: A man removes snow from a rooftop following heavy snowfall in Dawar village in Gurez valley, Indian-administered Kashmir, December 31, 2026.
-Credit: REUTERS&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwtj0p.mp3" length="14768000" type="audio/mpeg"/>
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Photo: A member of the Ukrainian army scans the horizon near the frontline in the Southern Donbas region in Ukraine.
+Credit: Reuters&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwwpdl.mp3" length="13440000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
