@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:54:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:11:23 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,62 +13,62 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Fri 17:43): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3688490.html</link>
-      <pubDate>Fri, 01 Jan 2027 17:54:36 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Fri 22:34): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3688716.html</link>
+      <pubDate>Fri, 01 Jan 2027 23:11:23 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">621929bf-6ba7-41d3-99ec-401180fc8f10</guid>
-      <description>Originally published Fri 01 Jan 2027 17:43 IST.
+      <guid isPermaLink="false">77feb2a3-4d00-4c60-865b-17f0a1e278d0</guid>
+      <description>Originally published Fri 01 Jan 2027 22:34 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2027/0101/AU-20270101-1643-2100.mp3" length="1892491" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2027/0101/AU-20270101-2134-1500.mp3" length="2006543" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Fri 19:10): 12pm ET, January 01 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sat 01:10): 6pm ET, January 01 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Fri, 01 Jan 2027 17:53:36 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 23:10:23 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">2b571935-4ca1-4a6c-a6e9-f29afcf5a390</guid>
-      <description>Originally published Fri 01 Jan 2027 19:10 IST.
+      <guid isPermaLink="false">15b652d2-89f7-4517-8153-b831eb0164e2</guid>
+      <description>Originally published Sat 02 Jan 2027 01:10 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/2ba8bc0b-f325-4a1c-babe-926d1eab14dd/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=2ba8bc0b-f325-4a1c-babe-926d1eab14dd&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20270101-1200-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/af61bb5d-dcfa-4048-9390-c0b7519895a8/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=af61bb5d-dcfa-4048-9390-c0b7519895a8&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20270101-1800-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Tagesschau 20 Uhr (Thu 21:00): tagesschau 20:00 Uhr, 31.12.2026</title>
-      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3687610.html</link>
-      <pubDate>Fri, 01 Jan 2027 17:52:36 +0000</pubDate>
+      <title>[DE|Primary] Tagesschau 20 Uhr (Fri 21:00): tagesschau 20:00 Uhr, 01.01.2027</title>
+      <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3688698.html</link>
+      <pubDate>Fri, 01 Jan 2027 23:09:23 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
-      <guid isPermaLink="false">1ed1f419-c6aa-44bd-8c56-367c07cc3da7-SENDUNGSAUDIO</guid>
-      <description>Originally published Thu 31 Dec 2026 21:00 IST.
+      <guid isPermaLink="false">0eff0d25-f0ae-46a4-b9e2-42317cc46fac-SENDUNGSAUDIO</guid>
+      <description>Originally published Fri 01 Jan 2027 21:00 IST.
 
-Tausende Menschen zur Silvesterfeier vor dem Brandenburger Tor erwartet, Gedenken an Opfer der Brandkatastrophe in Crans Montana vor einem Jahr, Gefangenenaustausch zwischen Russland und der Ukraine während erneuter Waffenruhe, Podestplatz für Anna-Frey Scharfenberg bei 4-Schanzentournee in Garmisch-Partenkirchen, Weltweite Feiern zum Jahreswechsel, Das Wetter</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1231/AU-20261231-2013-1700.mp3" length="7262371" type="audio/mpeg"/>
+Mehr als 400 Festnahmen an Silvester in Berlin, Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans-Montana, Tote bei israelischen Angriffen im Gazastreifen, Papst Leo XIV. ruft zum neuen Jahr zu Frieden und Versöhnung auf, Spritpreise nach Ende des sogenannten Tankrabatts sind zum Jahreswechsel gestiegen, Das neue staatlich geförderte Altersvorsorgedepot startet, Musikwelt gedenkt zum 200. Todestag dem deutschen Komponisten mit einem Beethoven-Jahr, Abbruch des Neujahrsspringen bei der Vierschanzentournee nach ersten Durchgang wegen starkem Wind, Silvesterfeiern weltweit. Neujahrsschwimmen in der Ostsee in Grömitz, Die Wetteraussichten</description>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2027/0101/AU-20270101-2028-0800.mp3" length="15006115" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 00:00): Die Nachrichten vom 01.01.2027, 23:00 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48780.html</link>
+      <pubDate>Fri, 01 Jan 2027 23:08:23 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
+      <guid isPermaLink="false">541b70be-f356-5aa7-82ef-526142fe1a9a</guid>
+      <description>Originally published Sat 02 Jan 2027 00:00 IST.
+
+Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2027/01/01/nachrichten_dlf_20270101_2300_47445563.mp3?refId=nachrichten-108" length="4991874" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Ö1 Journal um acht (Fri 19:23): Abendjournal um 18 (01.01.2027)</title>
       <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-01012027</link>
-      <pubDate>Fri, 01 Jan 2027 17:51:36 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
+      <pubDate>Fri, 01 Jan 2027 23:07:23 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
       <guid isPermaLink="false">di_oe1_journale_da1_1ca7956df55443aba6ddb5c976986a3b</guid>
       <description>Originally published Fri 01 Jan 2027 19:23 IST.</description>
       <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_1ca7956df55443aba6ddb5c976986a3b.mp3?etag=b5e76edf49a8060e23fcf2f3064e3d1d" length="22129127" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Fri 19:00): Die Nachrichten vom 01.01.2027, 18:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48770.html</link>
-      <pubDate>Fri, 01 Jan 2027 17:50:36 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">544e3780-6c89-558d-aab8-24653a61d1cb</guid>
-      <description>Originally published Fri 01 Jan 2027 19:00 IST.
-
-Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2027/01/01/nachrichten_dlf_20270101_1800_2731aed0.mp3?refId=nachrichten-108" length="4913298" type="audio/mpeg"/>
-    </item>
-    <item>
       <title>[EN|In-Depth] BBC Global News Podcast (Fri 17:14): Gaza officials: Israeli strikes kill 15 Palestinians</title>
       <link>http://www.bbc.co.uk/programmes/p0pwysxp</link>
-      <pubDate>Fri, 01 Jan 2027 17:49:36 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 23:06:23 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
       <guid isPermaLink="false">urn:bbc:podcast:p0pwysxp</guid>
       <description>Originally published Fri 01 Jan 2027 17:14 IST.
