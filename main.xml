@@ -5,7 +5,7 @@
     <description>Audio news bulletins, ordered overview -&gt; primary -&gt; local -&gt; in-depth.</description>
     <link>https://lionawurscht.github.io/my-news-feed/</link>
     <language>de</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:39:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:55:29 +0000</lastBuildDate>
     <image>
       <url>https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png</url>
       <title>My Daily News Digest</title>
@@ -13,31 +13,31 @@
     </image>
     <itunes:image href="https://raw.githubusercontent.com/lionawurscht/my-news-feed/main/cover.png"/>
     <item>
-      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 06:12): tagesschau in 100 Sekunden</title>
-      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3688900.html</link>
-      <pubDate>Sat, 02 Jan 2027 04:39:20 +0000</pubDate>
+      <title>[DE|Overview] Tagesschau in 100 Sekunden (Sat 11:36): tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3689248.html</link>
+      <pubDate>Sat, 02 Jan 2027 11:55:29 +0000</pubDate>
       <itunes:episode>1</itunes:episode>
-      <guid isPermaLink="false">23077169-2b7e-41a3-afb2-93e0ffa0bb07</guid>
-      <description>Originally published Sat 02 Jan 2027 06:12 IST.
+      <guid isPermaLink="false">a4419d5b-0556-4648-8fad-eabf872282cf</guid>
+      <description>Originally published Sat 02 Jan 2027 11:36 IST.
 
 tagesschau in 100 Sekunden</description>
-      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2027/0102/AU-20270102-0511-5500.mp3" length="1562256" type="audio/mpeg"/>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2027/0102/AU-20270102-1036-0500.mp3" length="2073740" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|Overview] NPR News Now (Sat 06:09): 11pm ET, January 01 | The latest headlines from NPR</title>
+      <title>[EN|Overview] NPR News Now (Sat 13:10): 6am ET, January 02 | The latest headlines from NPR</title>
       <link/>
-      <pubDate>Sat, 02 Jan 2027 04:38:20 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 11:54:29 +0000</pubDate>
       <itunes:episode>2</itunes:episode>
-      <guid isPermaLink="false">b1dd29ea-4556-4108-9c62-d4750c9dca2d</guid>
-      <description>Originally published Sat 02 Jan 2027 06:09 IST.
+      <guid isPermaLink="false">210090ec-eec9-467c-934c-131b35e2de19</guid>
+      <description>Originally published Sat 02 Jan 2027 13:10 IST.
 
 The latest headlines from NPR at the top of this hour. &lt;br /&gt;&lt;br /&gt;The stories you hear are written, reported and fact-checked by NPR journalists.  Learn more about the standards of our journalism at&lt;a href=&quot;http://npr.org/ethics&quot; target=&quot;_blank&quot;&gt; npr.org/ethics&lt;/a&gt;. &lt;br /&gt;&lt;br /&gt;Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at &lt;a href=&quot;http://plus.npr.org/&quot; target=&quot;_blank&quot;&gt;plus.npr.org&lt;/a&gt;.&lt;br /&gt;&lt;br /&gt;See &lt;a href=&quot;https://pcm.adswizz.com&quot;&gt;pcm.adswizz.com&lt;/a&gt; for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.&lt;br /&gt;&lt;br /&gt;&lt;a href=&quot;https://www.npr.org/about-npr/179878450/privacy-policy&quot;&gt;NPR Privacy Policy&lt;/a&gt;</description>
-      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/62d0608a-fb6d-4c03-b1f7-1e844899ae9e/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=62d0608a-fb6d-4c03-b1f7-1e844899ae9e&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20270101-2300-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/632c1019-9bc2-4a43-88e4-78b5aadc39c4/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&amp;awEpisodeId=632c1019-9bc2-4a43-88e4-78b5aadc39c4&amp;feed=O9WlY7a5&amp;t=podcast&amp;e=nx-s1-20270102-0600-long&amp;p=500005&amp;d=280&amp;size=4586729" length="4586729" type="audio/mpeg"/>
     </item>
     <item>
       <title>[DE|Primary] Tagesschau 20 Uhr (Fri 21:00): tagesschau 20:00 Uhr, 01.01.2027</title>
       <link>https://www.tagesschau.de/tagesschau_20_uhr/audio-3688698.html</link>
-      <pubDate>Sat, 02 Jan 2027 04:37:20 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 11:53:29 +0000</pubDate>
       <itunes:episode>3</itunes:episode>
       <guid isPermaLink="false">0eff0d25-f0ae-46a4-b9e2-42317cc46fac-SENDUNGSAUDIO</guid>
       <description>Originally published Fri 01 Jan 2027 21:00 IST.
@@ -46,35 +46,50 @@ Mehr als 400 Festnahmen an Silvester in Berlin, Gedenken an die Opfer der Brandk
       <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2027/0101/AU-20270101-2028-0800.mp3" length="15006115" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 06:00): Die Nachrichten vom 02.01.2027, 05:00 Uhr</title>
-      <link>https://www.deutschlandfunk.de/nachrichten-48792.html</link>
-      <pubDate>Sat, 02 Jan 2027 04:36:20 +0000</pubDate>
+      <title>[DE|Primary] Deutschlandfunk - Die Nachrichten (Sat 13:30): Die Nachrichten vom 02.01.2027, 12:30 Uhr</title>
+      <link>https://www.deutschlandfunk.de/nachrichten-48814.html</link>
+      <pubDate>Sat, 02 Jan 2027 11:52:29 +0000</pubDate>
       <itunes:episode>4</itunes:episode>
-      <guid isPermaLink="false">a6dfb137-0df1-557f-84d2-651ac109d3a6</guid>
-      <description>Originally published Sat 02 Jan 2027 06:00 IST.
+      <guid isPermaLink="false">c8a3b1ba-9d7a-5fa6-9567-98962cc58082</guid>
+      <description>Originally published Sat 02 Jan 2027 13:30 IST.
 
 Die wichtigsten Nachrichten aus Deutschland und der Welt. Rund um die Uhr aktualisiert. Aus der Deutschlandfunk-Nachrichtenredaktion. Deutschlandfunk-Nachrichtenredaktion www.deutschlandfunk.de, Die Nachrichten</description>
-      <enclosure url="https://podcast-mp3.dradio.de/podcast/2027/01/02/nachrichten_dlf_20270102_0500_018dec78.mp3?refId=nachrichten-108" length="5013190" type="audio/mpeg"/>
+      <enclosure url="https://podcast-mp3.dradio.de/podcast/2027/01/02/nachrichten_dlf_20270102_1230_7629e93f.mp3?refId=nachrichten-108" length="4997726" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[DE|Primary] Ö1 Journal um acht (Fri 19:23): Abendjournal um 18 (01.01.2027)</title>
-      <link>https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-01012027</link>
-      <pubDate>Sat, 02 Jan 2027 04:35:20 +0000</pubDate>
+      <title>[DE|Primary] Ö1 Journal um acht (Sat 09:21): Morgenjournal um 8 (02.01.2027)</title>
+      <link>https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-02012027</link>
+      <pubDate>Sat, 02 Jan 2027 11:51:29 +0000</pubDate>
       <itunes:episode>5</itunes:episode>
-      <guid isPermaLink="false">di_oe1_journale_da1_1ca7956df55443aba6ddb5c976986a3b</guid>
-      <description>Originally published Fri 01 Jan 2027 19:23 IST.</description>
-      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_1ca7956df55443aba6ddb5c976986a3b.mp3?etag=b5e76edf49a8060e23fcf2f3064e3d1d" length="22129127" type="audio/mpeg"/>
+      <guid isPermaLink="false">di_oe1_journale_da1_02d6e0413aff423a86a933565ef8ebd5</guid>
+      <description>Originally published Sat 02 Jan 2027 09:21 IST.</description>
+      <enclosure url="https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_02d6e0413aff423a86a933565ef8ebd5.mp3?etag=841e97a3cec240bb3b87a30033ec9699" length="22157956" type="audio/mpeg"/>
     </item>
     <item>
-      <title>[EN|In-Depth] BBC Global News Podcast (Fri 17:14): Gaza officials: Israeli strikes kill 15 Palestinians</title>
-      <link>http://www.bbc.co.uk/programmes/p0pwysxp</link>
-      <pubDate>Sat, 02 Jan 2027 04:34:20 +0000</pubDate>
+      <title>[DE|Local] BR24 Thema des Tages (Bayern) (Sat 11:30): Angriff auf Iran laut Trump zeitlich nicht begrenzt</title>
+      <link>https://www.br.de/mediathek/podcast/br24-thema-des-tages/angriff-auf-iran-laut-trump-zeitlich-nicht-begrenzt/2125684</link>
+      <pubDate>Sat, 02 Jan 2027 11:50:29 +0000</pubDate>
       <itunes:episode>6</itunes:episode>
-      <guid isPermaLink="false">urn:bbc:podcast:p0pwysxp</guid>
-      <description>Originally published Fri 01 Jan 2027 17:14 IST.
+      <guid isPermaLink="false">987b1ea9-f243-4cf7-9231-3eedb31b8452</guid>
+      <description>Originally published Sat 02 Jan 2027 11:30 IST.
 
-&lt;p&gt;The Gaza civil defence service, which operates under the Hamas-led government, says at least 15 people have been killed in Israeli attacks today. In one incident, eight family members, including two children and two women, are reported to have been killed by Israeli artillery shelling of a house in Gaza City. The Israeli military said it carried out two strikes against &quot;terrorists&quot; but did not give any details. Also, Switzerland marks one year since a deadly bar fire in the resort of Crans-Montana in which 41 young people died and more than a hundred were injured. Ukraine says six civilians have been killed as a result of Russian violations of the New Year's ceasefire, and the authorities in California postpone the New Year's Day Rose Parade for the first time in its 137-year history.&lt;/p&gt;</description>
-      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwys3q.mp3" length="12912000" type="audio/mpeg"/>
+Live-Gespräch mit Pia Masurczak zu Angriffen auf Iran - Kleines Land - große Aufgaben: Litauen übernimmt EU-Vorsitz - Änderungen 2027&quot;: Spritpreisdeckel kommt  - CSU fordert härteren innenpol. Kurs vor Seeon - Viele Bäume auf Bayerns Bahnstrecken sorgen für Ausfälle - Müll nach Silvester - Aurfäumen in GAP - Skispringen: Was erwartet uns heute in Innsbruck? - Die Demokraten - mit Trump oder gegen Trump? - Good News: Klimaklagen sind immer erfolgreicher - Altersvorsorgedepot startet: Wie gehe ich vor?</description>
+      <enclosure url="https://media.neuland.br.de/file/2125684/c/feed/angriff-auf-iran-laut-trump-zeitlich-nicht-begrenzt.mp3" length="27164973" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>[EN|In-Depth] BBC Global News Podcast (Sat 07:00): US and Israel launch new strikes on Iran</title>
+      <link>http://www.bbc.co.uk/programmes/p0px0bf2</link>
+      <pubDate>Sat, 02 Jan 2027 11:49:29 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
+      <guid isPermaLink="false">urn:bbc:podcast:p0px0bf2</guid>
+      <description>Originally published Sat 02 Jan 2027 07:00 IST.
+
+&lt;p&gt;The US and Israel have attacked Iran with Donald Trump saying the strikes, which targeted military leaders and launch sites, are not over &quot;by a long shot&quot;. Iran has vowed a &quot;crushing and decisive response&quot; to the attacks, which were heard in major cities including Tehran. Retaliatory strikes are being reported across the Middle East, with explosions heard in Israel and several Gulf countries. Also: the second of three holiday truces between Russia and Ukraine has ended, with each side accusing the other of thousands of violations. Newly-released US intelligence material states that Cuba is relying on China to develop its military drone systems, but it does not mention any imminent threat to the United States. Venezuela's opposition leader, Maria Corina Machado, calls for protests to demand elections this year. And a new law has come into force across the UK aiming to create a new generation of young adults who'll never be legally allowed to buy cigarettes.&lt;/p&gt;&lt;p&gt;The Global News Podcast brings you the breaking news you need to hear, as it happens. Listen for the latest headlines and current affairs from around the world. Politics, economics, climate, business, technology, health – we cover it all with expert analysis and insight.
+Get the news that matters, delivered twice a day on weekdays and daily at weekends, plus special bonus episodes reacting to urgent breaking stories. Follow or subscribe now and never miss a moment.
+Get in touch: &lt;a href=&quot;mailto:globalpodcast@bbc.co.uk&quot;&gt;globalpodcast@bbc.co.uk&lt;/a&gt;
+Photo: US Navy destroyers launch Tomahawk Missiles during Operation Epic Fury at an undisclosed location as US launches new wave of strikes against Iran.
+Credit: US Central Command / Reuters&lt;/p&gt;</description>
+      <enclosure url="http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0px0b6y.mp3" length="13712000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
